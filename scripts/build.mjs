@@ -590,7 +590,7 @@ function postPage(p) {
     body: `
 <section class="hero-dark case-band post-hero">
 ${caseFx}
-<div class="wrap"><div class="hero-content" style="max-width:820px">
+<div class="wrap"><div class="hero-content">
 <nav class="crumbs rise" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/blog/">Blog</a> / ${esc(p.kicker || "Post")}</nav>
 <span class="eyebrow rise" style="--dl:.06s;margin-top:18px">${esc(p.kicker || "SEO")}</span>
 <h1>${esc(p.h1)}</h1>

@@ -375,3 +375,6 @@ html:not(.js) .audit-form { display: none; }
 .author-box p { margin: 6px 0 0; color: var(--text); font-size: .95rem; }
 .guides .guides-more { margin-top: 22px; }
 .guides .guides-more a { color: var(--brand); font-weight: 600; }
+.post-hero .hero-content { max-width: 980px; margin: 0 auto; text-align: center; }
+.post-hero h1 { max-width: none; font-size: clamp(2rem, 4.6vw, 3.2rem); line-height: 1.12; text-wrap: balance; }
+.post-hero .eyebrow { display: block; }
