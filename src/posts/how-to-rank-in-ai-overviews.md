@@ -1,0 +1,64 @@
+---
+title: How to Rank in AI Overviews: What My GSC Data Shows
+h1: How to rank in AI Overviews: what my Search Console data shows
+description: How to rank in AI Overviews, based on Search Console data from client sites: what earns AI Overview visibility, why clicks can fall while rankings rise, and how to track it.
+date: 2026-11-30
+updated: 2026-11-30
+order: 5
+kicker: AI Overviews
+semantic: Google AI Overviews, AI Mode, SGE, featured snippet, zero-click searches, Generative AI features report, informational queries, AI citations, structured data, E-E-A-T
+keyword: how to rank in ai overviews
+image: /images/blog/how-to-rank-in-ai-overviews.webp
+imageAlt: How to rank in AI Overviews: what Search Console data shows
+cases: print-shop-ai-overview-recovery, uk-furniture-ai-search-visibility, ecommerce-rankings-australia
+---
+I can't promise anyone a spot in Google AI Overviews, and I'd be wary of anyone who does. Google decides which pages to use, the answer changes with the wording of the question, and two people can see different results.
+
+What I can do is show you what I've seen in Search Console across client sites since Google added AI features data to it. Some of it is encouraging. Some of it is uncomfortable, especially if your traffic depends on blog posts.
+
+## How AI Overviews choose pages
+
+Google's own guidance is fairly plain. AI Overviews, which started life as SGE, and the newer AI Mode use the same systems as regular search. A page has to be indexed and eligible to appear with a snippet before it can be used. There's no special markup or file that gets you in.
+
+So the starting point for ranking in AI Overviews is ranking in normal search for the question, and ideally being the kind of page that would win a featured snippet. If your page isn't on Google's radar for that query, it's very unlikely to be cited.
+
+## What I've seen earn AI Overview visibility
+
+On a New York print shop's site, most AI Overview visibility comes from how-to guides. Paper types, print sizes, finishing questions. One guide on poster sizes went from about 300 to about 8,300 AI features impressions between two eight-week windows. It answers a common question quickly and plainly, near the top of the page, with the sizes laid out clearly.
+
+That pattern repeats. The pages that show up most in AI features tend to:
+
+- Answer one specific question, early
+- Lay out facts in a list or table that's easy to lift
+- Come from a site that already ranks for related topics and shows clear E-E-A-T signals, like a named author
+- Use structured data that matches what's on the page
+- Be easy for crawlers to reach and read
+
+Over the same windows, the print shop's total AI features impressions rose 84%, after a sharp drop in July that it still hasn't fully recovered from. The [print shop case study](/case-studies/print-shop-ai-overview-recovery/) shows both, and it also shows how much of the gain depends on that one guide.
+
+## Make sure Google can actually read the page
+
+This sounds obvious, but it catches sites out. A UK furniture store I audited was blocking several AI crawlers in robots.txt, and its firewall was refusing visitors that weren't normal browsers. Its AI features impressions grew 67% over the last three months compared with the three before. The [furniture store case study](/case-studies/uk-furniture-ai-search-visibility/) explains why I can't tie that growth to one specific change.
+
+If you only check one thing technically, check that your important content is in the HTML and not hidden behind JavaScript or a pop-up.
+
+## The uncomfortable part: rankings up, clicks down
+
+On an Australian football store, average position improved from 13.9 to 8.5 year on year, and clicks rose 33%. Then clicks started sliding back towards last year's level, even though rankings held. When I looked at the queries, AI Overviews were answering the informational queries the store's blog ranked for. People got the answer on Google and didn't need to visit. Zero-click searches, at scale.
+
+That's the risk for any site whose traffic mostly comes from informational content. Earning citations in the AI Overview can mean more impressions and fewer visits, at least for that kind of search intent. My recommendation for that store was to build proper category pages for what people search when they're ready to buy, which I've written about in [category pages vs blog posts](/blog/category-pages-vs-blog-posts/). The store's numbers are in the [e-commerce case study](/case-studies/ecommerce-rankings-australia/).
+
+## How to track AI Overview visibility
+
+In Search Console, open Performance and then Generative AI features. You'll see impressions in Google's AI features, broken down by page. There are no clicks in this report, so I always read it next to the normal Performance report for the same pages.
+
+A few habits that keep the data honest:
+
+- Compare equal windows, like 8 weeks against the 8 before
+- Don't start a comparison before 18 May 2026, when the report's data begins
+- Look at which pages drive the change. One page can carry the whole total.
+- Check whether clicks moved the same way. Often they don't.
+
+If you want the bigger picture of how this fits with normal SEO, I've also written about [AEO vs SEO](/blog/aeo-vs-seo/).
+
+If you'd like me to look at your site's AI Overview data and tell you what's driving it, put your website in the form below and I'll do a free audit.

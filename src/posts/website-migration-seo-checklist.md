@@ -4,15 +4,17 @@ h1: Website migration SEO checklist, from two real launches
 description: A website migration SEO checklist built from two real launches: a domain change and a site rebuild. Redirects, internal links, schema, Search Console and what I'd do differently.
 date: 2026-11-30
 updated: 2026-11-30
+order: 3
 kicker: Site migrations
+semantic: 301 redirects, redirect map, domain change, site relaunch, URL structure, canonical tags, XML sitemap, Change of Address tool, 404 errors, indexing, organic traffic
 keyword: website migration seo checklist
 image: /images/blog/website-migration-seo-checklist.webp
 imageAlt: Website migration SEO checklist: old domain to new domain
 cases: car-dealer-domain-migration, surgical-practice-site-rebuild
 ---
-I've been pulled into two migrations this year after they'd already gone live. One was a car dealership moving to a new domain after a rebrand. The other was a surgical practice that rebuilt its website and changed most of its URLs.
+I've been pulled into two migrations this year after they'd already gone live. One was a domain change for a car dealership after a rebrand. The other was a surgical practice whose site relaunch changed most of its URL structure.
 
-Neither was a disaster. Both had problems nobody spotted on launch day, and both taught me something about what a migration checklist actually needs.
+Neither was a disaster for organic traffic in the end. Both had problems nobody spotted on launch day, and both taught me something about what a migration checklist actually needs.
 
 Here's the checklist I use now, split into before, launch day and the weeks after.
 
@@ -28,7 +30,7 @@ When the surgical practice relaunched, 17 URLs that were still ranking on Google
 
 ### Map every old URL to its closest new page
 
-For each URL on your list, write down where it should go. Pick the closest match. A treatment page goes to the new treatment page. A model page goes to the new model page.
+Build a redirect map: for each URL on your list, write down where it should go. Pick the closest match. A treatment page goes to the new treatment page. A model page goes to the new model page.
 
 Sending everything to the homepage is tempting because it's quick. Google tends to treat those as soft 404s, and the visitor lands somewhere that has nothing to do with what they clicked.
 
@@ -46,7 +48,7 @@ Old tag pages, author archives, empty categories, test pages left over from the 
 
 ### Test the redirects yourself
 
-Don't trust that they're working because someone said so. Take your URL list and check that every old URL returns a single 301 to the right page. Watch for chains, where one redirect leads to another, and loops.
+Don't trust that they're working because someone said so. Take your URL list and check that every old URL returns a single 301 to the right page. 301 redirects are permanent, which is what you want for a migration. Watch for chains, where one redirect leads to another, and loops.
 
 On the dealership, the redirect layer was actually done well: one hop, path kept, no slug changes. The problems were elsewhere.
 
@@ -60,11 +62,11 @@ Other places to check: author profile URLs, social profile links, PDFs and price
 
 ### Check the Google Business Profile links
 
-For a local business this matters more than almost anything else. Both website links on the surgeon's profile were broken after the relaunch. That's the link patients tap right before they call. Check it the same day you launch.
+For a local business this matters more than almost anything else, which is why it's the first item in my [SEO checklist for doctors](/blog/seo-for-doctors-checklist/). Both website links on the surgeon's profile were broken after the relaunch. That's the link patients tap right before they call. Check it the same day you launch.
 
 ### Update the sitemap and canonicals
 
-The new sitemap should list only new URLs that return a 200. Canonical tags should point to the new pages, not the old ones. Submit the new sitemap in Search Console.
+The new XML sitemap should list only new URLs that return a 200. Canonical tags should point to the new pages, not the old ones. Submit the new sitemap in Search Console. If you changed domains, also use the Change of Address tool in the old domain's Search Console settings, which tells Google the move is deliberate.
 
 ## The weeks after
 
@@ -78,7 +80,7 @@ For the surgical practice, clicks over the last three months dipped as the new s
 
 ### Use the migration to fix what was missing
 
-A new site is a good time to add what the old one never had. On the dealership, that meant AutoDealer structured data for both branches, internal links on posts that had none, merging a duplicate price post into the main price page, and proper alt text on the model images.
+A new site is a good time to add what the old one never had, including the structured data and answer-first pages from my [AI search optimization checklist](/blog/ai-search-optimization-checklist/). On the dealership, that meant AutoDealer structured data for both branches, internal links on posts that had none, merging a duplicate price post into the main price page, and proper alt text on the model images.
 
 ### Check for things that shouldn't be there
 

@@ -77,7 +77,7 @@ export function loadPosts(dir) {
       words,
       minutes: Math.max(1, Math.round(words / 220)),
     };
-  }).sort((a, b) => b.date.localeCompare(a.date));
+  }).sort((a, b) => b.date.localeCompare(a.date) || (Number(b.order) || 0) - (Number(a.order) || 0));
 }
 
 export const fmtDate = (iso) => new Date(`${iso}T00:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });

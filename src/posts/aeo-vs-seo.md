@@ -1,0 +1,63 @@
+---
+title: AEO vs SEO: What Actually Changes, From Client Work
+h1: AEO vs SEO: what actually changes, and what doesn't
+description: AEO vs SEO explained from client work: where answer engine optimization overlaps with SEO, the few things that are genuinely different, and how I split the time.
+date: 2026-11-30
+updated: 2026-11-30
+order: 4
+kicker: AI search
+semantic: answer engine optimization, generative engine optimization, featured snippets, zero-click searches, AI Overviews, voice search, structured data, E-E-A-T, SERP, search intent
+keyword: aeo vs seo
+image: /images/blog/aeo-vs-seo.webp
+imageAlt: AEO vs SEO: what actually changes
+cases: healthcare-ai-assistant-visibility, print-shop-ai-overview-recovery
+---
+Recently I saw an OpenAI job listing for a "Growth Marketing Manager, B2B SEO and AEO". OpenAI, of all companies, hiring for SEO. I posted about it on LinkedIn because it said something the "SEO is dead" crowd keeps missing.
+
+The people building AI search still want someone who understands search. They just added three letters to the job title.
+
+So when clients ask me whether they need AEO instead of SEO, my answer is usually that they need the same SEO, done more carefully in a few specific places. Here's what I mean.
+
+## What AEO means
+
+AEO stands for answer engine optimization. It's the work of getting your content used as the answer, whether that's in a Google AI Overview, AI Mode, featured snippets, ChatGPT, Perplexity or voice search.
+
+SEO is the broader job of getting found in search at all. Crawling, indexing, ranking on the SERP, earning the click.
+
+You'll also hear GEO, generative engine optimization. In practice people use AEO and GEO for the same thing. I don't think the label matters much. I've written separately about the [5-step checklist I use for AI search](/blog/ai-search-optimization-checklist/), and you'll notice most of it is ordinary SEO.
+
+## Where they overlap, which is most of the way
+
+Google has said its AI features rely on the same systems as normal search, and that a page has to be indexed and eligible to show a snippet before it can appear in them. So everything that stops a page ranking also stops it being used as an answer.
+
+That covers the usual list. Crawlers can reach the page. It loads properly. It's indexed. It has a clear topic, a sensible title, a structure that makes sense, and links from the rest of your site. It matches the search intent behind the query. It's from a source people trust, which is what E-E-A-T is really about.
+
+If those basics are broken, no amount of "AEO" fixes it. On most sites I audit, this is still where the biggest problems are.
+
+## What's genuinely different
+
+There are a few places where answer engines are stricter than classic search, and those are where I spend extra time.
+
+The first is where the answer sits. A page can rank well with its key information halfway down. An AI answer pulls a passage, so if your answer only appears after three paragraphs of warm-up, it often gets skipped. I move the direct answer up under each heading.
+
+The second is entity clarity. AI systems need to know who you are before they'll cite you. That means structured data that matches the page, consistent business details everywhere, and clear authorship, especially on health, legal and money topics. For a healthcare non-profit I work with, a lot of the AI work was exactly this: describing the organisation, its services and every branch in structured data.
+
+The third is the click. With classic SEO, ranking usually meant traffic. With AI answers, people often get what they need without visiting. These zero-click searches aren't new, featured snippets did the same thing, but AI answers do it for far more queries. I've seen a store's rankings improve while its clicks slid back, because AI Overviews were answering the informational questions its blog used to get visits from. I wrote about that pattern in [how to rank in AI Overviews](/blog/how-to-rank-in-ai-overviews/).
+
+## How you measure each one
+
+This is the part that has properly changed.
+
+For SEO, I still use the normal Search Console Performance report: clicks, impressions, position.
+
+For AEO, Search Console now has a Generative AI features report. It shows impressions only, no clicks. In GA4, there's an AI Assistant channel that groups visits from assistants such as ChatGPT. For the healthcare client, those visits went from 94 to 183 over 90 days, which you can see in the [AI assistant case study](/case-studies/healthcare-ai-assistant-visibility/). Small numbers, but measurable for the first time.
+
+For a New York print shop, AI features impressions rose 84% over eight weeks after a sharp drop in July. The [print shop case study](/case-studies/print-shop-ai-overview-recovery/) shows both the drop and the climb back, because a chart that only shows the good part isn't much use to anyone.
+
+## How I split the time
+
+On a typical site, I'd say most of my time still goes on SEO foundations. The AEO-specific work, answer placement, entity data and AI measurement, sits on top of that and takes less time than people expect.
+
+The mistake I see is the reverse. A business pays for something sold as AEO while its robots.txt blocks crawlers, its service pages have no internal links, and half its URLs redirect twice. Fix those first.
+
+If you'd like me to check where your site stands on both, put your website in the form below and I'll do a free audit.

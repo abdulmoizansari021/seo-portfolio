@@ -4,21 +4,23 @@ h1: AI search optimization: the 5-step checklist I use on client sites
 description: The AI search optimization checklist I run on client sites: crawler access, schema, answer-first pages, internal links and tracking AI visibility in GSC and GA4.
 date: 2026-11-30
 updated: 2026-11-30
+order: 1
 kicker: AI search
+semantic: generative engine optimization, GEO, LLM SEO, AI Overviews, AI Mode, ChatGPT, Perplexity, Gemini, structured data, schema markup, robots.txt, AI crawlers, E-E-A-T, AI citations, Search Console, GA4
 keyword: ai search optimization
 image: /images/blog/ai-search-optimization-checklist.webp
 imageAlt: AI search optimization checklist: access, identity, answers, paths, measure
 cases: healthcare-ai-assistant-visibility, print-shop-ai-overview-recovery, uk-furniture-ai-search-visibility
 ---
-Almost every client who asks me about "AI search" this year expects me to install something. A file, a plugin, some kind of trick. I get why. The industry has been selling it that way.
+Almost every client who asks me about "AI search" this year, or GEO, or LLM SEO, depending on what they've been reading, expects me to install something. A file, a plugin, some kind of trick. I get why. The industry has been selling it that way.
 
-What I actually end up doing is mostly old SEO work. Fixing what blocks crawlers, making the site say clearly who the business is, getting pages to answer the question near the top, and linking things properly. The only part that's genuinely new is measurement, and I'll get to that at the end.
+What I actually end up doing is mostly old SEO work. Fixing what blocks crawlers, making the site say clearly who the business is, getting pages to answer the question near the top, and linking things properly. The only part that's genuinely new is measurement, and I'll get to that at the end. If you're still sorting out the labels, I've written about [AEO vs SEO](/blog/aeo-vs-seo/) separately.
 
-Here's the order I go in.
+It applies whether you care about Google AI Overviews and AI Mode, or about assistants like ChatGPT, Perplexity and Gemini. Here's the order I go in.
 
 ## 1. Check that AI crawlers can get in
 
-I always start with robots.txt, because I've seen too many sites block the crawlers and then wonder why they never show up in AI answers.
+I always start with robots.txt, because I've seen too many sites block the crawlers and then wonder why they never get citations in AI answers.
 
 Open yourdomain.com/robots.txt and look for any rules mentioning GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot or Google-Extended. Some sites added these blocks in 2023 when everyone was worried about AI training, and nobody has looked at the file since. Allow or block them on purpose, whichever fits your business.
 
@@ -30,7 +32,7 @@ One more thing here. If your prices or FAQs only load after JavaScript runs, or 
 
 AI answers are built around entities. A clinic, a dealership, a person. If your site is vague about what you are, the AI fills the gap with someone else's information.
 
-So I add Organization or LocalBusiness schema that matches what's written on the page: name, address, phone, services, the areas you cover. I link the official profiles through sameAs, things like the Google Business Profile and LinkedIn page. Where a more specific type exists I use it. MedicalOrganization for a clinic, AutoDealer for a car showroom.
+So I add Organization or LocalBusiness schema markup that matches what's written on the page: name, address, phone, services, the areas you cover. I link the official profiles through sameAs, things like the Google Business Profile and LinkedIn page. Where a more specific type exists I use it. MedicalOrganization for a clinic, AutoDealer for a car showroom.
 
 I only add FAQ markup when the questions are actually visible on the page. Marking up hidden FAQs is asking for trouble.
 
@@ -42,9 +44,9 @@ AI systems quote passages. They don't read your whole page and summarise your br
 
 When I review a page, I look at each heading and ask whether the first sentence under it answers that heading. Most of the time it doesn't. It warms up first. So we move the answer up and let the explanation follow.
 
-A few other habits that help: headings written the way people actually search, short lists for steps, a table when you're comparing prices or options, and dates on anything that changes. On health, legal or money pages, show who wrote or reviewed the content.
+A few other habits that help: headings written the way people actually search, short lists for steps, a table when you're comparing prices or options, and dates on anything that changes. On health, legal or money pages, show who wrote or reviewed the content. That's the E-E-A-T side of things, and AI answers lean on it heavily for those topics.
 
-A quick test you can do today: search the question you want to own, read the AI Overview, and look at whose page gets cited. Then compare it honestly with yours.
+A quick test you can do today: search the question you want to own, read the AI Overview, and look at whose page gets cited. I go deeper into this in [how to rank in AI Overviews](/blog/how-to-rank-in-ai-overviews/). Then compare it honestly with yours.
 
 ## 4. Link your guides to the pages that make money
 
@@ -66,7 +68,7 @@ For the healthcare client, visits from AI assistants went from 94 to 183 in 90 d
 
 ## A few things I'd skip
 
-I don't recommend paying for special "AI files" or plugins sold as a shortcut. Google's own guidance says its AI features don't need any special markup or files.
+I don't recommend paying for special "AI files" or plugins sold as a shortcut, and that includes llms.txt as a ranking fix. If you want one for other tools, fine, but don't expect it to change your generative engine optimization results. Google's own guidance says its AI features don't need any special markup or files.
 
 I also wouldn't rewrite your whole site to sound "AI friendly". Clear writing works for people and for machines. And claiming your business on an AI platform is worth doing to keep your details right, but don't expect it to make the AI recommend you.
 

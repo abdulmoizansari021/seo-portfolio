@@ -4,21 +4,23 @@ h1: SEO for doctors: the clinic checklist I actually use
 description: SEO for doctors and clinics, from real healthcare projects: Google Business Profile fixes, doctor pages, medical schema, treatment content and what to check after a rebuild.
 date: 2026-11-30
 updated: 2026-11-30
+order: 2
 kicker: Healthcare SEO
+semantic: medical SEO, healthcare SEO, local SEO for doctors, Google Business Profile, Google Maps, patient reviews, YMYL, E-E-A-T, Physician schema, clinic website, NAP
 keyword: seo for doctors
 image: /images/blog/seo-for-doctors-checklist.webp
 imageAlt: SEO for doctors: the clinic checklist
 cases: interventional-radiology-visibility, surgical-practice-site-rebuild, healthcare-ngo-organic-growth
 ---
-Most of my work this year has been on healthcare websites. A blood bank and lab network, an interventional radiologist, a two-surgeon practice. Different specialties, but the problems keep repeating.
+Most of my work this year has been healthcare SEO. A blood bank and lab network, an interventional radiologist, a two-surgeon practice. Different specialties, but the problems keep repeating.
 
 The doctor is usually excellent. The website usually undersells them. And the one link patients tap right before they call is often broken.
 
-This is the checklist I go through when a clinic or a doctor asks me to look at their SEO. I've put it in the order I'd fix things, starting with the stuff that costs patients today.
+This is the checklist I go through when a clinic or a doctor asks me to look at their medical SEO. I've put it in the order I'd fix things, starting with the stuff that costs patients today.
 
 ## 1. Start with the Google Business Profile
 
-For a local practice, the Google Business Profile does more work than the website. It's what shows up on Maps, and it's where people tap Call, Directions or Website.
+For a local practice, the Google Business Profile does more work than the clinic website. It's what shows up on Google Maps, and it's where people tap Call, Directions or Website. Local SEO for doctors starts here.
 
 So that's where I look first.
 
@@ -29,14 +31,15 @@ After that, I go through:
 - The primary category. Does it match what patients search for, or is it a broad label that hides the specialty?
 - The business name. It should be the real name. Stuffing keywords like "best surgeon Islamabad" into it can get the profile suspended.
 - Services. List the actual procedures, in the words patients use.
-- Hours and phone number. Make sure they're right today, not just correct on the day the profile was set up.
+- Hours and phone number. Make sure they're right today, and that your name, address and phone (NAP) match exactly across the profile, the website and directories.
+- Patient reviews. Ask for them consistently and reply to them, including the negative ones, without sharing any patient details.
 - Questions and answers. Answer the questions people ask before booking: fees, timings, whether they need a referral.
 
 None of this is clever. It just has to be right.
 
 ## 2. Give every doctor a real page
 
-Health is what Google calls a "Your Money or Your Life" topic. It holds these pages to a higher standard, and a big part of that is knowing who is behind the advice.
+Health is what Google calls a "Your Money or Your Life" (YMYL) topic. It holds these pages to a higher standard, and a big part of that is E-E-A-T: knowing who is behind the advice and whether they're qualified to give it.
 
 Every doctor should have their own page with their full name, qualifications, specialty, where they practise and when. A photo helps. So does a short, plain description of what they treat.
 
@@ -57,11 +60,11 @@ For the radiologist's site, I deployed Physician and MedicalClinic schema across
 
 ## 4. Write about treatments the way patients search
 
-Patients don't search the way doctors talk. They search for symptoms, costs, recovery time and "is it painful". If your site only describes procedures in clinical terms, it misses most of those searches.
+Patients don't search the way doctors talk, and matching their search intent matters more than clinical precision in a heading. They search for symptoms, costs, recovery time and "is it painful". If your site only describes procedures in clinical terms, it misses most of those searches.
 
 A few things that help:
 
-- One page per treatment, not one long page listing everything
+- One page per treatment, not one long page listing everything, with a clear way to book an appointment
 - Answer the common questions directly: what it is, who it's for, how long recovery takes, what it costs or where to find the price
 - Be careful with claims. Avoid words like "painless", "guaranteed" or "permanent cure". They're risky for patients and they hurt trust.
 - Have a doctor review medical content, and say so on the page
@@ -82,7 +85,7 @@ Clinics redesign their websites more often than you'd think, and a rebuild is th
 
 When the surgical practice relaunched, 17 pages that still ranked on Google started returning errors, and the main service page redirected to a blog post. I checked every ranking URL against the new site and set up 23 redirects. Year on year, the site's clicks still grew 83%, although the months right around the launch were weaker, which the [surgical practice case study](/case-studies/surgical-practice-site-rebuild/) is honest about.
 
-If you're planning a new website, get the list of pages that currently bring in traffic before anything goes live. It takes an afternoon and saves months.
+If you're planning a new website, get the list of pages that currently bring in traffic before anything goes live. My [website migration SEO checklist](/blog/website-migration-seo-checklist/) covers the rest. It takes an afternoon and saves months.
 
 ## Where I'd start if I were you
 

@@ -1,0 +1,63 @@
+---
+title: Category Page SEO: Why Blogs Can't Rank for Buying Searches
+h1: Category pages vs blog posts: why your blog can't rank for buying searches
+description: Ecommerce category page SEO from real store data: why a blog post or product page can't rank for buying searches, how to check the SERP first, and what to build instead.
+date: 2026-11-30
+updated: 2026-11-30
+order: 6
+kicker: E-commerce SEO
+semantic: category page SEO, collection pages, product listing pages, search intent, commercial intent, transactional keywords, Shopify, WooCommerce, product schema, ItemList, keyword gap
+keyword: ecommerce category page seo
+image: /images/blog/category-pages-vs-blog-posts.webp
+imageAlt: Category pages vs blog posts for ecommerce SEO
+cases: ecommerce-rankings-australia
+---
+One of my most-viewed LinkedIn posts was a small comic about a request I hear all the time. A client asks, "Can we write a blog post to rank for perfume for men?"
+
+It's a fair question. Blog posts are easy to publish and they feel like SEO. But the person searching "perfume for men" wants to see perfumes, with prices, and pick one. That's commercial intent, close to transactional, and Google knows it, so it shows category pages from stores. A blog post is the wrong kind of page for that search, however well it's written.
+
+This search intent mismatch is one of the most common things I find on e-commerce sites, and it's usually quick to diagnose once you know where to look.
+
+## Look at what Google already shows
+
+Before deciding what to build, search the keyword yourself and look at the first page.
+
+If it's mostly store category pages (Shopify calls them collection pages, other platforms call them product listing pages), you need one. If it's mostly guides and articles, a blog post makes sense. If it's individual products, a product page can work.
+
+Google has already told you what kind of page it thinks answers the search. Fighting that rarely works.
+
+## The internal links that didn't move anything
+
+On an Australian football store I work with, there was a buying search with about 6,600 searches a month in Semrush, at a difficulty of 16. That's a very winnable keyword.
+
+In July, we pointed nine internal links at the store's single product page for it. Nothing moved. When I looked at the search results properly, every result on page one was a category page from another store. A single product page wasn't the kind of page Google wanted to show there, no matter how many links it had.
+
+The fix I recommended was a proper category page for that product type. It was deferred at the time, which happens. But it's a good example of internal links not being able to fix the wrong page type.
+
+## The search the store had no page for
+
+While running a keyword gap in Semrush for the same store, I found a product category with roughly 14,800 searches a month in Australia, at a difficulty of 11. The store already sold that product. It just had no category page for it, so the product only ranked on a handful of impressions.
+
+That's the kind of gap I look for first on any store. Products you already sell, searched in volume, with no page built around them. It's often the cheapest win available, because the stock, the photos and the reviews already exist.
+
+## Why this matters more now
+
+Most of that store's search traffic came from blog articles. After I fixed its structured data and linked the articles to products, average position went from 13.9 to 8.5 year on year and clicks rose 33%. You can see it in the [e-commerce case study](/case-studies/ecommerce-rankings-australia/).
+
+Then clicks started slipping back, even though rankings held. AI Overviews were answering the informational questions the blog ranked for. I've written more about that in [how to rank in AI Overviews](/blog/how-to-rank-in-ai-overviews/).
+
+Informational traffic is the traffic AI answers take first. Category pages sit on searches where people want to browse and buy, which an AI summary can't do for them. For a store, that makes category page SEO more important every month.
+
+## What a good category page needs
+
+A category page doesn't have to be fancy. It needs to be the best page on the web for browsing that type of product.
+
+- A clear heading that matches the search, like "Men's perfume" rather than a clever collection name
+- The products, with prices, filters and stock status visible
+- A short intro at the top and a few useful lines lower down, like sizing help or how to choose. Not 2,000 words of filler.
+- Links from your blog posts about that topic, pointing to the category
+- Collection or ItemList structured data, and clean product schema on each product
+
+If your store sells on Shopify or WooCommerce and most of your traffic comes from the blog, it's worth checking which buying searches you have no page for. I've put more on how I approach stores on my [e-commerce SEO page](/ecommerce-seo-pakistan/).
+
+If you'd like me to run that check on your store, put your website in the form below and I'll do a free audit.

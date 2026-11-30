@@ -373,3 +373,5 @@ html:not(.js) .audit-form { display: none; }
 .author-box b { color: var(--ink); }
 .author-box b a { color: var(--ink); }
 .author-box p { margin: 6px 0 0; color: var(--text); font-size: .95rem; }
+.guides .guides-more { margin-top: 22px; }
+.guides .guides-more a { color: var(--brand); font-weight: 600; }

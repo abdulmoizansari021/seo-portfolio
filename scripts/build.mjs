@@ -199,6 +199,16 @@ function caseCard(c, i) {
 </article></div></div>`;
 }
 
+const postCard = (p, i = 0) => `<article class="post-card rv" style="--i:${i % 3}">
+<a class="post-img" href="/blog/${p.slug}/" tabindex="-1" aria-hidden="true"><img src="${esc(p.image)}" alt="" width="1200" height="630" loading="lazy" decoding="async"></a>
+<div class="post-body"><span class="kicker">${esc(p.kicker || "SEO")} &middot; <time datetime="${p.date}">${fmtDate(p.date)}</time> &middot; ${p.minutes} min read</span>
+<h3><a href="/blog/${p.slug}/">${esc(p.h1)}</a></h3>
+<p>${esc(p.description)}</p></div>
+</article>`;
+// "Related guides" block: posts whose front matter lists any of these case slugs.
+const guidesFor = (slugs) => posts.filter((p) => p.cases.some((c) => slugs.includes(c))).slice(0, 3);
+const guidesBlock = (list, title = "Related guides") => list.length ? `<section class="guides"><div class="wrap">${head("Blog", title)}<div class="post-grid">${list.map(postCard).join("\n")}</div><p class="guides-more"><a href="/blog/">All guides on the blog</a></p></div></section>` : "";
+
 // A filter is only worth a button if it narrows the list.
 const tagCounts = caseStudies.flatMap((c) => c.tags).reduce((m, t) => m.set(t, (m.get(t) || 0) + 1), new Map());
 const allTags = ["All", ...[...tagCounts].filter(([, n]) => n < caseStudies.length).map(([t]) => t)];
@@ -388,6 +398,7 @@ ${head("FAQ", "Questions clients ask")}
 <div class="faq">${faq.map((f) => `<details class="rv"><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join("")}</div>
 </div></section>
 
+${guidesBlock(posts.slice(0, 3), "Latest from the blog")}
 ${contactBlock("Is your website traffic dropping?", "Fewer clicks, fewer leads, rankings slipping and no clear reason why. Enter your website and email and I will do a free SEO audit, then tell you exactly why your traffic dropped and what to fix first to get it back.")}
 `,
 });
@@ -504,6 +515,7 @@ ${caseFx}
 <section><div class="note rv"><h2>Limits of this evidence</h2><ul>${c.limitations.map((l) => `<li>${esc(l)}</li>`).join("")}</ul></div></section>
 
 </div>
+${guidesBlock(guidesFor([c.slug]), "Guides based on this project")}
 ${contactBlock("Want results like this for your brand?", "Send me your website for a free SEO audit. I will tell you what is holding it back and how I would approach it.")}`,
   });
 }
@@ -537,17 +549,13 @@ ${head("Proof", "Related case studies", l.proofIntro, true)}
 ${head("FAQ", "Questions clients ask")}
 <div class="faq">${l.faq.map((f) => `<details class="rv"><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join("")}</div>
 </div></section>
+${guidesBlock(guidesFor(l.cases))}
 ${contactBlock("Get a free audit of your website", "Enter your website and I will do a free SEO audit, then tell you what is holding it back and where I would start.")}`,
   });
 }
 
 
-const postCard = (p, i = 0) => `<article class="post-card rv" style="--i:${i % 3}">
-<a class="post-img" href="/blog/${p.slug}/" tabindex="-1" aria-hidden="true"><img src="${esc(p.image)}" alt="" width="1200" height="630" loading="lazy" decoding="async"></a>
-<div class="post-body"><span class="kicker">${esc(p.kicker || "SEO")} &middot; <time datetime="${p.date}">${fmtDate(p.date)}</time> &middot; ${p.minutes} min read</span>
-<h3><a href="/blog/${p.slug}/">${esc(p.h1)}</a></h3>
-<p>${esc(p.description)}</p></div>
-</article>`;
+
 
 const blogIndex = page({
   title: `SEO Blog: Practical Guides from Real Client Work | ${profile.name}`,
@@ -578,7 +586,7 @@ function postPage(p) {
       image: { "@type": "ImageObject", url: `${SITE}${p.image}`, width: 1200, height: 630 },
       author: { "@type": "Person", "@id": `${SITE}/#person`, name: profile.name, url: `${SITE}/about/`, jobTitle: profile.title },
       publisher: { "@id": `${SITE}/#person` }, datePublished: p.date, dateModified: p.updated, mainEntityOfPage: url,
-      isPartOf: { "@id": `${SITE}/blog/#blog` }, ...(p.keyword ? { keywords: p.keyword } : {}), wordCount: p.words, inLanguage: "en" },
+      isPartOf: { "@id": `${SITE}/blog/#blog` }, ...(p.keyword ? { keywords: [p.keyword, ...(p.semantic ? p.semantic.split(",").map((k) => k.trim()) : [])].join(", ") } : {}), wordCount: p.words, inLanguage: "en" },
     body: `
 <section class="hero-dark case-band post-hero">
 ${caseFx}
