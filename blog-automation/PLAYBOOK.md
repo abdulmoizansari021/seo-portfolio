@@ -19,7 +19,7 @@ Abdul Moiz does SEO for every kind of website, not one niche. Posts must relate 
 
 1. Take the top open topic in `topic-backlog.md` that does not repeat the last post's industry.
 2. Check its volume and difficulty are still current. Semrush MCP first (`phrase_these`, database `us` and `pk`); if it has no API units, use the Semrush website in Chrome (Keyword Overview, bulk mode, type comma-separated keywords, read the table). Record volume, KD and intent.
-3. Find 8 to 15 semantic keywords: Semrush related keywords / Keyword Magic Tool, plus "People also ask" and related searches on the Google results page.
+3. Find 8 to 15 semantic keywords (required, never skip): Semrush related keywords and Keyword Magic Tool, the entities and subtopics the top-ranking pages share, plus "People also ask" and related searches on the Google results page. Prefer terms a reader would expect to see, such as tools, platforms, schema types and related questions.
 4. When fewer than 6 topics remain in the backlog, research 10 more: seed Semrush with service terms and industries Moiz has documented work in (see memory files), keep KD under about 45 where possible, and add them to the backlog with volume, KD and the experience each can draw on. Write anonymised descriptions only.
 5. Once a month (first Monday), run a competitor gap: Semrush Keyword Gap between seoexpertinkarachi.online and 2 to 3 sites ranking for "seo expert in karachi" / "seo services in karachi". Add winnable informational gaps to the backlog and note the date in the log.
 6. Never invent a volume or difficulty. If no tool works, write "Data Required" and pick a topic that already has data.
@@ -66,7 +66,8 @@ Facts:
 - Topics with no documented experience are written as general guides with no client stories.
 
 SEO:
-- Primary keyword in title, H1, first 100 words, one H2 and the description. Use semantic keywords naturally; never stuff.
+- Primary keyword in title, H1, first 100 words, one H2 and the description.
+- Semantic keywords are mandatory: list 8 to 15 in the `semantic:` front matter and work at least 80% of them into the body text naturally, spread across sections (a term in a heading or a sentence where it genuinely belongs). Never stuff, never repeat one term to hit a count. They also feed the schema `keywords` automatically.
 - 3 to 5 in-text internal links (hard maximum 5): related posts, matching case studies, and once to the homepage or a landing page (`/local-seo-karachi/`, `/seo-for-doctors-clinics/`, `/ecommerce-seo-pakistan/`, `/services/`).
 - Supported Markdown only: `##`, `###`, paragraphs, `-` and `1.` lists, `[text](url)`, `>` quotes.
 
@@ -86,7 +87,7 @@ On Mondays only, pick 1 or 2 posts older than 14 days:
 
 ## Step 7: Build, check, publish
 
-1. `npm run build` then `npm run check`. Both must pass (no broken links, no private strings).
+1. `npm run build`, `npm run check` and `node scripts/semantic-check.mjs <slug>`. All three must pass (no broken links, no private strings, at least 8 semantic keywords with 80% used in the body).
 2. Also check: no "—" character in `src/posts/`, every JSON-LD block on the new post parses, the title is under 60 characters and the description under 161.
 3. Commit only the files you changed (`src/posts`, `public/images/blog`, `blog-automation`, and `scripts` only if you had to fix something):
    `git -c user.name="Abdul Moiz Ansari" -c user.email="abdulmoizansari021@gmail.com" commit -m "<message>"` ending with the line `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`.
