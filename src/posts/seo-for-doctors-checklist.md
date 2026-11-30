@@ -1,0 +1,91 @@
+---
+title: SEO for Doctors: The Clinic Checklist I Actually Use
+h1: SEO for doctors: the clinic checklist I actually use
+description: SEO for doctors and clinics, from real healthcare projects: Google Business Profile fixes, doctor pages, medical schema, treatment content and what to check after a rebuild.
+date: 2026-11-30
+updated: 2026-11-30
+kicker: Healthcare SEO
+keyword: seo for doctors
+image: /images/blog/seo-for-doctors-checklist.webp
+imageAlt: SEO for doctors: the clinic checklist
+cases: interventional-radiology-visibility, surgical-practice-site-rebuild, healthcare-ngo-organic-growth
+---
+Most of my work this year has been on healthcare websites. A blood bank and lab network, an interventional radiologist, a two-surgeon practice. Different specialties, but the problems keep repeating.
+
+The doctor is usually excellent. The website usually undersells them. And the one link patients tap right before they call is often broken.
+
+This is the checklist I go through when a clinic or a doctor asks me to look at their SEO. I've put it in the order I'd fix things, starting with the stuff that costs patients today.
+
+## 1. Start with the Google Business Profile
+
+For a local practice, the Google Business Profile does more work than the website. It's what shows up on Maps, and it's where people tap Call, Directions or Website.
+
+So that's where I look first.
+
+The first thing I check is whether the links still work. When a surgical practice I work with launched its new website in September, both website links on the lead surgeon's profile were broken. Nobody had noticed. Patients were tapping through to error pages at the exact moment they were deciding whether to book.
+
+After that, I go through:
+
+- The primary category. Does it match what patients search for, or is it a broad label that hides the specialty?
+- The business name. It should be the real name. Stuffing keywords like "best surgeon Islamabad" into it can get the profile suspended.
+- Services. List the actual procedures, in the words patients use.
+- Hours and phone number. Make sure they're right today, not just correct on the day the profile was set up.
+- Questions and answers. Answer the questions people ask before booking: fees, timings, whether they need a referral.
+
+None of this is clever. It just has to be right.
+
+## 2. Give every doctor a real page
+
+Health is what Google calls a "Your Money or Your Life" topic. It holds these pages to a higher standard, and a big part of that is knowing who is behind the advice.
+
+Every doctor should have their own page with their full name, qualifications, specialty, where they practise and when. A photo helps. So does a short, plain description of what they treat.
+
+Then connect that page to everything else. On the radiologist's site, every treatment post names the doctor as author and reviewer and links back to the doctor's profile. A reader can see straight away who wrote it and whether they're qualified to.
+
+## 3. Add medical structured data
+
+Structured data tells Google and AI systems what your pages are about in a format they don't have to guess at.
+
+For a clinic, this usually means:
+
+- Physician schema for each doctor, with their specialty
+- MedicalClinic or MedicalOrganization for the practice, with each location
+- MedicalProcedure on treatment pages
+- FAQ markup, but only where the questions are visible on the page
+
+For the radiologist's site, I deployed Physician and MedicalClinic schema across the site, MedicalProcedure and FAQ markup on each treatment page, and author and reviewer details on articles. Then I checked it in the validator and again on the live pages. Over the year-on-year window, the site's average position in Search Console went from 13.4 to 7.6. That came from a whole programme of work, schema being one piece of it. The [radiologist case study](/case-studies/interventional-radiology-visibility/) breaks it down.
+
+## 4. Write about treatments the way patients search
+
+Patients don't search the way doctors talk. They search for symptoms, costs, recovery time and "is it painful". If your site only describes procedures in clinical terms, it misses most of those searches.
+
+A few things that help:
+
+- One page per treatment, not one long page listing everything
+- Answer the common questions directly: what it is, who it's for, how long recovery takes, what it costs or where to find the price
+- Be careful with claims. Avoid words like "painless", "guaranteed" or "permanent cure". They're risky for patients and they hurt trust.
+- Have a doctor review medical content, and say so on the page
+
+Before writing anything new, I check what already exists. For the radiologist, I mapped 124 content ideas against the 88 posts already on the site, so no new post would compete with an old one.
+
+## 5. Link your blog to your treatment pages
+
+This is the most common gap I find. A clinic publishes helpful articles about a condition, and none of them link to the page where you can actually book that treatment.
+
+On the radiologist's site, I added 98 links across 16 posts, mostly from cost and information posts to the matching treatment pages. For the blood bank and lab network, the blog had 3 links to its test pages at the start. I added 84 links across 45 posts, each pointing to the specific test the post talks about. You can see the results in the [healthcare non-profit case study](/case-studies/healthcare-ngo-organic-growth/).
+
+I only link existing words in the text. I don't rewrite the doctor's content to squeeze a keyword in.
+
+## 6. Protect your rankings when you rebuild the site
+
+Clinics redesign their websites more often than you'd think, and a rebuild is the fastest way to lose rankings you spent years earning.
+
+When the surgical practice relaunched, 17 pages that still ranked on Google started returning errors, and the main service page redirected to a blog post. I checked every ranking URL against the new site and set up 23 redirects. Year on year, the site's clicks still grew 83%, although the months right around the launch were weaker, which the [surgical practice case study](/case-studies/surgical-practice-site-rebuild/) is honest about.
+
+If you're planning a new website, get the list of pages that currently bring in traffic before anything goes live. It takes an afternoon and saves months.
+
+## Where I'd start if I were you
+
+If you only have an hour this week, open your Google Business Profile on your phone and tap every button. Call, Directions, Website. Then search your main treatment plus your city and look at who shows up above you.
+
+If you'd like a proper look at your practice's SEO, put your website in the form below and I'll do a free audit. I also offer ongoing [SEO for doctors and clinics](/seo-for-doctors-clinics/) in Pakistan.
