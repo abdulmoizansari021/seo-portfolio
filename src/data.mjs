@@ -16,7 +16,7 @@ export const profile = {
   // Client-facing pitch used on the home page.
   promise: "More customers from Google and AI search",
   pitch:
-    "I help brands grow organic traffic, leads and sales through technical SEO, content strategy, local search and AI visibility. You see the results in your own Search Console and GA4, not in a slide deck.",
+    "I help businesses in any industry grow organic traffic, leads and sales through technical SEO, content strategy, local search and AI visibility. You see the results in your own Search Console and GA4, not in a slide deck.",
   // Optional: a WhatsApp number in international format (for example "923001234567") adds a WhatsApp button.
   whatsapp: "923000178901",
   // Optional: path to a portrait in public/ (for example "/images/moiz.webp"). It replaces the hero graph on desktop.
@@ -68,15 +68,17 @@ export const services = [
 ];
 
 export const audiences = [
-  "Clinics, hospitals and healthcare brands",
-  "Local service businesses",
+  "Any business that wants more customers from Google and AI search",
+  "Local service businesses and multi-branch brands",
   "E-commerce stores on Shopify and WooCommerce",
-  "B2B software and SaaS companies",
-  "Non-profits and education",
+  "B2B software, SaaS and POS companies",
+  "Clinics, hospitals and other YMYL websites",
+  "Schools, universities and non-profits",
+  "Agencies that need a hands-on white-label SEO specialist",
 ];
 
-// Industries with documented client work in the SEO workspace.
-export const industries = ["Healthcare and clinics", "E-commerce", "Automotive dealerships", "POS and ERP software", "Education", "Non-profits", "Restaurants and bakeries", "Printing and local services"];
+// Industries with documented client work in the SEO workspace (2025 to 2026).
+export const industries = ["Healthcare and clinics", "E-commerce", "Automotive dealerships", "Car rental", "POS and ERP software", "Accounting SaaS", "Education", "Non-profits", "Restaurants and bakeries", "Printing and signage", "Furniture and home", "Fragrance and beauty", "Sports equipment", "Electronics retail", "Construction", "Leather goods"];
 
 export const processSteps = [
   { step: "Access and baseline", text: "You share read access to Search Console and GA4. I record where you stand today, so every later claim has a starting point." },
@@ -89,13 +91,14 @@ export const promises = [
   { title: "Real data only", text: "Every number I report comes from your own Search Console and GA4. If a figure is not available, I say so instead of estimating it." },
   { title: "Hands-on execution", text: "I do not stop at recommendations. I deploy the schema, map the redirects and add the links myself." },
   { title: "No ranking guarantees", text: "Nobody controls Google's results. What I commit to is the work, the priorities and transparent measurement." },
-  { title: "Careful with sensitive topics", text: "Much of my work is in healthcare, where accuracy and trust signals matter as much as keywords." },
+  { title: "Every niche, its own rules", text: "I work across industries, and each one ranks differently: trust signals on health and finance pages, product data for stores, map visibility for local services. I adapt the plan to yours." },
 ];
 
 export const faq = [
   { q: "How long before I see results?", a: "It depends on your site's condition and your competition. Technical fixes can show up in Search Console within weeks; content and authority work usually takes several months. I set expectations from your own baseline data, not from averages." },
   { q: "Do you guarantee first-page rankings?", a: "No. Anyone who guarantees rankings is guessing. I commit to clear priorities, steady implementation and honest reporting from your own data." },
   { q: "What do you need from me to start?", a: "Read access to Google Search Console and GA4, access to your website (or a developer contact), and a clear idea of what you want more of: leads, sales, calls or bookings." },
+  { q: "Do you only work with healthcare or e-commerce websites?", a: "No. I do SEO for every kind of website. My case studies happen to include several healthcare and e-commerce sites, but I have also worked on car dealerships, car rental, POS and accounting software, schools, non-profits, restaurants, printing, furniture, construction and more. The fundamentals are the same; the priorities change by niche." },
   { q: "Do you work with businesses outside Pakistan?", a: "Yes. I work remotely and have worked on websites targeting Pakistan, Australia, the United Kingdom and the United States." },
   { q: "Which platforms do you work with?", a: "WordPress, WooCommerce, Shopify and Wix, plus custom sites where I work with your developer." },
   { q: "How much does it cost?", a: "It depends on the size of the site and the scope. Send me your website and goals and I will reply with a clear proposal." },
@@ -598,7 +601,7 @@ export const landings = [
     description: "Healthcare SEO for doctors, clinics, hospitals and labs in Pakistan: medical schema, trustworthy content, local visibility and results from live YMYL sites.",
     eyebrow: "Healthcare SEO · Pakistan",
     h1: "SEO for doctors and clinics in Pakistan",
-    lede: "SEO for doctors, clinics, hospitals and diagnostic labs: medical schema, trustworthy content and local visibility, from a specialist whose recent work is mostly on live healthcare sites.",
+    lede: "SEO for doctors, clinics, hospitals and diagnostic labs: medical schema, trustworthy content and local visibility, with results from live healthcare websites.",
     sections: [
       {
         h2: "Health websites are held to a higher standard",
@@ -610,7 +613,7 @@ export const landings = [
       {
         h2: "Results from Pakistani healthcare sites",
         paras: [
-          "Three of my six case studies are Pakistani healthcare websites. For a blood bank and laboratory network, Organic Search sessions grew 107.8% year on year in GA4. For an interventional radiologist, average position in Search Console moved from 13.4 to 7.6. For a two-surgeon practice, clicks rose 83% year on year through a full website rebuild.",
+          "Several of my case studies are Pakistani healthcare websites. For a blood bank and laboratory network, Organic Search sessions grew 107.8% year on year in GA4. For an interventional radiologist, average position in Search Console moved from 13.4 to 7.6. For a two-surgeon practice, clicks rose 83% year on year through a full website rebuild.",
         ],
       },
       {

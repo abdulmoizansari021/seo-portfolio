@@ -435,7 +435,7 @@ ${band({ crumbs: "About", eyebrow: `${profile.title} · ${profile.location}`, ti
 <div class="wrap">
 <section class="about-intro">${profile.photo ? `<img class="about-photo rv" src="${esc(profile.photo)}" alt="${esc(profile.name)}, SEO expert in Karachi" width="600" height="600" loading="lazy" decoding="async">` : ""}<div><h2>How I approach SEO</h2>
 <div class="prose rv"><p>I care about the numbers a business owner can check: clicks, sessions, leads and calls in their own accounts. That is why every result on this site links to the report it comes from, and why I label anything I cannot verify.</p>
-<p>Most of my recent work is in healthcare and other sensitive topics, where accuracy and trust signals matter as much as keywords. I also work with local businesses, e-commerce stores and software companies.</p></div></div></section>
+<p>I do SEO for every kind of website. Over the last few years that has meant car dealerships and rental companies, clinics and hospitals, online stores, POS and accounting software, schools, non-profits, restaurants, printers, furniture brands and construction firms. The fundamentals stay the same; what changes is which problems matter most in each niche, and I plan around that.</p></div></div></section>
 
 <section><h2>Experience</h2>
 <div class="timeline">
