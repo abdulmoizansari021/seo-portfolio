@@ -128,3 +128,24 @@ Lighthouse 12.8.2, mobile emulation with simulated slow 4G, local build, 29 Oct 
 | Case A | 98 | 100 | 100 | 100 | 2.0 s | 0 |
 
 Self-hosting the font (one 23 KB preloaded file; the 600 weight loads only if a page uses it) cut home LCP from 2.8 s with Google Fonts to 1.4 s. Re-run Lighthouse against the deployed URL for production figures.
+
+## Blog
+
+Posts live in `src/posts/<slug>.md`. Each file starts with front matter:
+
+```
+---
+title: SEO title (under 60 characters)
+h1: Visible headline
+description: Meta description (under 160 characters)
+date: 2026-11-30
+updated: 2026-11-30
+kicker: AI search
+keyword: primary keyword
+image: /images/blog/<slug>.webp
+imageAlt: Describe the featured image
+cases: case-slug-one, case-slug-two
+---
+```
+
+The body supports `##` and `###` headings, paragraphs, `-` and `1.` lists, `[text](url)` links and `>` quotes (see `scripts/blog.mjs`). The build writes `/blog/`, one page per post with BlogPosting schema, and adds them to the sitemap. Featured images (1200x630 WebP) go in `public/images/blog/`; the generator is `Desktop/SEO Agent/moiz-portfolio-blog-plan/featured-images/make.py`. A replaced image needs a new file name because `/images/` is cached for a year.

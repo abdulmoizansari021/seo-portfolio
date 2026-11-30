@@ -1,0 +1,73 @@
+---
+title: AI Search Optimization: My 5-Step Client Checklist
+h1: AI search optimization: the 5-step checklist I use on client sites
+description: The AI search optimization checklist I run on client sites: crawler access, schema, answer-first pages, internal links and tracking AI visibility in GSC and GA4.
+date: 2026-11-30
+updated: 2026-11-30
+kicker: AI search
+keyword: ai search optimization
+image: /images/blog/ai-search-optimization-checklist.webp
+imageAlt: AI search optimization checklist: access, identity, answers, paths, measure
+cases: healthcare-ai-assistant-visibility, print-shop-ai-overview-recovery, uk-furniture-ai-search-visibility
+---
+Almost every client who asks me about "AI search" this year expects me to install something. A file, a plugin, some kind of trick. I get why. The industry has been selling it that way.
+
+What I actually end up doing is mostly old SEO work. Fixing what blocks crawlers, making the site say clearly who the business is, getting pages to answer the question near the top, and linking things properly. The only part that's genuinely new is measurement, and I'll get to that at the end.
+
+Here's the order I go in.
+
+## 1. Check that AI crawlers can get in
+
+I always start with robots.txt, because I've seen too many sites block the crawlers and then wonder why they never show up in AI answers.
+
+Open yourdomain.com/robots.txt and look for any rules mentioning GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot or Google-Extended. Some sites added these blocks in 2023 when everyone was worried about AI training, and nobody has looked at the file since. Allow or block them on purpose, whichever fits your business.
+
+Then check the firewall. A UK furniture store I audited had robots.txt opting out of GPTBot, ClaudeBot and Google-Extended, and on top of that its firewall was refusing any visitor that wasn't a normal browser. Robots.txt alone wouldn't have told me that. Over the last three months, that store's impressions in Google's AI features went up 67%. I've written up the [furniture store case study](/case-studies/uk-furniture-ai-search-visibility/) with what it can prove and what it can't.
+
+One more thing here. If your prices or FAQs only load after JavaScript runs, or sit behind a location pop-up, some crawlers simply won't see them. I check the raw HTML for anything important.
+
+## 2. Make the site say who you are
+
+AI answers are built around entities. A clinic, a dealership, a person. If your site is vague about what you are, the AI fills the gap with someone else's information.
+
+So I add Organization or LocalBusiness schema that matches what's written on the page: name, address, phone, services, the areas you cover. I link the official profiles through sameAs, things like the Google Business Profile and LinkedIn page. Where a more specific type exists I use it. MedicalOrganization for a clinic, AutoDealer for a car showroom.
+
+I only add FAQ markup when the questions are actually visible on the page. Marking up hidden FAQs is asking for trouble.
+
+For a healthcare non-profit I work with, this meant describing the organisation, its blood bank, lab and clinic services, and every branch in structured data. That work sits behind the [AI assistant case study](/case-studies/healthcare-ai-assistant-visibility/).
+
+## 3. Put the answer near the top
+
+AI systems quote passages. They don't read your whole page and summarise your brand story. If the answer to a question is buried in paragraph six, it usually gets skipped.
+
+When I review a page, I look at each heading and ask whether the first sentence under it answers that heading. Most of the time it doesn't. It warms up first. So we move the answer up and let the explanation follow.
+
+A few other habits that help: headings written the way people actually search, short lists for steps, a table when you're comparing prices or options, and dates on anything that changes. On health, legal or money pages, show who wrote or reviewed the content.
+
+A quick test you can do today: search the question you want to own, read the AI Overview, and look at whose page gets cited. Then compare it honestly with yours.
+
+## 4. Link your guides to the pages that make money
+
+This one gets ignored a lot. Many sites get their AI visibility from blog guides, then never link those guides to the service or product pages that bring in leads.
+
+A New York print shop I worked on had 39 links from the blog to its service pages, and almost all of them went through redirects. I rebuilt that to 138 direct links, plus links between related guides. A few months later its AI Overview impressions were up 84% over eight weeks. I want to be careful with that one, though. The site had a big drop in July before this, and it still hasn't fully recovered. The [print shop case study](/case-studies/print-shop-ai-overview-recovery/) has the full picture, drop included.
+
+## 5. Measure it in your own data
+
+This is the part that changed in 2026. You no longer have to guess.
+
+In Google Search Console, go to Performance and open Generative AI features. It shows how often your site appeared in Google's AI features. It only shows impressions, no clicks, so I read it next to the normal Performance report.
+
+In GA4, open Traffic acquisition and look for the AI Assistant channel. That's where visits from AI assistants get grouped.
+
+When I compare, I use equal windows, like the last 8 weeks against the 8 weeks before, and I make sure the earlier window doesn't start before the report has data.
+
+For the healthcare client, visits from AI assistants went from 94 to 183 in 90 days, and those visitors had the highest engagement rate of any channel on the site. It's still a small number, and 183 visits won't change anyone's business yet. I mention it because it's real data and it's heading the right way.
+
+## A few things I'd skip
+
+I don't recommend paying for special "AI files" or plugins sold as a shortcut. Google's own guidance says its AI features don't need any special markup or files.
+
+I also wouldn't rewrite your whole site to sound "AI friendly". Clear writing works for people and for machines. And claiming your business on an AI platform is worth doing to keep your details right, but don't expect it to make the AI recommend you.
+
+If you'd like me to go through this on your site, put your website in the form below and I'll do a free audit.

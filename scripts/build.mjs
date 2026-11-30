@@ -8,9 +8,11 @@ import { COMPARE, profile, enquiry, verified, caseStudies, services, audiences, 
 import { rootCss, assertContrast, fxVars } from "../src/theme.mjs";
 import { heroFx } from "./theme-fx.mjs";
 import { readFileSync } from "node:fs";
+import { loadPosts, fmtDate } from "./blog.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const dist = path.join(root, "dist");
+const posts = loadPosts(path.join(root, "src/posts"));
 
 const DOMAIN = "https://seoexpertinkarachi.online";
 const rawSite = process.env.SITE_URL
@@ -79,7 +81,7 @@ const img = (file, alt, { eager = false, sizes = "(min-width: 760px) 50vw, 100vw
   const srcset = d.w > d.w720 ? ` srcset="/images/evidence/${file}-720.webp ${d.w720}w, /images/evidence/${file}.webp ${d.w}w" sizes="${sizes}"` : "";
   return `<img src="/images/evidence/${file}-720.webp"${srcset} alt="${esc(alt)}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async" width="${d.w720}" height="${d.h720}">`;
 };
-const SHORT = { yoy: "year on year", m3: "3 months vs previous", m6: "6 months vs previous", d60: "60 days vs previous", since: "since May 2026" };
+const SHORT = { yoy: "year on year", m3: "3 months vs previous", m6: "6 months vs previous", d60: "60 days vs previous", since: "since May 2026", t28: "vs first 28 days", w8: "8 weeks vs previous", d28: "28 days vs previous" };
 const typeOf = (m) => m.type || "yoy";
 
 const OG_IMAGE = "/images/og-seo-expert-karachi.jpg";
@@ -98,10 +100,11 @@ const leadEvents = `document.addEventListener("click", function (e) {
 // Trim to the last whole word under max, so meta descriptions never end mid-word.
 const clip = (t, max = 155) => t.length <= max ? t : `${t.slice(0, max).replace(/[\s,;:]+\S*$/, "")}...`;
 
-function page({ title, description, pathname, body, jsonld, crumb, ogType = "website" }) {
+function page({ title, description, pathname, body, jsonld, crumb, trail, ogType = "website", ogImage = OG_IMAGE, ogAlt = `${profile.name}, SEO expert in Karachi` }) {
   const url = `${SITE}${pathname}`;
   // BreadcrumbList for every inner page; the visible crumbs come from band() or the case hero.
-  const crumbs = crumb && { "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: `${SITE}/` }, { "@type": "ListItem", position: 2, name: crumb, item: url }] };
+  const steps = trail || (crumb ? [{ name: crumb, path: pathname }] : null);
+  const crumbs = steps && { "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: `${SITE}/` }, ...steps.map((st, i) => ({ "@type": "ListItem", position: i + 2, name: st.name, item: `${SITE}${st.path}` }))] };
   const ld = jsonld && crumbs ? { "@context": "https://schema.org", "@graph": [...(jsonld["@graph"] || [Object.fromEntries(Object.entries(jsonld).filter(([k]) => k !== "@context"))]), crumbs] } : jsonld;
   return `<!doctype html>
 <html lang="en">
@@ -121,12 +124,12 @@ addEventListener("load", function () { setTimeout(function () { var s = document
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:url" content="${url}">
-<meta property="og:image" content="${SITE}${OG_IMAGE}">
+<meta property="og:image" content="${SITE}${ogImage}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="${esc(profile.name)}, SEO expert in Karachi">
+<meta property="og:image:alt" content="${esc(ogAlt)}">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="${SITE}${OG_IMAGE}">
+<meta name="twitter:image" content="${SITE}${ogImage}">
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/fonts/barlow-semi-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -139,13 +142,13 @@ ${ld ? `<script type="application/ld+json">${JSON.stringify(ld)}</script>` : ""}
 <header class="site-head"><div class="wrap">
 <a class="logo" href="/"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="currentColor" stroke-width="3"/><path d="M9 20l5-5 4 4 6-7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>${esc(profile.name)}</a>
 <nav class="nav" aria-label="Main">
-<a href="/services/">Services</a><a href="/#results">Results</a><a href="/#case-studies">Case studies</a><a href="/about/">About</a><a href="/#faq">FAQ</a>
+<a href="/services/">Services</a><a href="/#results">Results</a><a href="/#case-studies">Case studies</a>${posts.length ? '<a href="/blog/">Blog</a>' : ""}<a href="/about/">About</a><a href="/#faq">FAQ</a>
 </nav>
 <div class="head-right"><div class="socials head-socials">${socialLinks()}</div>
 <button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu-panel" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path class="l1" d="M5 7h14"/><path class="l2" d="M5 12h14"/><path class="l3" d="M5 17h14"/></svg></button></div>
 </div>
 <div class="menu-panel" id="menu-panel" hidden>
-<nav aria-label="Menu"><a href="/">Home</a><a href="/services/">Services</a><a href="/#results">Results</a><a href="/#case-studies">Case studies</a><a href="/about/">About</a><a href="/#faq">FAQ</a></nav>
+<nav aria-label="Menu"><a href="/">Home</a><a href="/services/">Services</a><a href="/#results">Results</a><a href="/#case-studies">Case studies</a>${posts.length ? '<a href="/blog/">Blog</a>' : ""}<a href="/about/">About</a><a href="/#faq">FAQ</a></nav>
 <a class="btn btn-hero" href="#contact">Get in touch <span class="arr" aria-hidden="true">&rarr;</span></a>
 <p class="menu-mail"><a href="${mailto}">${esc(profile.email)}</a></p>
 </div></header>
@@ -153,7 +156,7 @@ ${ld ? `<script type="application/ld+json">${JSON.stringify(ld)}</script>` : ""}
 ${body}
 </main>
 <footer class="site-foot"><div class="wrap">
-<p>${esc(profile.name)}, ${esc(profile.title)}, Karachi. <a href="/services/">Services</a> &middot; ${landings.map((l) => `<a href="/${l.slug}/">${esc(l.crumb)}</a> &middot; `).join("")}<a href="/about/">About</a> &middot; <a href="${profile.cv}" download>CV</a></p>
+<p>${esc(profile.name)}, ${esc(profile.title)}, Karachi. <a href="/services/">Services</a> &middot; ${landings.map((l) => `<a href="/${l.slug}/">${esc(l.crumb)}</a> &middot; `).join("")}${posts.length ? '<a href="/blog/">Blog</a> &middot; ' : ""}<a href="/about/">About</a> &middot; <a href="${profile.cv}" download>CV</a></p>
 <p>Case study results come from projects delivered as Senior SEO Specialist at Digital Eggheads. Metrics come from Google Search Console, GA4 and Semrush screenshots captured on 28 to 29 Oct 2026; Semrush traffic is a modelled estimate. Client names are withheld until each client approves publication.</p>
 </div></footer>
 <dialog class="lb" id="lb" aria-labelledby="lb-title">
@@ -538,6 +541,69 @@ ${contactBlock("Get a free audit of your website", "Enter your website and I wil
   });
 }
 
+
+const postCard = (p, i = 0) => `<article class="post-card rv" style="--i:${i % 3}">
+<a class="post-img" href="/blog/${p.slug}/" tabindex="-1" aria-hidden="true"><img src="${esc(p.image)}" alt="" width="1200" height="630" loading="lazy" decoding="async"></a>
+<div class="post-body"><span class="kicker">${esc(p.kicker || "SEO")} &middot; <time datetime="${p.date}">${fmtDate(p.date)}</time> &middot; ${p.minutes} min read</span>
+<h3><a href="/blog/${p.slug}/">${esc(p.h1)}</a></h3>
+<p>${esc(p.description)}</p></div>
+</article>`;
+
+const blogIndex = page({
+  title: `SEO Blog: Practical Guides from Real Client Work | ${profile.name}`,
+  description: "Practical SEO guides on AI search, local SEO, technical fixes and Search Console, written from real client work in Pakistan, Australia, the UK and the US.",
+  pathname: "/blog/",
+  crumb: "Blog",
+  jsonld: { "@context": "https://schema.org", "@type": "Blog", "@id": `${SITE}/blog/#blog`, name: `${profile.name} SEO Blog`, url: `${SITE}/blog/`, author: { "@id": `${SITE}/#person` }, publisher: { "@id": `${SITE}/#person` }, inLanguage: "en",
+    blogPost: posts.map((p) => ({ "@type": "BlogPosting", headline: p.h1, url: `${SITE}/blog/${p.slug}/`, datePublished: p.date })) },
+  body: `
+${band({ crumbs: "Blog", eyebrow: "SEO blog", title: "Practical SEO, from real client work", lede: "Guides on AI search, local SEO, technical fixes and measurement. Every example comes from a real project, and every number links to its evidence." })}
+<div class="wrap"><section><div class="post-grid">${posts.map(postCard).join("\n")}</div></section></div>
+${contactBlock("Is your website traffic dropping?", "Enter your website and email and I will do a free SEO audit, then tell you why your traffic dropped and what to fix first.")}`,
+});
+
+function postPage(p) {
+  const url = `${SITE}/blog/${p.slug}/`;
+  const related = caseStudies.filter((c) => p.cases.includes(c.slug));
+  const more = posts.filter((x) => x.slug !== p.slug).slice(0, 3);
+  return page({
+    title: p.title,
+    description: p.description,
+    pathname: `/blog/${p.slug}/`,
+    trail: [{ name: "Blog", path: "/blog/" }, { name: p.h1, path: `/blog/${p.slug}/` }],
+    ogType: "article",
+    ogImage: p.image,
+    ogAlt: p.imageAlt,
+    jsonld: { "@context": "https://schema.org", "@type": "BlogPosting", "@id": `${url}#article`, headline: p.h1, description: p.description,
+      image: { "@type": "ImageObject", url: `${SITE}${p.image}`, width: 1200, height: 630 },
+      author: { "@type": "Person", "@id": `${SITE}/#person`, name: profile.name, url: `${SITE}/about/`, jobTitle: profile.title },
+      publisher: { "@id": `${SITE}/#person` }, datePublished: p.date, dateModified: p.updated, mainEntityOfPage: url,
+      isPartOf: { "@id": `${SITE}/blog/#blog` }, ...(p.keyword ? { keywords: p.keyword } : {}), wordCount: p.words, inLanguage: "en" },
+    body: `
+<section class="hero-dark case-band post-hero">
+${caseFx}
+<div class="wrap"><div class="hero-content" style="max-width:820px">
+<nav class="crumbs rise" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/blog/">Blog</a> / ${esc(p.kicker || "Post")}</nav>
+<span class="eyebrow rise" style="--dl:.06s;margin-top:18px">${esc(p.kicker || "SEO")}</span>
+<h1>${esc(p.h1)}</h1>
+<p class="post-meta rise" style="--dl:.16s">By <a href="/about/">${esc(profile.name)}</a>, ${esc(profile.title)} &middot; <time datetime="${p.date}">${fmtDate(p.date)}</time>${p.updated !== p.date ? ` &middot; Updated <time datetime="${p.updated}">${fmtDate(p.updated)}</time>` : ""} &middot; ${p.minutes} min read</p>
+</div></div>
+</section>
+<div class="wrap post-wrap">
+<figure class="post-cover"><img src="${esc(p.image)}" alt="${esc(p.imageAlt)}" width="1200" height="630" fetchpriority="high" decoding="async"></figure>
+${p.toc.length > 2 ? `<nav class="post-toc" aria-label="In this guide"><b>In this guide</b><ol>${p.toc.map((t) => `<li><a href="#${t.id}">${esc(t.text)}</a></li>`).join("")}</ol></nav>` : ""}
+<article class="post-content">${p.html}</article>
+<aside class="author-box">
+<img src="${esc(profile.cutoutSmall)}" alt="" width="84" height="84" loading="lazy">
+<div><b>Written by <a href="/about/">${esc(profile.name)}</a></b><p>${esc(profile.title)} in Karachi with 4+ years of experience and 20+ websites managed. Every result I mention links to its Search Console or GA4 evidence.</p></div>
+</aside>
+</div>
+${related.length ? `<section id="case-studies"><div class="wrap">${head("Proof", "Case studies behind this guide", "", true)}<div class="cards even">${related.map(caseCard).join("\n")}</div></div></section>` : ""}
+${more.length ? `<section><div class="wrap">${head("Blog", "More guides")}<div class="post-grid">${more.map(postCard).join("\n")}</div></div></section>` : ""}
+${contactBlock("Want this checked on your site?", "Enter your website and email and I will do a free SEO audit, then tell you what is holding it back and what to fix first.")}`,
+  });
+}
+
 const notFound = page({ title: `Page not found | ${profile.name}`, description: "This page does not exist.", pathname: "/404", body: `<section class="hero"><div class="wrap"><h1>Page not found</h1><p class="lede">That page does not exist. Try the <a href="/">home page</a> or the <a href="/services/">services</a>.</p></div></section>` });
 
 await rm(dist, { recursive: true, force: true });
@@ -553,8 +619,17 @@ for (const c of caseStudies) {
   await mkdir(path.join(dist, "case-studies", c.slug), { recursive: true });
   await writeFile(path.join(dist, "case-studies", c.slug, "index.html"), casePage(c));
 }
-const urls = ["/", "/services/", ...landings.map((l) => `/${l.slug}/`), "/about/", ...caseStudies.map((c) => `/case-studies/${c.slug}/`)];
-await writeFile(path.join(dist, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `<url><loc>${SITE}${u}</loc><lastmod>${BUILT}</lastmod></url>`).join("\n")}\n</urlset>\n`);
+if (posts.length) {
+  await mkdir(path.join(dist, "blog"), { recursive: true });
+  await writeFile(path.join(dist, "blog", "index.html"), blogIndex);
+  for (const p of posts) {
+    await mkdir(path.join(dist, "blog", p.slug), { recursive: true });
+    await writeFile(path.join(dist, "blog", p.slug, "index.html"), postPage(p));
+  }
+}
+const urls = ["/", "/services/", ...landings.map((l) => `/${l.slug}/`), "/about/", ...caseStudies.map((c) => `/case-studies/${c.slug}/`)].map((u) => [u, BUILT]);
+if (posts.length) urls.push(["/blog/", posts[0].updated], ...posts.map((p) => [`/blog/${p.slug}/`, p.updated]));
+await writeFile(path.join(dist, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(([u, d]) => `<url><loc>${SITE}${u}</loc><lastmod>${d}</lastmod></url>`).join("\n")}\n</urlset>\n`);
 await writeFile(path.join(dist, "robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
 
 for (const c of caseStudies) for (const e of c.evidence) {
