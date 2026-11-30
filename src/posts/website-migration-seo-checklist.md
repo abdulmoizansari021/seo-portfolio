@@ -1,0 +1,91 @@
+---
+title: Website Migration SEO Checklist, From Real Launches
+h1: Website migration SEO checklist, from two real launches
+description: A website migration SEO checklist built from two real launches: a domain change and a site rebuild. Redirects, internal links, schema, Search Console and what I'd do differently.
+date: 2026-11-30
+updated: 2026-11-30
+kicker: Site migrations
+keyword: website migration seo checklist
+image: /images/blog/website-migration-seo-checklist.webp
+imageAlt: Website migration SEO checklist: old domain to new domain
+cases: car-dealer-domain-migration, surgical-practice-site-rebuild
+---
+I've been pulled into two migrations this year after they'd already gone live. One was a car dealership moving to a new domain after a rebrand. The other was a surgical practice that rebuilt its website and changed most of its URLs.
+
+Neither was a disaster. Both had problems nobody spotted on launch day, and both taught me something about what a migration checklist actually needs.
+
+Here's the checklist I use now, split into before, launch day and the weeks after.
+
+## Before you launch
+
+### Get the list of pages that bring in traffic
+
+This is the step people skip, and it's the one that hurts most.
+
+Export your top pages from Search Console, at least the last 12 months. Add anything with backlinks and anything in your main menu. That list is what you protect. Every URL on it needs a home on the new site.
+
+When the surgical practice relaunched, 17 URLs that were still ranking on Google started returning 404 errors. The highest-traffic service page was redirecting to a blog post. Nobody did this on purpose. The old URL list simply never got checked against the new site.
+
+### Map every old URL to its closest new page
+
+For each URL on your list, write down where it should go. Pick the closest match. A treatment page goes to the new treatment page. A model page goes to the new model page.
+
+Sending everything to the homepage is tempting because it's quick. Google tends to treat those as soft 404s, and the visitor lands somewhere that has nothing to do with what they clicked.
+
+### Set up Search Console on the new site early
+
+This is the lesson from the dealership. The new domain's Search Console data only starts on 6 August, so there's no clean "before" to compare against, and I couldn't see the old domain's data either.
+
+If you're changing domains, verify the new domain in Search Console before launch, and make sure you keep access to the old one. You'll want both.
+
+### Decide what you're not moving
+
+Old tag pages, author archives, empty categories, test pages left over from the theme. A migration is a good moment to drop them. On the surgical site, author and uncategorised archives were indexable after the rebuild, so I set them to noindex.
+
+## On launch day
+
+### Test the redirects yourself
+
+Don't trust that they're working because someone said so. Take your URL list and check that every old URL returns a single 301 to the right page. Watch for chains, where one redirect leads to another, and loops.
+
+On the dealership, the redirect layer was actually done well: one hop, path kept, no slug changes. The problems were elsewhere.
+
+### Look for the old domain inside the new site
+
+This is where the dealership's problems were. The redirects worked, but the site was still linking to the old domain from the inside. At audit there were 1,021 references to it, including in every blog post and in the footer menu that linked all nine model pages.
+
+Each of those links is a redirect Google has to follow and a signal pointing at a domain you've left. I replaced 274 of them across all 69 blog posts and checked each post afterwards. The rest lived in templates and settings, which needed separate fixes.
+
+Other places to check: author profile URLs, social profile links, PDFs and price lists still hosted on the old domain, and your structured data.
+
+### Check the Google Business Profile links
+
+For a local business this matters more than almost anything else. Both website links on the surgeon's profile were broken after the relaunch. That's the link patients tap right before they call. Check it the same day you launch.
+
+### Update the sitemap and canonicals
+
+The new sitemap should list only new URLs that return a 200. Canonical tags should point to the new pages, not the old ones. Submit the new sitemap in Search Console.
+
+## The weeks after
+
+### Watch the right numbers
+
+Expect some movement. Even a clean migration can wobble for a few weeks while Google recrawls everything.
+
+What I watch: clicks and impressions on the pages from my original list, 404 errors in Search Console, and the Page indexing report for the new URLs. If a page that used to bring in traffic disappears, check its redirect first.
+
+For the surgical practice, clicks over the last three months dipped as the new site went live. Year on year, though, clicks were still up 83%. For the dealership, comparing the latest 28 days with the first 28 days of tracking, clicks went from 262 to 655 and average position from 13.8 to 8.6. Part of that is simply the new domain picking up the old one's signals through the redirects, which is what's supposed to happen. Both case studies go into the details: [the dealership migration](/case-studies/car-dealer-domain-migration/) and [the surgical practice rebuild](/case-studies/surgical-practice-site-rebuild/).
+
+### Use the migration to fix what was missing
+
+A new site is a good time to add what the old one never had. On the dealership, that meant AutoDealer structured data for both branches, internal links on posts that had none, merging a duplicate price post into the main price page, and proper alt text on the model images.
+
+### Check for things that shouldn't be there
+
+One more from the dealership audit, and it surprised me. The site had hidden spam links injected into the theme, on every page. They didn't show up in the posts themselves, only in the rendered HTML. I reported them for the developer to remove. If you're inheriting a site or a theme, look at the raw source of a few pages after launch.
+
+## Where I'd start
+
+If your launch is coming up, get that traffic list out of Search Console this week. Honestly, most of the problems I've seen would have been caught by it.
+
+If you're planning a migration or you've just been through one and something feels off, put your website in the form below and I'll take a look for free.
