@@ -53,6 +53,13 @@ cases: <comma-separated case study slugs the post draws on, may be empty>
 ---
 ```
 
+Meta title and description (Moiz wants them simple and instantly clickable):
+- Write them for the searcher's intent: what they want to know or do when they type the keyword.
+- Plain everyday words a non-SEO business owner understands. No jargon like "SERP", "GSC" or "entity" in the meta.
+- Title: primary keyword at the start, then a clear benefit or answer ("How to Get More Patients", "What's the Difference", "Don't Lose Your Rankings"). 45 to 60 characters. No "From Client Work" style filler.
+- Description: 140 to 160 characters. Start with the reader's problem or question, say what they will get, include the keyword once. Concrete, not vague.
+- Read both out loud: if it doesn't make you want to click, rewrite it.
+
 Voice (Moiz wants posts to read human-written):
 - First person, his experience. Contractions. Short and long sentences mixed. Plain words.
 - Open with a real situation or a client question, not a definition.

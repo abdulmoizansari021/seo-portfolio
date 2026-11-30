@@ -1,7 +1,7 @@
 ---
-title: Website Migration SEO Checklist, From Real Launches
+title: Website Migration SEO Checklist: Don't Lose Your Rankings
 h1: Website migration SEO checklist, from two real launches
-description: A website migration SEO checklist built from two real launches: a domain change and a site rebuild. Redirects, internal links, schema, Search Console and what I'd do differently.
+description: Moving to a new domain or redesigning your site? Use this simple checklist to keep your Google rankings: redirects, links, sitemap and what to check after.
 date: 2026-11-30
 updated: 2026-11-30
 order: 3

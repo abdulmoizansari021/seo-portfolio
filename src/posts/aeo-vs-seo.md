@@ -1,7 +1,7 @@
 ---
-title: AEO vs SEO: What Actually Changes, From Client Work
+title: AEO vs SEO: What's the Difference and Do You Need Both?
 h1: AEO vs SEO: what actually changes, and what doesn't
-description: AEO vs SEO explained from client work: where answer engine optimization overlaps with SEO, the few things that are genuinely different, and how I split the time.
+description: AEO vs SEO in plain English: what each one means, where they overlap, what is really different, and where to spend your time first. Simple examples inside.
 date: 2026-11-30
 updated: 2026-11-30
 order: 4

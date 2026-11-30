@@ -1,7 +1,7 @@
 ---
-title: SEO for Car Dealerships: What Wins When Classifieds Rank
+title: SEO for Car Dealerships: How to Get More Buyers from Google
 h1: SEO for car dealerships: what you can win when classifieds own the model searches
-description: SEO for car dealerships from real dealer work: why classifieds win model searches, and the price pages, profile and schema fixes that win buyers instead.
+description: Classified sites win most car searches. Here's what a dealership can still win on Google: price pages, Maps listings, reviews and fixes that bring in buyers.
 date: 2026-11-30
 updated: 2026-11-30
 order: 7

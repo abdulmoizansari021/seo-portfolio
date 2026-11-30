@@ -1,7 +1,7 @@
 ---
-title: How to Rank in AI Overviews: What My GSC Data Shows
+title: How to Rank in AI Overviews: What Actually Works
 h1: How to rank in AI Overviews: what my Search Console data shows
-description: How to rank in AI Overviews, based on Search Console data from client sites: what earns AI Overview visibility, why clicks can fall while rankings rise, and how to track it.
+description: Want your page in Google's AI Overviews? See what gets pages picked, why clicks can drop even when rankings rise, and how to track it in Search Console.
 date: 2026-11-30
 updated: 2026-11-30
 order: 5

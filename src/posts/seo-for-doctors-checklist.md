@@ -1,7 +1,7 @@
 ---
-title: SEO for Doctors: The Clinic Checklist I Actually Use
+title: SEO for Doctors: Simple Checklist to Get More Patients
 h1: SEO for doctors: the clinic checklist I actually use
-description: SEO for doctors and clinics, from real healthcare projects: Google Business Profile fixes, doctor pages, medical schema, treatment content and what to check after a rebuild.
+description: A simple SEO checklist for doctors and clinics: fix your Google profile, build doctor pages, add medical schema and get more patients booking from Google.
 date: 2026-11-30
 updated: 2026-11-30
 order: 2

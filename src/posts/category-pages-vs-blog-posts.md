@@ -1,7 +1,7 @@
 ---
-title: Category Page SEO: Why Blogs Can't Rank for Buying Searches
+title: Category Page SEO: Why Your Blog Can't Rank for Products
 h1: Category pages vs blog posts: why your blog can't rank for buying searches
-description: Ecommerce category page SEO from real store data: why a blog post or product page can't rank for buying searches, how to check the SERP first, and what to build instead.
+description: Your blog post won't rank when people search to buy. See why Google shows category pages instead, how to check in 2 minutes, and which page to build for sales.
 date: 2026-11-30
 updated: 2026-11-30
 order: 6

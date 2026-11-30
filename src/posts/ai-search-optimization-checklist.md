@@ -1,7 +1,7 @@
 ---
-title: AI Search Optimization: My 5-Step Client Checklist
+title: AI Search Optimization: 5 Steps to Show Up in AI Answers
 h1: AI search optimization: the 5-step checklist I use on client sites
-description: The AI search optimization checklist I run on client sites: crawler access, schema, answer-first pages, internal links and tracking AI visibility in GSC and GA4.
+description: Want your site in ChatGPT and Google AI answers? Here are the 5 simple steps I use on client sites, from letting AI crawlers in to tracking results in GA4.
 date: 2026-11-30
 updated: 2026-11-30
 order: 1
