@@ -8,7 +8,6 @@ Volumes: Semrush Keyword Overview, US database unless marked PK, pulled 30 Nov 2
 
 | # | Working title | Primary keyword | Vol | KD | Experience to draw on | Links to |
 |---|---|---|---|---|---|---|
-| 1 | WooCommerce SEO: what I fix first on a new store | woocommerce seo | 2,900 | 8 | UK furniture store (Case F), WooCommerce perfume store audit | Case F, /blog/category-pages-vs-blog-posts/, /ecommerce-seo-pakistan/ |
 | 2 | SEO for nonprofits: getting found without an ad budget | seo for nonprofits | 1,900 | 21 | Healthcare non-profit (Cases A, H), skills-training non-profit (Case E) | Cases A, E, H |
 | 3 | Technical SEO audit checklist, the order I actually work in | technical seo audit checklist | 1,900 | 32 | 20+ site audits: robots.txt hacks, redirects, noindex archives, schema, hacked spam links | Cases C, G, /blog/website-migration-seo-checklist/ |
 | 4 | SEO for construction companies: local first | seo for construction companies | 2,400 | 24 | Construction client, local SEO only (duplicate Google Business Profile listing) | /local-seo-karachi/, /blog/seo-for-doctors-checklist/ (GBP section) |

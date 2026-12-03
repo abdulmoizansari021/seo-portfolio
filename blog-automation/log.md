@@ -2,6 +2,21 @@
 
 Newest first.
 
+## 3 Dec 2026 (Thursday): woocommerce seo
+
+Published: https://seoexpertinkarachi.online/blog/woocommerce-seo/ (order 8, kicker E-commerce SEO)
+
+- Primary keyword: woocommerce seo, US 2,900, KD 8, informational (Semrush Keyword Overview in Chrome, 3 Dec 2026; global 6.2K). Semrush MCP had no API units, so the website was used. Variations: woocommerce seo services 1.6K / KD 24, yoast woocommerce seo 1.6K / KD 38, woocommerce seo company 1.3K / KD 10. Questions are tiny (how to do seo for woocommerce 20/mo).
+- Topic choice: backlog #1. Last post was automotive, so e-commerce is allowed.
+- Semantic keywords (14/14 in body): product category pages, product descriptions, product schema, Rank Math, Yoast, XML sitemap, permalinks, breadcrumbs, duplicate content, image alt text, page speed, customer reviews, Google Search Console, robots.txt.
+- Internal links (4): /case-studies/uk-furniture-ai-search-visibility/, /blog/ai-search-optimization-checklist/, /blog/category-pages-vs-blog-posts/, /ecommerce-seo-pakistan/.
+- Experience used (anonymised, private memory): perfume store checkout fatal error from disabled PHP mail, AMP reader mode breaking mobile checkout, Rank Math sitemap 404 after settings saves, FAQ schema stripped from Rank Math graph, brand and shipping details added, reviews hidden from the Comments screen, LiteSpeed lazy-load breaking images; Karachi furniture store (553 products, 455 on 17 boilerplate descriptions, 515 unpriced with no product schema, 11 of 18 bare category archives, 71 of 77 posts without H1); Case F robots.txt and firewall blocking AI crawlers. No client names or domains.
+- Competitor notes: SERP has AI Overview, video carousel and sitelinks; ranking pages are generic guides (Elsner, MonsterInsights, Agile Store Locator, Yoast WooCommerce SEO plugin page, agency service pages). They list plugins, keyword research, alt text, slugs, speed, schema and off-page tips. None cover checkout or email failures, sitemap rewrite breakage, plugin schema conflicts, quote-only products with no price, or the reviews screen move, which is the angle here. People also ask: which WooCommerce SEO plugin is best, is WooCommerce like Shopify, is WooCommerce free (not targeted, off-topic for this post).
+- Featured image: new "woo" steps visual in make.py (Checkout, Crawling, Categories, Products, Schema), checked visually.
+- Refresh: not a Monday, none due. Competitor keyword gap: not due.
+
+Next order number: 9. Last industry covered: e-commerce.
+
 ## 30 Nov 2026 (Monday): seo for car dealerships
 
 Published: https://seoexpertinkarachi.online/blog/seo-for-car-dealerships/ (order 7, kicker Automotive SEO)
