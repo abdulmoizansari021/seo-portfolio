@@ -2,6 +2,22 @@
 
 Newest first.
 
+## 7 Dec 2026 (Monday): seo for nonprofits
+
+Published: https://seoexpertinkarachi.online/blog/seo-for-nonprofits/ (order 9, kicker Non-profit SEO)
+
+- Primary keyword: seo for nonprofits, US 1,900, KD 21, informational (Semrush Keyword Overview in Chrome, 7 Dec 2026; global 2.7K, CPC $11.64). Semrush MCP had no API units, so the website was used. Variations: seo for nonprofit 880 / KD 22, seo company for nonprofits 260 / KD 9, seo keywords for nonprofits 140 / KD 6, seo services for nonprofits 90 / KD 25. Questions are tiny (10/mo or less).
+- Topic choice: backlog #2. Last post was e-commerce, so non-profit is allowed.
+- Semantic keywords (13/13 in body): Google Ad Grants, donation page, Google Business Profile, structured data, NGO schema, Google Search Console, GA4 key events, internal links, keyword research, backlinks, AI Overviews, volunteer page, program pages.
+- Internal links (4): /case-studies/nonprofit-skills-training-growth/, /case-studies/healthcare-ngo-organic-growth/, /local-seo-karachi/, /case-studies/healthcare-ai-assistant-visibility/.
+- Experience used: Cases A, E and H (public numbers only, with the Case E caveat that most click growth came before the schema work), plus anonymised private notes: missing organisation node until the logo was set in the SEO plugin, no GA4 key events on either non-profit, spam posts published by unrecognised admin accounts on a non-profit site (not tied to any case). No client names or domains.
+- Competitor notes: SERP has a Reddit block and People also ask (33% rule, can ChatGPT do SEO, 80/20 rule, are Google Ads free for nonprofits). Ranking pages are generic tip lists and guides: NonProfit PRO, Candid, PIR, Briteweb (about 4,100 words: audience questions, structure, topic depth, technical basics, links, measurement, AI), Sarah Moon, GoFundMe Pro (9 tips incl. local SEO, structured data, GEO/AEO), Semrush, Neon One. None cover a missing organisation identity in structured data, blog-to-program internal linking with real numbers, unmeasured donations (no key events), or spam link attacks and hacked admin accounts, which is the angle here. Ad Grants covered briefly since PAA asks about it.
+- Featured image: new "ngo" steps visual in make.py (Identity, Programs, Links, Donations, Security), checked visually.
+- Monday refresh: skipped. The oldest posts were published 30 Nov 2026 (7 days ago), none older than 14 days. Search Console for seoexpertinkarachi.online is also not reachable (the site is not in the connected GSC MCP account). First refresh possible from 14 Dec 2026.
+- Competitor keyword gap (first Monday of December): Semrush Keyword Gap in Chrome, Pakistan database, 7 Dec 2026, seoexpertinkarachi.online vs jamalseoagency.com, mrseo.pk, saadrazadigital.com (top organic results for "seo expert in karachi"). Semrush shows 0 ranking keywords for our domain. Missing (all 3 rank): seo expert in pakistan 880 / KD 29, seo expert in karachi 590 / KD 13, seo specialist in pakistan 260 / KD 29, seo specialist in karachi 110 / KD 22 (homepage and landing-page terms, not posts). Untapped list (177) is mostly service-page terms (seo services in islamabad 1.3K / KD 19, seo karachi 390 / KD 15, seo services in pakistan 1.6K / KD 29) and off-topic freelancing/online-work terms. One winnable informational gap added to the backlog: people also search for, PK 590 / KD 16. Also noted: affordable seo services for small business 170 / KD 38 (supports backlog topic on small business SEO).
+
+Next order number: 10. Last industry covered: non-profit.
+
 ## 3 Dec 2026 (Thursday): woocommerce seo
 
 Published: https://seoexpertinkarachi.online/blog/woocommerce-seo/ (order 8, kicker E-commerce SEO)

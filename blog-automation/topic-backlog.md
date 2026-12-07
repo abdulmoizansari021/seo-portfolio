@@ -8,7 +8,6 @@ Volumes: Semrush Keyword Overview, US database unless marked PK, pulled 30 Nov 2
 
 | # | Working title | Primary keyword | Vol | KD | Experience to draw on | Links to |
 |---|---|---|---|---|---|---|
-| 2 | SEO for nonprofits: getting found without an ad budget | seo for nonprofits | 1,900 | 21 | Healthcare non-profit (Cases A, H), skills-training non-profit (Case E) | Cases A, E, H |
 | 3 | Technical SEO audit checklist, the order I actually work in | technical seo audit checklist | 1,900 | 32 | 20+ site audits: robots.txt hacks, redirects, noindex archives, schema, hacked spam links | Cases C, G, /blog/website-migration-seo-checklist/ |
 | 4 | SEO for construction companies: local first | seo for construction companies | 2,400 | 24 | Construction client, local SEO only (duplicate Google Business Profile listing) | /local-seo-karachi/, /blog/seo-for-doctors-checklist/ (GBP section) |
 | 5 | Local SEO checklist for any business | local seo checklist | 2,400 | 35 | Surgeon GBP audit (Case C), print shop LocalBusiness schema (Case I), Karachi local work | Cases C, I, /local-seo-karachi/ |
@@ -26,5 +25,6 @@ Volumes: Semrush Keyword Overview, US database unless marked PK, pulled 30 Nov 2
 | 17 | SEO for small business: where to spend the first 10 hours | seo for small business | 2,900 | 65 | Karachi local businesses | /local-seo-karachi/ |
 | 18 | Claiming your business in ChatGPT: what Business Hub does and doesn't do | Data Required (new feature) | n/a | n/a | LinkedIn post on Business Hub (beta 10 Nov 2026) | /blog/ai-search-optimization-checklist/ |
 | 19 | Generative engine optimization in plain English | generative engine optimization | 9,900 | 66 | GEO framework post, Cases H, I | /blog/aeo-vs-seo/ |
+| 20 | "People also search for" on Google: what it is and how to use it for content | people also search for | PK 590 | 16 | Keyword gap 7 Dec 2026 (competitor saadrazadigital.com ranks 39). Uses PAA and related-search research from every blog plan; general guide, no client claims needed | /blog/how-to-rank-in-ai-overviews/, /services/ |
 
 Pakistan service keywords (for homepage and landing pages, not posts): seo expert in pakistan 880 / KD 29, local seo services 720 / KD 10, seo expert in karachi 590 / KD 13, seo services in karachi 590 / KD 11, seo company in karachi 140 / KD 17. Every post links once to the homepage or a landing page with natural anchor text.
