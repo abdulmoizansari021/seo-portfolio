@@ -8,7 +8,6 @@ Volumes: Semrush Keyword Overview, US database unless marked PK, pulled 30 Nov 2
 
 | # | Working title | Primary keyword | Vol | KD | Experience to draw on | Links to |
 |---|---|---|---|---|---|---|
-| 3 | Technical SEO audit checklist, the order I actually work in | technical seo audit checklist | 1,900 | 32 | 20+ site audits: robots.txt hacks, redirects, noindex archives, schema, hacked spam links | Cases C, G, /blog/website-migration-seo-checklist/ |
 | 4 | SEO for construction companies: local first | seo for construction companies | 2,400 | 24 | Construction client, local SEO only (duplicate Google Business Profile listing) | /local-seo-karachi/, /blog/seo-for-doctors-checklist/ (GBP section) |
 | 5 | Local SEO checklist for any business | local seo checklist | 2,400 | 35 | Surgeon GBP audit (Case C), print shop LocalBusiness schema (Case I), Karachi local work | Cases C, I, /local-seo-karachi/ |
 | 6 | SEO for restaurants and bakeries: menus Google can actually read | seo for restaurants | 1,600 | 27 | Pizza chain on Next.js (menu possibly invisible to crawlers), bakery on a delivery platform with the menu behind an area pop-up, sweets brand ranking only for its name | /local-seo-karachi/ |

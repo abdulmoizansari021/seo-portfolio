@@ -2,6 +2,21 @@
 
 Newest first.
 
+## 10 Dec 2026 (Thursday): technical seo audit checklist
+
+Published: https://seoexpertinkarachi.online/blog/technical-seo-audit-checklist/ (order 10, kicker Technical SEO)
+
+- Primary keyword: technical seo audit checklist, US 1,900, KD 39 (was 32 on 30 Nov), intent n/a in Semrush (Keyword Overview in Chrome, 10 Dec 2026; global 2.8K, CPC $4.51). Semrush MCP had no API units, so the website was used. Variations: seo technical audit checklist 1.6K / KD 13, technical seo audit checklist 2026 110 / KD 24, technical seo page audit checklist 50 / KD 37. Questions: none with volume.
+- Topic choice: backlog #3. Last post was non-profit, so technical SEO is allowed.
+- Semantic keywords (14/14 in body): robots.txt, XML sitemap, Google Search Console, page indexing report, canonical tags, noindex, redirect chains, orphan pages, internal links, structured data, JavaScript rendering, Core Web Vitals, Screaming Frog, crawl budget.
+- Internal links (4): /case-studies/surgical-practice-site-rebuild/, /case-studies/car-dealer-domain-migration/, /blog/website-migration-seo-checklist/, /services/.
+- Experience used: Cases C and G (public numbers only) plus anonymised private audit notes: print shop deep crawl (310 URLs, 152 truly indexable, redirect-following crawler created fake duplicates, robots.txt blocking linked category folder, lorem ipsum services page orphan), furniture store missed hack and all-404-to-home plugin (21,844 404s, 563 fake casino slugs), software company robots.txt spam, car dealer cloaked gambling links on the 404 template, car rental tag bloat (221 tags, 43%, 515 to 291) and 495 of 512 pages without H1 plus password-protected service pages, dessert brand canonical without trailing slash, electronics store ranking 404s in the menu, university with no SEO plugin, duplicate program URLs and slow admissions page, pizza chain client-side rendering. No client names or domains.
+- Competitor notes: SERP has an AI Overview (crawlability, URLs/redirects/canonicals, architecture, performance), People also ask (how to perform a technical SEO audit, what is a technical SEO checklist, what is included in an SEO audit) and a Reddit/discussions block. Ranking pages are long generic checklists and templates: Moz (checklist spreadsheet), Sitebulb (42 checks in 9 modules), Semrush (AI search angle), Hey Reliable, Web Loft Designs, Notion template, Rizing Metrics (47 points), FreshMove Media. None put security and hack checks first or explain the order of work and why; none show how crawl method changes findings. That is the angle here.
+- Featured image: new "audit" steps visual in make.py (Security, Crawling, Indexing, Redirects, Templates), checked visually.
+- Refresh: not a Monday, none due. Competitor keyword gap: not due.
+
+Next order number: 11. Last industry covered: technical SEO (cross-industry).
+
 ## 7 Dec 2026 (Monday): seo for nonprofits
 
 Published: https://seoexpertinkarachi.online/blog/seo-for-nonprofits/ (order 9, kicker Non-profit SEO)
