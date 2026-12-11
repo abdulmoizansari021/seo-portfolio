@@ -3,7 +3,7 @@ title: How to Rank in AI Overviews: What Actually Works
 h1: How to rank in AI Overviews: what my Search Console data shows
 description: Want your page in Google's AI Overviews? See what gets pages picked, why clicks can drop even when rankings rise, and how to track it in Search Console.
 date: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-11
 order: 5
 kicker: AI Overviews
 semantic: Google AI Overviews, AI Mode, SGE, featured snippet, zero-click searches, Generative AI features report, informational queries, AI citations, structured data, E-E-A-T
@@ -62,3 +62,21 @@ A few habits that keep the data honest:
 If you want the bigger picture of how this fits with normal SEO, I've also written about [AEO vs SEO](/blog/aeo-vs-seo/).
 
 If you'd like me to look at your site's AI Overview data and tell you what's driving it, put your website in the form below and I'll do a free audit.
+
+## Frequently asked questions
+
+### Can you pay to appear in AI Overviews?
+
+No, not in the organic AI Overview itself. Google has started showing ads in and around AI answers in some markets, but the cited sources are chosen by the system. Nobody can guarantee a citation.
+
+### Do I need to rank on page one to appear in AI Overviews?
+
+Google says the page has to be indexed and eligible to show a snippet. In my experience the cited pages usually already rank reasonably well for related searches, so normal SEO work is still the base.
+
+### Why did my clicks drop when my rankings improved?
+
+When an AI Overview answers the question on the results page, fewer people click through, even if your position gets better. I have seen this on informational blog content. Commercial pages tend to hold up better, which is why I push stores toward category and product pages.
+
+### How do I see AI Overview data in Search Console?
+
+Search Console counts AI Overview appearances in the Performance report. On the properties I work on there is also a separate report for Google's AI features. It shows impressions, not clicks, so pair it with your normal click data.

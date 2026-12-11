@@ -186,6 +186,10 @@ td.up { color: var(--up); font-weight: 700; white-space: nowrap; }
 .faq summary::after { content: "+"; color: var(--brand); font-size: 1.3rem; line-height: 1; transition: rotate .25s; }
 .faq details[open] summary::after { rotate: 45deg; }
 .faq details p { margin: 0 0 16px; }
+.post-faq { margin: 8px 0 32px; }
+.post-faq summary { font-size: 1.05rem; }
+.post-faq .faq-a > :last-child { margin-bottom: 16px; }
+.post-faq .faq-a ul, .post-faq .faq-a ol { margin: 0 0 12px; }
 .svc-detail { display: grid; gap: 18px; grid-template-columns: 1fr; padding: 34px 0; border-bottom: 1px solid var(--line); scroll-margin-top: 80px; }
 @media (min-width: 860px) { .svc-detail { grid-template-columns: 1fr 1fr; gap: 40px; } }
 .lede-sm { font-size: 1.08rem; color: var(--text); }

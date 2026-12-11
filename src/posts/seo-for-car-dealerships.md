@@ -3,7 +3,7 @@ title: SEO for Car Dealerships: How to Get More Buyers from Google
 h1: SEO for car dealerships: what you can win when classifieds own the model searches
 description: Classified sites win most car searches. Here's what a dealership can still win on Google: price pages, Maps listings, reviews and fixes that bring in buyers.
 date: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-11
 order: 7
 kicker: Automotive SEO
 semantic: Google Business Profile, map pack, classifieds sites, model pages, vehicle detail pages, inventory, test drive booking, financing page, NAP consistency, customer reviews, AutoDealer schema, internal links, Google Search Console
@@ -85,6 +85,24 @@ On one authorised dealer's site, about two thirds of the blog was generic car ca
 Content tied to what the dealer sells does much better. For the migration dealer, the next blog plan came from Semrush data: rival model comparisons and 7-seater searches the site could realistically win, skipping the national price terms owned by the classifieds. Comparison posts are also the sort of content AI assistants lean on when someone asks which car to buy, which is why they feature in my [AI search optimization checklist](/blog/ai-search-optimization-checklist/).
 
 Then link those posts to your model pages and your financing page. On that same site, four price, financing and model posts had no internal links at all. I added 25, each one pointing somewhere a buyer would actually want to go next.
+
+## Frequently asked questions
+
+### What is SEO in automotive?
+
+It is the work that gets a dealership found when people search for a model, a price, a test drive or a dealer near them. Most of it is model pages, Google Business Profile, reviews and making sure the site is technically sound.
+
+### How do I advertise a car dealership online without paying for every click?
+
+Organic search and your Google Business Profile are the two channels that keep working without a per-click cost. Build a strong page for every model you sell, keep the profile accurate and ask every buyer for a review.
+
+### Can a dealer outrank classifieds sites?
+
+For broad national price searches, usually not, because those sites have huge authority. Dealers can win model, branch, test drive and service searches, and anything tied to their own location and stock.
+
+### Does a car dealership need a blog?
+
+Only if it answers questions buyers actually ask before they visit, like model comparisons, financing or which variant suits a family. Generic car care tips rarely bring in buyers and can pull attention away from the model pages.
 
 ## Where I'd start
 

@@ -2,6 +2,13 @@
 
 Newest first.
 
+## 11 Dec 2026: FAQ accordions on every post (Moiz's request)
+
+- Build: scripts/blog.mjs now turns a "## Frequently asked questions" section into the site's existing .faq accordion (details/summary, same style as the landing pages); scripts/build.mjs adds a FAQPage node to the post's JSON-LD graph next to BlogPosting. Small CSS additions in src/styles.css (.post-faq).
+- Content: 4 or 5 FAQs added to all 10 posts (42 questions), placed before "Where I'd start" or at the end where a post has no such heading. Questions from logged People also ask where available. No new statistics; answers use only public Google statements or experience already in each post. updated: set to 2026-12-11 on all 10.
+- Note: Google shows FAQ rich results only for well-known government and health sites, so the schema is for clarity and AI extraction, not an expected rich result.
+- PLAYBOOK step 4 and step 7 updated: every new post needs the FAQ section.
+
 ## 10 Dec 2026 (Thursday): technical seo audit checklist
 
 Published: https://seoexpertinkarachi.online/blog/technical-seo-audit-checklist/ (order 10, kicker Technical SEO)

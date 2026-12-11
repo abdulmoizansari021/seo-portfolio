@@ -3,7 +3,7 @@ title: Website Migration SEO Checklist: Don't Lose Your Rankings
 h1: Website migration SEO checklist, from two real launches
 description: Moving to a new domain or redesigning your site? Use this simple checklist to keep your Google rankings: redirects, links, sitemap and what to check after.
 date: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-11
 order: 3
 kicker: Site migrations
 semantic: 301 redirects, redirect map, domain change, site relaunch, URL structure, canonical tags, XML sitemap, Change of Address tool, 404 errors, indexing, organic traffic
@@ -85,6 +85,24 @@ A new site is a good time to add what the old one never had, including the struc
 ### Check for things that shouldn't be there
 
 One more from the dealership audit, and it surprised me. The site had hidden spam links injected into the theme, on every page. They didn't show up in the posts themselves, only in the rendered HTML. I reported them for the developer to remove. If you're inheriting a site or a theme, look at the raw source of a few pages after launch.
+
+## Frequently asked questions
+
+### Will I lose traffic when I migrate my website?
+
+Some short-term movement is normal, even when everything is done right. Big losses usually come from missing redirects, broken internal links or pages that were dropped without anyone checking whether they ranked.
+
+### How long should I keep 301 redirects after a migration?
+
+Google recommends keeping them for at least a year, and I keep them in place for as long as possible. Removing them early can undo the move for pages that still get links or visits.
+
+### How long does it take Google to process a site move?
+
+Google says a medium-sized site can take a few weeks for most pages to move over, and larger sites can take longer. Keep watching Search Console during that time rather than judging the move in the first few days.
+
+### Should I change my URLs during a redesign?
+
+Only if there is a real reason, such as a messy structure or a domain change. Every changed URL needs a redirect and carries some risk, so keeping the URLs that already rank is the safest choice.
 
 ## Where I'd start
 

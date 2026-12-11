@@ -3,7 +3,7 @@ title: SEO for Nonprofits: How to Get Found Without Paying for Ads
 h1: SEO for nonprofits: getting found without an ad budget
 description: Your charity does good work, but do people find it on Google? Here's how SEO for nonprofits works and the fixes I make first, from donations to schema.
 date: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-11
 order: 9
 kicker: Non-profit SEO
 semantic: Google Ad Grants, donation page, Google Business Profile, structured data, NGO schema, Google Search Console, GA4 key events, internal links, keyword research, backlinks, AI Overviews, volunteer page, program pages
@@ -73,6 +73,24 @@ Set up GA4 key events for the donation form, the volunteer form and any booking 
 ## How AI search fits in
 
 AI Overviews and assistants like ChatGPT answer a lot of health, education and charity questions directly. They tend to use sources that answer the question clearly and are easy to identify. On the healthcare trust, visits from AI assistants went from 94 to 183 over 90 days, which I wrote about in the [AI assistant case study](/case-studies/healthcare-ai-assistant-visibility/). That's still a small number, but it's growing, and the same work helps: a clear identity in your structured data, direct answers in your content and pages linked so the next step is obvious.
+
+## Frequently asked questions
+
+### What is the 80/20 rule in SEO?
+
+It is the idea that a small share of the work brings most of the results. For a non-profit, that usually means the organisation's identity in structured data, strong program and donation pages, and links from the blog to those pages, before anything else.
+
+### Are Google Ads free for nonprofits?
+
+Eligible non-profits can apply for Google Ad Grants, which Google says provides up to $10,000 a month in Search ads. The account has to meet Google's rules to stay active, and it works best alongside SEO rather than instead of it.
+
+### Can ChatGPT do SEO for a nonprofit?
+
+It can help draft content or ideas, but it can't check your site's structured data, Search Console or GA4 setup for you. Someone still has to open the site, find the real problems and fix them.
+
+### How long does SEO take for a nonprofit?
+
+Fixes like structured data and internal links can be done in weeks, but traffic usually builds over months. On the non-profits I've worked with, I compare equal periods so seasonal swings don't hide or exaggerate the change.
 
 ## Where I'd start
 

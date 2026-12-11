@@ -3,7 +3,7 @@ title: AEO vs SEO: What's the Difference and Do You Need Both?
 h1: AEO vs SEO: what actually changes, and what doesn't
 description: AEO vs SEO in plain English: what each one means, where they overlap, what is really different, and where to spend your time first. Simple examples inside.
 date: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-11
 order: 4
 kicker: AI search
 semantic: answer engine optimization, generative engine optimization, featured snippets, zero-click searches, AI Overviews, voice search, structured data, E-E-A-T, SERP, search intent
@@ -61,3 +61,21 @@ On a typical site, I'd say most of my time still goes on SEO foundations. The AE
 The mistake I see is the reverse. A business pays for something sold as AEO while its robots.txt blocks crawlers, its service pages have no internal links, and half its URLs redirect twice. Fix those first.
 
 If you'd like me to check where your site stands on both, put your website in the form below and I'll do a free audit.
+
+## Frequently asked questions
+
+### Is AEO replacing SEO?
+
+No. Answer engines still pull from pages that search engines can crawl, index and trust, so the SEO foundations do most of the work. AEO is a layer on top: clear answers, clear entity details and measuring how often you appear in AI answers.
+
+### Do I need a separate AEO agency?
+
+Usually not. If your SEO provider already fixes crawling, structured data and internal links, and writes content that answers questions directly, that covers most of what gets sold as AEO. Ask them how they measure AI visibility before you pay anyone extra.
+
+### What is the difference between AEO and GEO?
+
+People use the terms loosely. AEO usually means getting your content used as the direct answer, in featured snippets, voice results or AI answers. GEO usually means being cited by generative tools like ChatGPT, Gemini or Google's AI Overviews. The work behind both is almost the same.
+
+### How do I know if AEO is working?
+
+Look at Search Console for impressions in Google's AI features, and at GA4 for visits referred by AI assistants. Then check which pages drive the change. Google reports impressions for AI features, so treat it as a visibility measure rather than a traffic one.

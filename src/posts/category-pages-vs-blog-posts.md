@@ -3,7 +3,7 @@ title: Category Page SEO: Why Your Blog Can't Rank for Products
 h1: Category pages vs blog posts: why your blog can't rank for buying searches
 description: Your blog post won't rank when people search to buy. See why Google shows category pages instead, how to check in 2 minutes, and which page to build for sales.
 date: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-11
 order: 6
 kicker: E-commerce SEO
 semantic: category page SEO, collection pages, product listing pages, search intent, commercial intent, transactional keywords, Shopify, WooCommerce, product schema, ItemList, keyword gap
@@ -61,3 +61,21 @@ A category page doesn't have to be fancy. It needs to be the best page on the we
 If your store sells on Shopify or WooCommerce and most of your traffic comes from the blog, it's worth checking which buying searches you have no page for. I've put more on how I approach stores on my [e-commerce SEO page](/ecommerce-seo-pakistan/).
 
 If you'd like me to run that check on your store, put your website in the form below and I'll do a free audit.
+
+## Frequently asked questions
+
+### Should an online store have a blog at all?
+
+Yes, if the posts answer real questions your buyers ask and link to the category pages that sell. A blog that brings traffic but never sends readers to a product or category is the problem, not the blog itself.
+
+### How much text should a category page have?
+
+Enough to help someone choose, and no more. A short intro above the products and a few helpful lines below, covering sizes, materials or who each option suits, usually does more than a long block of keyword text.
+
+### Can a blog post rank for a buying keyword?
+
+Sometimes, but rarely for long. When people want to buy, Google mostly shows category and product pages. Search the keyword yourself and copy the page type that already ranks.
+
+### Do internal links to category pages help rankings?
+
+They help Google find and understand the page, but on their own they may not move it. On one store, links alone did nothing until the store had a proper page for what people were actually searching for.

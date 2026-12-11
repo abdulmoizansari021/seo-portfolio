@@ -3,7 +3,7 @@ title: WooCommerce SEO: What to Fix First on Your Store
 h1: WooCommerce SEO: what I fix first on a store
 description: Store getting visits but no orders, or no visits at all? Here's the WooCommerce SEO order I work in, from checkout and crawling to products and schema.
 date: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-11
 order: 8
 kicker: E-commerce SEO
 semantic: product category pages, product descriptions, product schema, Rank Math, Yoast, XML sitemap, permalinks, breadcrumbs, duplicate content, image alt text, page speed, customer reviews, Google Search Console, robots.txt
@@ -79,6 +79,24 @@ If you want more customer reviews, a review-request email that goes out a few da
 ## Page speed: fix what's slow, leave the rest alone
 
 Caching and image compression help most WooCommerce stores, and the usual LiteSpeed or WP Rocket setup is fine. The thing I'd warn you about is turning on every option. On the perfume store, the caching plugin's lazy-load feature turned the logo and product images into one-pixel placeholders. Combining JavaScript files broke the theme on that store too, so it stays off. Change one setting, load a product page and the cart, then change the next.
+
+## Frequently asked questions
+
+### Which WooCommerce SEO plugin is best?
+
+Rank Math and Yoast both work well for most stores. The plugin matters less than how it's set up: check the sitemap, the product schema it outputs and whether it conflicts with your theme.
+
+### Is WooCommerce good for SEO compared with Shopify?
+
+Both can rank well. WooCommerce gives you more control over URLs, templates and schema, but you also carry the maintenance, updates and security. Shopify handles more of that for you but limits some technical changes.
+
+### Is WooCommerce free?
+
+The plugin itself is free. Hosting, a theme, paid extensions and someone to maintain the store are the real costs, and those choices affect speed and SEO too.
+
+### How do I add product schema in WooCommerce?
+
+WooCommerce and most SEO plugins add basic product schema automatically. Check a product page in Google's Rich Results Test to see what's actually there, especially price, availability and reviews, and fix gaps in the plugin settings before adding custom code.
 
 ## Where I'd start
 

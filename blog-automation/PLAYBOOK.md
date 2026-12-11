@@ -78,6 +78,12 @@ SEO:
 - 3 to 5 in-text internal links (hard maximum 5): related posts, matching case studies, and once to the homepage or a landing page (`/local-seo-karachi/`, `/seo-for-doctors-clinics/`, `/ecommerce-seo-pakistan/`, `/services/`).
 - Supported Markdown only: `##`, `###`, paragraphs, `-` and `1.` lists, `[text](url)`, `>` quotes.
 
+FAQ accordion (required on every post, Moiz's request 11 Dec 2026):
+- Add a `## Frequently asked questions` section just before the closing `## Where I'd start` heading. Each `###` inside it is one question, and the paragraph under it is the answer. The build turns it into the site's accordion and adds FAQPage schema automatically, so write no HTML or JSON-LD by hand.
+- 4 or 5 questions. Take them from Google's "People also ask" for the primary keyword first, then from related searches. Do not repeat a question the body already answers under its own heading.
+- Answers: 2 to 4 sentences, first person, plain words, the direct answer in the first sentence. Same fact rules as the body: no invented numbers, only things Google or the vendor has said publicly, or the anonymised experience already used in the post.
+- Never put the free audit line or any text after the last answer inside the FAQ section; the section ends at the next `##` heading.
+
 ## Step 5: Featured image
 
 1. Add a card to `CARDS` in `make.py` (slug, kicker, title with the key phrase in `<em>`, visual). Visuals: steps, photo, chart, move, venn, pages; add a simple new one to `VISUALS` if none fits. In CSS inside `TPL`, every `%` must be written `%%`.
@@ -95,7 +101,7 @@ On Mondays only, pick 1 or 2 posts older than 14 days:
 ## Step 7: Build, check, publish
 
 1. `npm run build`, `npm run check` and `node scripts/semantic-check.mjs <slug>`. All three must pass (no broken links, no private strings, at least 8 semantic keywords with 80% used in the body).
-2. Also check: no "—" character in `src/posts/`, every JSON-LD block on the new post parses, the title is under 60 characters and the description under 161.
+2. Also check: no "—" character in `src/posts/`, the post has 4 or 5 FAQ accordion items with a matching FAQPage block, every JSON-LD block on the new post parses, the title is under 60 characters and the description under 161.
 3. Commit only the files you changed (`src/posts`, `public/images/blog`, `blog-automation`, and `scripts` only if you had to fix something):
    `git -c user.name="Abdul Moiz Ansari" -c user.email="abdulmoizansari021@gmail.com" commit -m "<message>"` ending with the line `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`.
 4. `git pull --ff-only` again, then `GIT_TERMINAL_PROMPT=0 git push`.

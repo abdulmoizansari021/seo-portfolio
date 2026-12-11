@@ -3,7 +3,7 @@ title: AI Search Optimization: 5 Steps to Show Up in AI Answers
 h1: AI search optimization: the 5-step checklist I use on client sites
 description: Want your site in ChatGPT and Google AI answers? Here are the 5 simple steps I use on client sites, from letting AI crawlers in to tracking results in GA4.
 date: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-11
 order: 1
 kicker: AI search
 semantic: generative engine optimization, GEO, LLM SEO, AI Overviews, AI Mode, ChatGPT, Perplexity, Gemini, structured data, schema markup, robots.txt, AI crawlers, E-E-A-T, AI citations, Search Console, GA4
@@ -73,3 +73,25 @@ I don't recommend paying for special "AI files" or plugins sold as a shortcut, a
 I also wouldn't rewrite your whole site to sound "AI friendly". Clear writing works for people and for machines. And claiming your business on an AI platform is worth doing to keep your details right, but don't expect it to make the AI recommend you.
 
 If you'd like me to go through this on your site, put your website in the form below and I'll do a free audit.
+
+## Frequently asked questions
+
+### What is AI search optimization?
+
+It means making your site easy for AI tools to reach, understand and quote. In practice that is letting AI crawlers in, describing your business clearly in structured data, putting direct answers near the top of pages and measuring the results in your own data.
+
+### Does Google need special markup for AI Overviews?
+
+Google has said there are no extra requirements to appear in its AI features. The same basics apply: the page must be indexed and eligible to show a snippet. Structured data still helps search engines understand the page, but it is not a special AI switch.
+
+### Should I block AI crawlers in robots.txt?
+
+Only if you have a clear reason, such as content you don't want reused. Blocking them means those tools can't read your pages, so they can't cite you either. I check robots.txt and the firewall on every audit, because some security settings block AI crawlers without anyone deciding to.
+
+### Is llms.txt worth adding?
+
+It does no harm, but I wouldn't expect it to change your visibility. Google has not said it uses the file. Spend the time on crawl access, clear answers and internal links first.
+
+### How long does AI search optimization take to show results?
+
+It depends on how often your pages get recrawled and how competitive the questions are. On the sites I track, changes in AI features impressions showed up over weeks, not days. Measure with fixed comparison windows so you are not reacting to daily swings.

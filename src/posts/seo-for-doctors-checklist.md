@@ -3,7 +3,7 @@ title: SEO for Doctors: Simple Checklist to Get More Patients
 h1: SEO for doctors: the clinic checklist I actually use
 description: A simple SEO checklist for doctors and clinics: fix your Google profile, build doctor pages, add medical schema and get more patients booking from Google.
 date: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-11
 order: 2
 kicker: Healthcare SEO
 semantic: medical SEO, healthcare SEO, local SEO for doctors, Google Business Profile, Google Maps, patient reviews, YMYL, E-E-A-T, Physician schema, clinic website, NAP
@@ -86,6 +86,24 @@ Clinics redesign their websites more often than you'd think, and a rebuild is th
 When the surgical practice relaunched, 17 pages that still ranked on Google started returning errors, and the main service page redirected to a blog post. I checked every ranking URL against the new site and set up 23 redirects. Year on year, the site's clicks still grew 83%, although the months right around the launch were weaker, which the [surgical practice case study](/case-studies/surgical-practice-site-rebuild/) is honest about.
 
 If you're planning a new website, get the list of pages that currently bring in traffic before anything goes live. My [website migration SEO checklist](/blog/website-migration-seo-checklist/) covers the rest. It takes an afternoon and saves months.
+
+## Frequently asked questions
+
+### How long does SEO take for a doctor's website?
+
+Google Business Profile fixes can show in the map results within weeks. Ranking treatment pages usually takes a few months, longer in a competitive city. I'd be wary of anyone who promises a fixed date.
+
+### Is a Google Business Profile enough for a clinic?
+
+It brings in a lot of local calls, but it isn't enough on its own. Patients often check the website before they book, and treatment searches are usually won by pages on your site, not the map listing.
+
+### Why does medical content need extra care?
+
+Google treats health topics as Your Money or Your Life content, where wrong information can hurt people. That is why each page should show who wrote or reviewed it, the doctor's qualifications and clear contact details.
+
+### Should doctors use FAQ schema?
+
+Google shows FAQ rich results only for a small group of well-known government and health websites, so most clinics won't get the expanded result. Answering common patient questions on the page is still worth doing because it helps patients and makes the answers easy to quote.
 
 ## Where I'd start if I were you
 

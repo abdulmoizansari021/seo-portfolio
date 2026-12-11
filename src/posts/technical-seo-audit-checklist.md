@@ -3,7 +3,7 @@ title: Technical SEO Audit Checklist: What to Check First
 h1: Technical SEO audit checklist: the order I actually work in
 description: Not sure where a technical SEO audit should start? Here's my technical SEO audit checklist in the order I work, with the problems I find on real sites.
 date: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-11
 order: 10
 kicker: Technical SEO
 semantic: robots.txt, XML sitemap, Google Search Console, page indexing report, canonical tags, noindex, redirect chains, orphan pages, internal links, structured data, JavaScript rendering, Core Web Vitals, Screaming Frog, crawl budget
@@ -101,6 +101,28 @@ Start with the Core Web Vitals report in Search Console, which shows real-user d
 Every issue gets one question: how many pages does it affect, and does it stop Google from seeing them? A hack or a robots.txt block goes first, whatever the page count. Then anything that stops important pages being indexed. Then redirects and internal links. Template fixes after that, then speed.
 
 I also write down what I couldn't check. If I don't have Search Console access, the report says so, and I don't guess at indexing numbers. If you'd rather hand the whole thing over, this is the work I do on my [SEO services](/services/) page.
+
+## Frequently asked questions
+
+### How do you perform a technical SEO audit?
+
+Crawl the whole site, compare it with what Search Console says is indexed, then work through security, crawling, indexing, redirects, templates and speed in that order. Fix the issues that stop Google seeing your pages first.
+
+### What is included in a technical SEO audit?
+
+Hack and spam checks, robots.txt, XML sitemaps, indexing, canonical tags, redirects, broken links, internal links, structured data, headings and titles at the template level, JavaScript rendering and Core Web Vitals. Content quality and backlinks belong in a full SEO audit.
+
+### How often should I run a technical SEO audit?
+
+I'd run a full one at least once a year and always before and after a redesign, a platform change or a domain move. A quick monthly check of Search Console's indexing and Core Web Vitals reports catches most new problems in between.
+
+### Can I do a technical SEO audit myself?
+
+You can do the basics with a crawler like Screaming Frog and Google Search Console. The hard part is knowing which findings matter and in what order, which is where experience saves time.
+
+### How long does a technical SEO audit take?
+
+For a small site of a few hundred pages, a day or two of work. Large stores and sites with many templates take longer, mainly because every pattern needs checking against Search Console data.
 
 ## Where I'd start
 

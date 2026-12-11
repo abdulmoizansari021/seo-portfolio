@@ -582,11 +582,12 @@ function postPage(p) {
     ogType: "article",
     ogImage: p.image,
     ogAlt: p.imageAlt,
-    jsonld: { "@context": "https://schema.org", "@type": "BlogPosting", "@id": `${url}#article`, headline: p.h1, description: p.description,
+    jsonld: { "@context": "https://schema.org", "@graph": [{ "@type": "BlogPosting", "@id": `${url}#article`, headline: p.h1, description: p.description,
       image: { "@type": "ImageObject", url: `${SITE}${p.image}`, width: 1200, height: 630 },
       author: { "@type": "Person", "@id": `${SITE}/#person`, name: profile.name, url: `${SITE}/about/`, jobTitle: profile.title },
       publisher: { "@id": `${SITE}/#person` }, datePublished: p.date, dateModified: p.updated, mainEntityOfPage: url,
       isPartOf: { "@id": `${SITE}/blog/#blog` }, ...(p.keyword ? { keywords: [p.keyword, ...(p.semantic ? p.semantic.split(",").map((k) => k.trim()) : [])].join(", ") } : {}), wordCount: p.words, inLanguage: "en" },
+      ...(p.faq.length ? [{ "@type": "FAQPage", "@id": `${url}#faq`, mainEntity: p.faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }] : [])] },
     body: `
 <section class="hero-dark case-band post-hero">
 ${caseFx}
