@@ -2,6 +2,13 @@
 
 Newest first.
 
+## 12 Dec 2026 (Saturday, evening): technical check only
+
+- Live audit (scripts/audit-live.mjs): 26 pages and 100 links and images checked, no technical problems found. Nothing to fix.
+- Local build, check and semantic check all passed; the build left src/lastmod.json unchanged. The client-name check was skipped because private-terms.txt is not on this computer.
+- Posts: none updated. All 10 were refreshed earlier today, so none is past the 10-day limit. First refresh possible: Wednesday 23 Dec 2026.
+- Lighthouse: not run (Mondays only). IndexNow: not sent, no page changed.
+
 ## 12 Dec 2026 (Saturday): full audit, speed work and refresh of all 10 posts (Moiz's request)
 
 Technical problems fixed:
