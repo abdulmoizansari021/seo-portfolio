@@ -3,7 +3,7 @@ title: How to Rank in AI Overviews: What Actually Works
 h1: How to rank in AI Overviews: what my Search Console data shows
 description: Want your page in Google's AI Overviews? See what gets pages picked, why clicks can drop even when rankings rise, and how to track it in Search Console.
 date: 2026-11-30
-updated: 2026-12-11
+updated: 2026-12-12T18:38:27+05:00
 order: 5
 kicker: AI Overviews
 semantic: Google AI Overviews, AI Mode, SGE, featured snippet, zero-click searches, Generative AI features report, informational queries, AI citations, structured data, E-E-A-T
@@ -58,6 +58,14 @@ A few habits that keep the data honest:
 - Don't start a comparison before 18 May 2026, when the report's data begins
 - Look at which pages drive the change. One page can carry the whole total.
 - Check whether clicks moved the same way. Often they don't.
+
+## Can you keep a page out of AI Overviews?
+
+Clients ask me this once they see clicks falling. Yes, you can, but the controls are blunt. Google says its AI features follow the same preview rules as normal snippets, so a nosnippet tag keeps the page's text out of them, max-snippet limits how much can be shown, and data-nosnippet hides one section of a page.
+
+The catch is that nosnippet also removes your description from the normal result, which usually makes fewer people click. I wouldn't use it across a site. If you have one piece of content you really don't want quoted, such as a pricing table or original research, data-nosnippet around that section is the safer choice.
+
+Before you block anything, compare the page's clicks for two equal periods. Often the drop comes from one or two questions, and the rest of the page is still earning visits.
 
 If you want the bigger picture of how this fits with normal SEO, I've also written about [AEO vs SEO](/blog/aeo-vs-seo/).
 

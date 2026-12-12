@@ -1,6 +1,6 @@
 # Blog automation playbook
 
-Runs twice a week (Monday and Thursday). Each run publishes one new blog post on seoexpertinkarachi.online and, on Mondays, refreshes older posts. Abdul Moiz Ansari gave standing permission on 30 Nov 2026 to research, write, publish, update and push blog content on this site without asking first. That permission covers this repository only. Never touch a client website, a client CMS, Search Console settings or anything outside this repo.
+Runs twice a week (Monday and Thursday). Each run publishes one new blog post on seoexpertinkarachi.online (older posts are refreshed by REFRESH.md). Abdul Moiz Ansari gave standing permission on 30 Nov 2026 to research, write, publish, update and push blog content on this site without asking first. That permission covers this repository only. Never touch a client website, a client CMS, Search Console settings or anything outside this repo.
 
 Repo: `C:\Users\DELL 7300\Desktop\SEO Agent\moiz-seo-portfolio` (GitHub main branch, Vercel deploys on push).
 Featured image generator: `C:\Users\DELL 7300\Desktop\SEO Agent\moiz-portfolio-blog-plan\featured-images\make.py`.
@@ -42,7 +42,7 @@ title: <SEO title, 50 to 60 characters, primary keyword near the start>
 h1: <visible headline, sentence case>
 description: <meta description, 140 to 160 characters, includes the keyword>
 date: <today YYYY-MM-DD>
-updated: <today>
+updated: <today, or the Karachi date and time like 2026-12-12T18:38:27+05:00>
 order: <highest existing order + 1>
 kicker: <2 to 3 word category>
 semantic: <comma-separated semantic keywords>
@@ -88,21 +88,17 @@ FAQ accordion (required on every post, Moiz's request 11 Dec 2026):
 
 1. Add a card to `CARDS` in `make.py` (slug, kicker, title with the key phrase in `<em>`, visual). Visuals: steps, photo, chart, move, venn, pages; add a simple new one to `VISUALS` if none fits. In CSS inside `TPL`, every `%` must be written `%%`.
 2. Run `python make.py` in that folder, then open the new PNG and look at it. Fix overlaps or cut-off text before continuing.
-3. Copy `<slug>.webp` to `public/images/blog/`. Never overwrite an image already published under the same name (it is cached for a year); use a new name instead.
+3. Copy `<slug>.webp` to `public/images/blog/`. Then run `python scripts/small-images.py` in the repo, which makes the 720 px copy phones load. Never overwrite an image already published under the same name (it is cached for a year); use a new name instead.
 
-## Step 6: Monday refresh of older posts
+## Step 6: Refreshing older posts (moved)
 
-On Mondays only, pick 1 or 2 posts older than 14 days:
-1. If Search Console data for seoexpertinkarachi.online is reachable (search-console MCP or the Search Console website in Chrome), check each post's queries, CTR and position for the last 28 days. Low CTR on page one: rewrite the title or description slightly. Position 8 to 20: add a missing subtopic the top results cover, a sentence or short section, not a rewrite.
-2. Add one internal link from an older relevant post to the newest post, only if that post has fewer than 5 in-text links.
-3. Update the `updated:` date only on posts whose content actually changed.
-4. If no Search Console data is reachable, limit the refresh to the internal link and any outdated facts, and say so in the log.
+Since 12 Dec 2026 a separate routine refreshes posts and runs the technical check every Monday, Wednesday and Friday. See REFRESH.md. This run only adds one internal link from an older relevant post to the new post, if that post has fewer than 5 in-text links, and then sets that post's `updated:` value.
 
 ## Step 7: Build, check, publish
 
 1. `npm run build`, `npm run check` and `node scripts/semantic-check.mjs <slug>`. All three must pass (no broken links, no private strings, at least 8 semantic keywords with 80% used in the body).
 2. Also check: no "—" character in `src/posts/`, the post has 4 or 5 FAQ accordion items with a matching FAQPage block, every JSON-LD block on the new post parses, the title is under 60 characters and the description under 161.
-3. Commit only the files you changed (`src/posts`, `public/images/blog`, `blog-automation`, and `scripts` only if you had to fix something):
+3. Commit only the files you changed (`src/posts`, `src/lastmod.json` if the build updated it, `public/images/blog`, `blog-automation`, and `scripts` only if you had to fix something):
    `git -c user.name="Abdul Moiz Ansari" -c user.email="abdulmoizansari021@gmail.com" commit -m "<message>"` ending with the line `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`.
 4. `git pull --ff-only` again, then `GIT_TERMINAL_PROMPT=0 git push`.
 5. Wait for Vercel (poll the live URL every 15 seconds, up to 3 minutes) and confirm the post and its image return 200 and the sitemap lists the post.

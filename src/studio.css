@@ -378,3 +378,9 @@ html:not(.js) .audit-form { display: none; }
 .post-hero .hero-content { max-width: 980px; margin: 0 auto; text-align: center; }
 .post-hero h1 { max-width: none; font-size: clamp(2rem, 4.6vw, 3.2rem); line-height: 1.12; text-wrap: balance; }
 .post-hero .eyebrow { display: block; }
+/* Heading for screen readers and search engines only. */
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+/* Speed: sections below the fold are laid out only when they come near the screen. */
+main > section ~ section, main > .wrap ~ section { content-visibility: auto; contain-intrinsic-size: auto 900px; }
+/* Phones: the banner's endless decoration restyles the page on every frame, so it stays still there. */
+@media (max-width: 979px) { .banner-fx *, .hero-visual .ring, .hero-visual .dot, .fx * { animation: none !important; } .js .L-graph .draw { stroke-dashoffset: 0; } }

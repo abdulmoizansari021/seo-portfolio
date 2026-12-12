@@ -3,7 +3,7 @@ title: SEO for Nonprofits: How to Get Found Without Paying for Ads
 h1: SEO for nonprofits: getting found without an ad budget
 description: Your charity does good work, but do people find it on Google? Here's how SEO for nonprofits works and the fixes I make first, from donations to schema.
 date: 2026-12-07
-updated: 2026-12-11
+updated: 2026-12-12T18:38:27+05:00
 order: 9
 kicker: Non-profit SEO
 semantic: Google Ad Grants, donation page, Google Business Profile, structured data, NGO schema, Google Search Console, GA4 key events, internal links, keyword research, backlinks, AI Overviews, volunteer page, program pages
@@ -55,6 +55,12 @@ The usual problems are duplicate listings created by staff years ago, a head off
 ## Google Ad Grants and SEO work together
 
 Google Ad Grants gives eligible non-profits free Search ads, up to $10,000 a month according to Google's own program page. If you qualify and haven't applied, do it. It doesn't replace SEO, though. Grant ads only run while the account is active and meets Google's rules, and the clicks stop the day you stop managing it. Organic rankings keep working. The ads are also a useful test: whichever keywords bring donations through ads are often the ones worth building pages for.
+
+### Get the website ready before you apply
+
+The grant is only as useful as the pages it sends people to. Free clicks that land on a thin page, or a broken one, don't turn into donations or volunteers.
+
+Before applying, I'd have one solid page for each program, a donation page that explains where the money goes, and key events recording in GA4. Google's policy also asks most grant accounts to keep a click-through rate of at least 5% every month, and two months below that can get the account deactivated, so read the current rules and decide who will look at the account every month. If the honest answer is nobody, do the website work first and apply when someone has the time.
 
 ## Backlinks, spam attacks and hacked sites
 

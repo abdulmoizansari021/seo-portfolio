@@ -3,7 +3,7 @@ title: Category Page SEO: Why Your Blog Can't Rank for Products
 h1: Category pages vs blog posts: why your blog can't rank for buying searches
 description: Your blog post won't rank when people search to buy. See why Google shows category pages instead, how to check in 2 minutes, and which page to build for sales.
 date: 2026-11-30
-updated: 2026-12-11
+updated: 2026-12-12T18:38:27+05:00
 order: 6
 kicker: E-commerce SEO
 semantic: category page SEO, collection pages, product listing pages, search intent, commercial intent, transactional keywords, Shopify, WooCommerce, product schema, ItemList, keyword gap
@@ -57,6 +57,14 @@ A category page doesn't have to be fancy. It needs to be the best page on the we
 - A short intro at the top and a few useful lines lower down, like sizing help or how to choose. Not 2,000 words of filler.
 - Links from your blog posts about that topic, pointing to the category
 - Collection or ItemList structured data, and clean product schema on each product
+
+## Which filter pages should Google index?
+
+Once you have good category pages, the filters on them create a new problem. Colour, size, price and sort order can turn one category into hundreds of URLs that show nearly the same products.
+
+My rule is simple. If people search for the filtered version, like "black running shoes", it deserves its own proper category page with a clean URL, a heading and a line or two of copy. If nobody searches for it, like a price range plus a sort order, Google doesn't need to crawl it. Google's own guidance on filtered URLs says you can block them in robots.txt when you have no need for them in search results.
+
+Check the keyword data before you decide. I'd rather have ten filtered categories that people actually look for than two hundred that only exist because the theme made them.
 
 If your store sells on Shopify or WooCommerce and most of your traffic comes from the blog, it's worth checking which buying searches you have no page for. I've put more on how I approach stores on my [e-commerce SEO page](/ecommerce-seo-pakistan/).
 

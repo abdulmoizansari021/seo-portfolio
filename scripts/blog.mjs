@@ -100,3 +100,5 @@ export function loadPosts(dir) {
 }
 
 export const fmtDate = (iso) => new Date(`${iso}T00:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
+// "updated" may carry a time (2026-12-12T18:30:00+05:00); it is shown in Karachi time.
+export const fmtDateTime = (iso) => iso.length <= 10 ? fmtDate(iso) : `${new Date(iso).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "Asia/Karachi" })}, ${new Date(iso).toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit", timeZone: "Asia/Karachi" })} PKT`;

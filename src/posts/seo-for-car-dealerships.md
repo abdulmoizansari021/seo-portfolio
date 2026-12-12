@@ -3,7 +3,7 @@ title: SEO for Car Dealerships: How to Get More Buyers from Google
 h1: SEO for car dealerships: what you can win when classifieds own the model searches
 description: Classified sites win most car searches. Here's what a dealership can still win on Google: price pages, Maps listings, reviews and fixes that bring in buyers.
 date: 2026-11-30
-updated: 2026-12-11
+updated: 2026-12-12T18:38:27+05:00
 order: 7
 kicker: Automotive SEO
 semantic: Google Business Profile, map pack, classifieds sites, model pages, vehicle detail pages, inventory, test drive booking, financing page, NAP consistency, customer reviews, AutoDealer schema, internal links, Google Search Console
@@ -69,6 +69,12 @@ For customer reviews, the best moment to ask is at delivery, when the buyer is h
 None of the three dealer websites I audited this year had dealership structured data when I started. Schema.org has a type made for this, AutoDealer, which describes the business properly, including its branches and the brands it sells.
 
 On the migration dealer I deployed AutoDealer schema site-wide, covering both branches and the brands sold, connected to the existing organisation data so nothing was duplicated. I left out opening hours because there was no verified source for them. I'd rather leave a field empty than publish hours that might be wrong.
+
+### Vehicle listing markup isn't the shortcut it was
+
+Dealers still get sold on car listing markup, so this is worth knowing. Google used to support a special vehicle listing result for cars in stock. In 2025 it announced it was dropping support for that and several other rarely used result types.
+
+If your inventory plugin still adds the markup, it won't hurt anything and you don't need to rush to remove it. Just don't pay someone to build it for Google. I'd spend that money on complete details on each listing: year, mileage, price, variant, real photos and a phone number that gets answered.
 
 ### Hidden spam links in old themes
 

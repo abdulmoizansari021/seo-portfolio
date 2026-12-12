@@ -3,7 +3,7 @@ title: AI Search Optimization: 5 Steps to Show Up in AI Answers
 h1: AI search optimization: the 5-step checklist I use on client sites
 description: Want your site in ChatGPT and Google AI answers? Here are the 5 simple steps I use on client sites, from letting AI crawlers in to tracking results in GA4.
 date: 2026-11-30
-updated: 2026-12-11
+updated: 2026-12-12T18:38:27+05:00
 order: 1
 kicker: AI search
 semantic: generative engine optimization, GEO, LLM SEO, AI Overviews, AI Mode, ChatGPT, Perplexity, Gemini, structured data, schema markup, robots.txt, AI crawlers, E-E-A-T, AI citations, Search Console, GA4
@@ -25,6 +25,16 @@ I always start with robots.txt, because I've seen too many sites block the crawl
 Open yourdomain.com/robots.txt and look for any rules mentioning GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot or Google-Extended. Some sites added these blocks in 2023 when everyone was worried about AI training, and nobody has looked at the file since. Allow or block them on purpose, whichever fits your business.
 
 Then check the firewall. A UK furniture store I audited had robots.txt opting out of GPTBot, ClaudeBot and Google-Extended, and on top of that its firewall was refusing any visitor that wasn't a normal browser. Robots.txt alone wouldn't have told me that. Over the last three months, that store's impressions in Google's AI features went up 67%. I've written up the [furniture store case study](/case-studies/uk-furniture-ai-search-visibility/) with what it can prove and what it can't.
+
+### Which crawler rule controls what
+
+These names get mixed up, and blocking the wrong one either does nothing or costs you visibility you wanted.
+
+- Googlebot is what feeds Google Search, including AI Overviews and AI Mode.
+- Google-Extended is a separate control for how Google's Gemini products use your content. Google says it has no effect on your inclusion or ranking in Search, so blocking it won't take you out of AI Overviews.
+- OAI-SearchBot is the crawler OpenAI uses to show sites in ChatGPT search. GPTBot is the one it uses for training.
+
+So a business that wants to appear in ChatGPT but stay out of training can allow OAI-SearchBot and block GPTBot. Plenty of sites block both without knowing there was a choice.
 
 One more thing here. If your prices or FAQs only load after JavaScript runs, or sit behind a location pop-up, some crawlers simply won't see them. I check the raw HTML for anything important.
 

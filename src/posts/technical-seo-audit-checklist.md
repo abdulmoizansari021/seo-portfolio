@@ -3,7 +3,7 @@ title: Technical SEO Audit Checklist: What to Check First
 h1: Technical SEO audit checklist: the order I actually work in
 description: Not sure where a technical SEO audit should start? Here's my technical SEO audit checklist in the order I work, with the problems I find on real sites.
 date: 2026-12-10
-updated: 2026-12-11
+updated: 2026-12-12T18:38:27+05:00
 order: 10
 kicker: Technical SEO
 semantic: robots.txt, XML sitemap, Google Search Console, page indexing report, canonical tags, noindex, redirect chains, orphan pages, internal links, structured data, JavaScript rendering, Core Web Vitals, Screaming Frog, crawl budget
@@ -63,6 +63,14 @@ Canonical tags cause quieter problems. A dessert brand's corporate gifting page 
 
 Crawl budget gets talked about a lot. For most small and mid-sized sites I audit, it isn't the real limit. Thin archives, blocked folders and wrong canonicals are.
 
+### The sitemap date almost nobody checks
+
+I found this one on my own website in December 2026. Every time I published anything, the build stamped all 26 URLs in my XML sitemap with that day's date, including case studies I hadn't touched since October.
+
+It sounds harmless. But Google says it uses the lastmod date only when it's consistently accurate, so a sitemap that claims everything changed today teaches Google to ignore the field. I went back through the site's history, worked out when each page's content had really changed, and now the date moves only when the words, images or links on that page do.
+
+To check yours, open the sitemap and look at the dates. If every page shows the same one, and it matches your last plugin update or deployment, the dates mean nothing. The same goes for changing the "updated" date on a post without changing the post.
+
 ## Step 4: Redirects, broken links and redirect chains
 
 This step matters most after a rebuild or a domain change.
@@ -93,6 +101,10 @@ Structured data is the other template job. I check what the SEO plugin already o
 ## Where page speed and Core Web Vitals fit
 
 I check Core Web Vitals last on purpose. Speed matters, but it rarely explains a big traffic drop on its own, and fixes usually need a developer. On the university site, the admissions page scored 61 out of 100 on mobile, with real-user Largest Contentful Paint of 3.8 seconds. That went in the report as a developer task, ranked below the duplicate URLs and missing titles because those were blocking more.
+
+The current targets are a Largest Contentful Paint within 2.5 seconds, an Interaction to Next Paint of 200 milliseconds or less and a layout shift score of 0.1 or less. INP replaced First Input Delay in March 2024, so an older checklist that still mentions FID is out of date.
+
+Look at third-party scripts before you touch your images. On my own site the analytics script was the single biggest delay on phones, and in a lab test one case study page went from a Lighthouse score of 68 to 98 with it blocked. I didn't remove it. I made it wait until the visitor scrolls, taps or has been on the page for a few seconds.
 
 Start with the Core Web Vitals report in Search Console, which shows real-user data, then use PageSpeed Insights to find the cause.
 

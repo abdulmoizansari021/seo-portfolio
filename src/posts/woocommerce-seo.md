@@ -3,7 +3,7 @@ title: WooCommerce SEO: What to Fix First on Your Store
 h1: WooCommerce SEO: what I fix first on a store
 description: Store getting visits but no orders, or no visits at all? Here's the WooCommerce SEO order I work in, from checkout and crawling to products and schema.
 date: 2026-12-03
-updated: 2026-12-11
+updated: 2026-12-12T18:38:27+05:00
 order: 8
 kicker: E-commerce SEO
 semantic: product category pages, product descriptions, product schema, Rank Math, Yoast, XML sitemap, permalinks, breadcrumbs, duplicate content, image alt text, page speed, customer reviews, Google Search Console, robots.txt
@@ -31,6 +31,12 @@ So my first ten minutes on any store are boring. I buy something cheap on a phon
 On a UK furniture store I audited in June, robots.txt was blocking Google-Extended, GPTBot, ClaudeBot and several other AI crawlers, along with the main SEO tools. On top of that, a firewall refused anything that didn't look like a normal browser. Put together, that shut out the crawlers several AI companies use to read the web, and the tools I'd normally use to audit a site. That work is written up in my [UK furniture case study](/case-studies/uk-furniture-ai-search-visibility/), including the parts I can't take credit for.
 
 Open yoursite.com/robots.txt and read it line by line. If you don't understand a rule, find out who added it and why. I go through the AI crawler side in more detail in my [AI search optimization checklist](/blog/ai-search-optimization-checklist/).
+
+### Filter, sort and add-to-cart links
+
+WooCommerce creates a lot of URLs you never asked for. Every sort order, price filter and "add to cart" link can produce an address with a question mark in it, and a crawler that follows them all spends its time on copies of the same category.
+
+Open the Crawl stats report in Google Search Console, under Settings, and look at the example URLs. If you see long lists with add-to-cart, orderby or min_price in them, that's crawling you'd rather have spent on products. Google's guidance is that filtered URLs you don't need in search can be disallowed in robots.txt. Before you add a rule, make sure none of those filtered pages is bringing in clicks.
 
 ### The XML sitemap that keeps breaking
 

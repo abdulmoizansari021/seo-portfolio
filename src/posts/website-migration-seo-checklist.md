@@ -3,7 +3,7 @@ title: Website Migration SEO Checklist: Don't Lose Your Rankings
 h1: Website migration SEO checklist, from two real launches
 description: Moving to a new domain or redesigning your site? Use this simple checklist to keep your Google rankings: redirects, links, sitemap and what to check after.
 date: 2026-11-30
-updated: 2026-12-11
+updated: 2026-12-12T18:38:27+05:00
 order: 3
 kicker: Site migrations
 semantic: 301 redirects, redirect map, domain change, site relaunch, URL structure, canonical tags, XML sitemap, Change of Address tool, 404 errors, indexing, organic traffic
@@ -63,6 +63,14 @@ Other places to check: author profile URLs, social profile links, PDFs and price
 ### Check the Google Business Profile links
 
 For a local business this matters more than almost anything else, which is why it's the first item in my [SEO checklist for doctors](/blog/seo-for-doctors-checklist/). Both website links on the surgeon's profile were broken after the relaunch. That's the link patients tap right before they call. Check it the same day you launch.
+
+### Check the staging settings didn't come with you
+
+New sites are usually built on a test address that's hidden from Google, and those settings have a habit of surviving launch day. Two of them can wipe out a site's visibility quietly: a noindex tag on every page, and a robots.txt file that disallows everything.
+
+On WordPress, look under Settings, Reading, and make sure "Discourage search engines from indexing this site" is unticked. Then open the live robots.txt and view the source of three or four pages, searching for the word noindex.
+
+Do it the other way round for the test site. Put it behind a password rather than relying on robots.txt, because a blocked URL can still end up indexed if something links to it.
 
 ### Update the sitemap and canonicals
 

@@ -8,7 +8,8 @@ import { COMPARE, profile, enquiry, verified, caseStudies, services, audiences, 
 import { rootCss, assertContrast, fxVars } from "../src/theme.mjs";
 import { heroFx } from "./theme-fx.mjs";
 import { readFileSync } from "node:fs";
-import { loadPosts, fmtDate } from "./blog.mjs";
+import { stamp, saveStamps } from "./lastmod.mjs";
+import { loadPosts, fmtDate, fmtDateTime } from "./blog.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const dist = path.join(root, "dist");
@@ -19,11 +20,10 @@ const rawSite = process.env.SITE_URL
   || (process.env.VERCEL && DOMAIN)
   || "http://localhost:4173";
 const SITE = rawSite.replace(/\/+$/, "");
-const BUILT = new Date().toISOString().slice(0, 10);
-const PUBLISHED = "2026-10-30";
+const PUBLISHED = "2026-10-30"; // launch day; later case studies use the day they first appeared
 
 assertContrast();
-const minify = (t) => t.replace(/\/\*[\s\S]*?\*\//g, "").replace(/\s*\n\s*/g, "\n");
+const minify = (t) => t.replace(/\/\*[\s\S]*?\*\//g, "").replace(/\s+/g, " ").replace(/ ?([{};,]) ?/g, "$1").replace(/: /g, ":").replace(/;}/g, "}").trim();
 const css = [
   rootCss(),
   await readFile(path.join(root, "src/styles.css"), "utf8"),
@@ -112,8 +112,8 @@ function page({ title, description, pathname, body, jsonld, crumb, trail, ogType
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag("js", new Date()); gtag("config", "${GA_ID}");
-// GA4 loads after the page has painted so its 177 KB never competes with the hero; calls made before then wait in dataLayer.
-addEventListener("load", function () { setTimeout(function () { var s = document.createElement("script"); s.async = true; s.src = "https://www.googletagmanager.com/gtag/js?id=${GA_ID}"; document.head.appendChild(s); }, 0); });</script>
+// GA4 is 180 KB of script, so it waits for the first tap, scroll or key press, or 4 seconds. Calls made before then queue in dataLayer.
+(function () { var on = 0, ev = ["pointerdown", "scroll", "keydown", "touchstart"]; function go() { if (on) return; on = 1; ev.forEach(function (e) { removeEventListener(e, go); }); var s = document.createElement("script"); s.async = true; s.src = "https://www.googletagmanager.com/gtag/js?id=${GA_ID}"; document.head.appendChild(s); } ev.forEach(function (e) { addEventListener(e, go, { passive: true }); }); addEventListener("load", function () { setTimeout(go, 4000); }); })();</script>
 <meta name="google-site-verification" content="eyZck6bram0ETZtG5IT-C3_rx0rNizEDyOIrYWUNysE">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
@@ -131,7 +131,10 @@ addEventListener("load", function () { setTimeout(function () { var s = document
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="${SITE}${ogImage}">
 <meta name="theme-color" content="#ffffff">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="${esc(profile.name)} SEO Blog" href="/blog/feed.xml">
 <link rel="preload" href="/fonts/barlow-semi-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>${css}</style>
 <script>document.documentElement.classList.add("js")</script>
@@ -157,7 +160,7 @@ ${body}
 </main>
 <footer class="site-foot"><div class="wrap">
 <p>${esc(profile.name)}, ${esc(profile.title)}, Karachi. <a href="/services/">Services</a> &middot; ${landings.map((l) => `<a href="/${l.slug}/">${esc(l.crumb)}</a> &middot; `).join("")}${posts.length ? '<a href="/blog/">Blog</a> &middot; ' : ""}<a href="/about/">About</a> &middot; <a href="${profile.cv}" download>CV</a></p>
-<p>Case study results come from projects delivered as Senior SEO Specialist at Digital Eggheads. Metrics come from Google Search Console, GA4 and Semrush screenshots captured on 28 to 29 Oct 2026; Semrush traffic is a modelled estimate. Client names are withheld until each client approves publication.</p>
+<p>Case study results come from projects delivered as Senior SEO Specialist at Digital Eggheads. Metrics come from Google Search Console, GA4 and Semrush screenshots captured in October and November 2026; Semrush traffic is a modelled estimate. Client names are withheld until each client approves publication.</p>
 </div></footer>
 <dialog class="lb" id="lb" aria-labelledby="lb-title">
 <img alt="">
@@ -199,8 +202,10 @@ function caseCard(c, i) {
 </article></div></div>`;
 }
 
+// A 720 px copy of a blog image is used when it exists (scripts/small-images.py makes them).
+const postSrcset = (src, sizes) => { const small = src.replace(/\.webp$/, "-720.webp"); return small !== src && existsSync(path.join(root, "public", small)) ? ` srcset="${esc(small)} 720w, ${esc(src)} 1200w" sizes="${sizes}"` : ""; };
 const postCard = (p, i = 0) => `<article class="post-card rv" style="--i:${i % 3}">
-<a class="post-img" href="/blog/${p.slug}/" tabindex="-1" aria-hidden="true"><img src="${esc(p.image)}" alt="" width="1200" height="630" loading="lazy" decoding="async"></a>
+<a class="post-img" href="/blog/${p.slug}/" tabindex="-1" aria-hidden="true"><img src="${esc(p.image)}"${postSrcset(p.image, "(min-width: 1100px) 370px, (min-width: 760px) 46vw, calc(100vw - 32px)")} alt="" width="1200" height="630" loading="lazy" decoding="async"></a>
 <div class="post-body"><span class="kicker">${esc(p.kicker || "SEO")} &middot; <time datetime="${p.date}">${fmtDate(p.date)}</time> &middot; ${p.minutes} min read</span>
 <h3><a href="/blog/${p.slug}/">${esc(p.h1)}</a></h3>
 <p>${esc(p.description)}</p></div>
@@ -302,7 +307,7 @@ const serviceLd = {
 };
 
 const home = page({
-  title: `SEO Expert in Karachi | ${profile.name}, ${profile.title}`,
+  title: `SEO Expert in Karachi | ${profile.name}, SEO Specialist`,
   description: "SEO expert in Karachi with 4+ years growing organic traffic and leads through technical SEO, content, local SEO and AI search. Results you can check in GA4.",
   pathname: "/",
   jsonld: { "@context": "https://schema.org", "@graph": [{ "@type": "WebSite", "@id": `${SITE}/#website`, url: `${SITE}/`, name: profile.name, publisher: { "@id": `${SITE}/#person` } }, personLd, serviceLd,
@@ -319,7 +324,7 @@ ${profile.cutout ? bannerFx : ""}
 </div>
 <div class="hero-visual">
 ${profile.cutout
-  ? `<img class="hero-cutout" src="${esc(profile.cutout)}" srcset="${esc(profile.cutoutSmall)} 420w, ${esc(profile.cutoutMedium)} 600w, ${esc(profile.cutout)} 800w" sizes="(min-width: 980px) 546px, 388px" alt="${esc(profile.name)}, ${esc(profile.title)}" width="800" height="908" fetchpriority="high">`
+  ? `<img class="hero-cutout" src="${esc(profile.cutout)}" srcset="${esc(profile.cutoutSmall)} 420w, ${esc(profile.cutoutMedium)} 600w, ${esc(profile.cutout)} 800w" sizes="(min-width: 980px) 467px, 326px" alt="${esc(profile.name)}, ${esc(profile.title)}" width="800" height="908" fetchpriority="high">`
   : profile.photo
     ? `<img class="studio-portrait" src="${esc(profile.photo)}" alt="${esc(profile.name)}, ${esc(profile.title)}" width="346" height="346" fetchpriority="high" decoding="async">`
     : `<div class="graph-card" aria-hidden="true"><div class="gc-head"><span>Organic clicks</span><span class="badge badge-demo">Illustration</span></div>${heroFx(true, ["graph"])}</div>`}
@@ -461,15 +466,15 @@ ${contactBlock("Want to work together?", "Start with a free SEO audit of your we
 
 function casePage(c) {
   return page({
-    title: c.title.length <= 47 ? `${c.title} | SEO Case Study` : c.title,
-    description: clip(c.summary),
+    title: c.metaTitle || (c.title.length <= 47 ? `${c.title} | SEO Case Study` : c.title),
+    description: c.metaDescription || clip(c.summary),
     pathname: `/case-studies/${c.slug}/`,
     crumb: c.title,
     ogType: "article",
-    jsonld: { "@context": "https://schema.org", "@type": "Article", headline: c.title, description: clip(c.summary),
+    jsonld: { "@context": "https://schema.org", "@type": "Article", headline: c.title, description: c.metaDescription || clip(c.summary),
       ...(c.evidence?.length ? { image: `${SITE}/images/evidence/${c.evidence[0].file}.webp` } : {}),
       author: { "@type": "Person", "@id": `${SITE}/#person`, name: profile.name, url: `${SITE}/about/` }, publisher: { "@id": `${SITE}/#person` },
-      datePublished: PUBLISHED, dateModified: BUILT, mainEntityOfPage: `${SITE}/case-studies/${c.slug}/`, inLanguage: "en" },
+      datePublished: "%PUBLISHED%", dateModified: "%MODIFIED%", mainEntityOfPage: `${SITE}/case-studies/${c.slug}/`, inLanguage: "en" },
     body: `
 <section class="hero-dark case-band">
 ${caseFx}
@@ -507,7 +512,7 @@ ${caseFx}
 
 <section><h2>Evidence</h2>
 <div class="gallery">${c.evidence.map((e, i) => `<figure class="rv" style="--i:${i % 2}">
-<a href="/images/evidence/${e.file}.webp" data-lb>${img(e.file, `${e.platform}: ${e.report}`, { eager: i === 0 })}</a>
+<a href="/images/evidence/${e.file}.webp" data-lb>${img(e.file, `${e.platform}: ${e.report}`)}</a>
 <figcaption><strong>${esc(e.platform)}</strong>${esc(e.caption)}<span class="src">${esc(e.report)} &middot; ${esc(e.period)}</span></figcaption>
 </figure>`).join("")}</div>
 </section>
@@ -558,7 +563,7 @@ ${contactBlock("Get a free audit of your website", "Enter your website and I wil
 
 
 const blogIndex = page({
-  title: `SEO Blog: Practical Guides from Real Client Work | ${profile.name}`,
+  title: "SEO Blog: Practical Guides from Real Client Work",
   description: "Practical SEO guides on AI search, local SEO, technical fixes and Search Console, written from real client work in Pakistan, Australia, the UK and the US.",
   pathname: "/blog/",
   crumb: "Blog",
@@ -566,7 +571,7 @@ const blogIndex = page({
     blogPost: posts.map((p) => ({ "@type": "BlogPosting", headline: p.h1, url: `${SITE}/blog/${p.slug}/`, datePublished: p.date })) },
   body: `
 ${band({ crumbs: "Blog", eyebrow: "SEO blog", title: "Practical SEO, from real client work", lede: "Guides on AI search, local SEO, technical fixes and measurement. Every example comes from a real project, and every number links to its evidence." })}
-<div class="wrap"><section><div class="post-grid">${posts.map(postCard).join("\n")}</div></section></div>
+<div class="wrap"><section><h2 class="vh">All guides</h2><div class="post-grid">${posts.map(postCard).join("\n")}</div></section></div>
 ${contactBlock("Is your website traffic dropping?", "Enter your website and email and I will do a free SEO audit, then tell you why your traffic dropped and what to fix first.")}`,
 });
 
@@ -595,11 +600,11 @@ ${caseFx}
 <nav class="crumbs rise" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/blog/">Blog</a> / ${esc(p.kicker || "Post")}</nav>
 <span class="eyebrow rise" style="--dl:.06s;margin-top:18px">${esc(p.kicker || "SEO")}</span>
 <h1>${esc(p.h1)}</h1>
-<p class="post-meta rise" style="--dl:.16s">By <a href="/about/">${esc(profile.name)}</a>, ${esc(profile.title)} &middot; <time datetime="${p.date}">${fmtDate(p.date)}</time>${p.updated !== p.date ? ` &middot; Updated <time datetime="${p.updated}">${fmtDate(p.updated)}</time>` : ""} &middot; ${p.minutes} min read</p>
+<p class="post-meta rise" style="--dl:.16s">By <a href="/about/">${esc(profile.name)}</a>, ${esc(profile.title)} &middot; <time datetime="${p.date}">${fmtDate(p.date)}</time>${p.updated !== p.date ? ` &middot; Updated <time datetime="${p.updated}">${fmtDateTime(p.updated)}</time>` : ""} &middot; ${p.minutes} min read</p>
 </div></div>
 </section>
 <div class="wrap post-wrap">
-<figure class="post-cover"><img src="${esc(p.image)}" alt="${esc(p.imageAlt)}" width="1200" height="630" fetchpriority="high" decoding="async"></figure>
+<figure class="post-cover"><img src="${esc(p.image)}"${postSrcset(p.image, "(min-width: 820px) 788px, calc(100vw - 32px)")} alt="${esc(p.imageAlt)}" width="1200" height="630" fetchpriority="high" decoding="async"></figure>
 ${p.toc.length > 2 ? `<nav class="post-toc" aria-label="In this guide"><b>In this guide</b><ol>${p.toc.map((t) => `<li><a href="#${t.id}">${esc(t.text)}</a></li>`).join("")}</ol></nav>` : ""}
 <article class="post-content">${p.html}</article>
 <aside class="author-box">
@@ -618,6 +623,11 @@ const notFound = page({ title: `Page not found | ${profile.name}`, description: 
 await rm(dist, { recursive: true, force: true });
 await mkdir(dist, { recursive: true });
 await cp(path.join(root, "public"), dist, { recursive: true });
+// Case studies carry their own dates in the schema, filled in from the same record as the sitemap.
+const caseHtml = new Map(caseStudies.map((c) => {
+  const html = casePage(c), at = stamp(`/case-studies/${c.slug}/`, html);
+  return [c.slug, html.replace("%PUBLISHED%", at.first > PUBLISHED ? at.first : PUBLISHED).replace("%MODIFIED%", at.date)];
+}));
 await writeFile(path.join(dist, "index.html"), home);
 for (const [dir, html] of [["services", servicesPage], ["about", aboutPage], ...landings.map((l) => [l.slug, landingPage(l)])]) {
   await mkdir(path.join(dist, dir), { recursive: true });
@@ -626,7 +636,7 @@ for (const [dir, html] of [["services", servicesPage], ["about", aboutPage], ...
 await writeFile(path.join(dist, "404.html"), notFound.replace(/<meta name="robots"[^>]+>\n/, "").replace(/<link rel="canonical"[^>]+>\n/, '<meta name="robots" content="noindex">\n'));
 for (const c of caseStudies) {
   await mkdir(path.join(dist, "case-studies", c.slug), { recursive: true });
-  await writeFile(path.join(dist, "case-studies", c.slug, "index.html"), casePage(c));
+  await writeFile(path.join(dist, "case-studies", c.slug, "index.html"), caseHtml.get(c.slug));
 }
 if (posts.length) {
   await mkdir(path.join(dist, "blog"), { recursive: true });
@@ -636,9 +646,12 @@ if (posts.length) {
     await writeFile(path.join(dist, "blog", p.slug, "index.html"), postPage(p));
   }
 }
-const urls = ["/", "/services/", ...landings.map((l) => `/${l.slug}/`), "/about/", ...caseStudies.map((c) => `/case-studies/${c.slug}/`)].map((u) => [u, BUILT]);
-if (posts.length) urls.push(["/blog/", posts[0].updated], ...posts.map((p) => [`/blog/${p.slug}/`, p.updated]));
+const urls = [["/", home], ["/services/", servicesPage], ...landings.map((l) => [`/${l.slug}/`, landingPage(l)]), ["/about/", aboutPage], ...caseStudies.map((c) => [`/case-studies/${c.slug}/`, casePage(c)])]
+  .map(([u, html]) => [u, stamp(u, html).date]);
+saveStamps();
+if (posts.length) urls.push(["/blog/", posts.map((p) => p.updated).sort().at(-1)], ...posts.map((p) => [`/blog/${p.slug}/`, p.updated]));
 await writeFile(path.join(dist, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(([u, d]) => `<url><loc>${SITE}${u}</loc><lastmod>${d}</lastmod></url>`).join("\n")}\n</urlset>\n`);
+await writeFile(path.join(dist, "blog", "feed.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>${esc(profile.name)} SEO Blog</title><link>${SITE}/blog/</link><description>Practical SEO guides from real client work</description><language>en</language><atom:link href="${SITE}/blog/feed.xml" rel="self" type="application/rss+xml"/>\n${[...posts].sort((a, b) => b.updated.localeCompare(a.updated)).map((p) => `<item><title>${esc(p.h1)}</title><link>${SITE}/blog/${p.slug}/</link><guid>${SITE}/blog/${p.slug}/</guid><description>${esc(p.description)}</description><pubDate>${new Date(`${p.date}T00:00:00Z`).toUTCString()}</pubDate><atom:updated>${p.updated}</atom:updated></item>`).join("\n")}\n</channel></rss>\n`);
 await writeFile(path.join(dist, "robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
 
 for (const c of caseStudies) for (const e of c.evidence) {

@@ -2,6 +2,19 @@
 
 Newest first.
 
+## 12 Dec 2026 (Saturday): full audit, speed work and refresh of all 10 posts (Moiz's request)
+
+Technical problems fixed:
+- sitemap.xml gave every non-blog page the build date on each deploy, and case study schema did the same with dateModified. scripts/lastmod.mjs now records a date per page in src/lastmod.json and moves it only when that page's words, images or links change. Starting dates came from replaying the git history.
+- Cases G, H and I had a launch-day datePublished (30 Oct); they now show 18 Nov 2026.
+- 9 case study meta descriptions were cut off mid-sentence: written by hand now (metaDescription in src/data.mjs). Titles over 62 characters shortened on the home page, /blog/ and Case C.
+- /blog/ jumped from H1 to H3. /favicon.ico was a 404; added it plus an Apple touch icon. Footer now says the screenshots are from October and November 2026.
+- Added /blog/feed.xml, IndexNow (scripts/ping.mjs) and scripts/audit-live.mjs.
+
+Speed (Lighthouse mobile on localhost, median of 3, old build vs new): home page blocking time 3,236 to 592 ms and weight 424 to 211 KB; blog post 753 to 542 ms and 334 to 129 KB. GA4 now loads on the first tap, scroll or key press, or after 4 seconds, so visits under 4 seconds with no interaction are no longer counted. Phones get 720 px blog images, the banner animation is still on phones, and sections below the fold are laid out when needed.
+
+Posts: one new section each. AEO vs SEO (how to tell which a search needs), AI search (which crawler rule controls what), category pages (filter pages), AI Overviews (keeping a page out), dealerships (vehicle listing result retired by Google in 2025), doctors (doctor vs clinic profiles), nonprofits (before applying for Ad Grants), technical audit (sitemap dates, INP and third-party scripts), migration (staging settings), WooCommerce (filter and add-to-cart URLs). Checked against Google Search Central, Google Business Profile help, Google Ad Grants help and OpenAI's crawler page.
+
 ## 11 Dec 2026: FAQ accordions on every post (Moiz's request)
 
 - Build: scripts/blog.mjs now turns a "## Frequently asked questions" section into the site's existing .faq accordion (details/summary, same style as the landing pages); scripts/build.mjs adds a FAQPage node to the post's JSON-LD graph next to BlogPosting. Small CSS additions in src/styles.css (.post-faq).

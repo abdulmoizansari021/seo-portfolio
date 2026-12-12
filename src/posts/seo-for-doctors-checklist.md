@@ -3,7 +3,7 @@ title: SEO for Doctors: Simple Checklist to Get More Patients
 h1: SEO for doctors: the clinic checklist I actually use
 description: A simple SEO checklist for doctors and clinics: fix your Google profile, build doctor pages, add medical schema and get more patients booking from Google.
 date: 2026-11-30
-updated: 2026-12-11
+updated: 2026-12-12T18:38:27+05:00
 order: 2
 kicker: Healthcare SEO
 semantic: medical SEO, healthcare SEO, local SEO for doctors, Google Business Profile, Google Maps, patient reviews, YMYL, E-E-A-T, Physician schema, clinic website, NAP
@@ -36,6 +36,14 @@ After that, I go through:
 - Questions and answers. Answer the questions people ask before booking: fees, timings, whether they need a referral.
 
 None of this is clever. It just has to be right.
+
+### Should the doctor and the clinic have separate profiles?
+
+This comes up in nearly every clinic I look at. Google's guidelines let a public-facing practitioner, like a doctor or dentist, have their own profile alongside the clinic's, as long as patients can contact them directly at that location during the stated hours.
+
+If several doctors share one clinic, the clinic gets a profile under its own name and each doctor can have one under theirs. The doctor's profile should carry only the doctor's name, without the clinic's name added. Link it to that doctor's page on the website rather than the homepage, so a patient who taps it lands on the person they searched for.
+
+What you want to avoid is two profiles for the same doctor at the same address. Reviews get split between them and neither one looks complete.
 
 ## 2. Give every doctor a real page
 

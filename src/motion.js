@@ -130,7 +130,7 @@
     });
   };
   addEventListener("scroll", onScroll, { passive: true });
-  onScroll();
+  if (scrollY > 0) onScroll(); // measuring the page height at load would force an early layout
   top && top.addEventListener("click", () => scrollTo({ top: 0, behavior: motion() ? "smooth" : "auto" }));
 
   // Round menu button: opens the panel, closes on Escape, outside click or link choice.

@@ -137,6 +137,7 @@ export const COMPARE = { yoy: "Year on year", m3: "Last 3 months vs previous 3",
 export const caseStudies = [
   {
     slug: "healthcare-ngo-organic-growth",
+    metaDescription: "How a Pakistani healthcare non-profit more than doubled organic sessions in a year with medical schema, internal links and a negative-SEO clean-up.",
     label: "Case A",
     title: "Doubling organic sessions for a healthcare non-profit",
     client: "Healthcare non-profit, Pakistan (blood bank and diagnostic laboratory network)",
@@ -184,6 +185,7 @@ export const caseStudies = [
   },
   {
     slug: "interventional-radiology-visibility",
+    metaDescription: "How a specialist physician in Pakistan moved from average position 13.4 to 7.6 on Google with medical schema, on-page fixes and internal links.",
     label: "Case B",
     title: "Moving a specialist physician site onto page one",
     client: "Interventional radiologist with clinics in two Pakistani cities",
@@ -225,6 +227,8 @@ export const caseStudies = [
   },
   {
     slug: "surgical-practice-site-rebuild",
+    metaDescription: "A clinic rebuilt its website and broke the pages that ranked. See how 23 redirects and index clean-up helped Google clicks grow 83% year on year.",
+    metaTitle: "Protecting Google rankings through a website rebuild",
     label: "Case C",
     title: "Protecting and growing search visibility through a site rebuild",
     client: "Two-surgeon practice, Islamabad (general and laparoscopic surgery, neurosurgery)",
@@ -263,6 +267,7 @@ export const caseStudies = [
   },
   {
     slug: "ecommerce-rankings-australia",
+    metaDescription: "How an Australian Shopify store went from average position 13.9 to 8.5 and gained 33% more Google clicks with schema and blog-to-product links.",
     label: "Case D",
     title: "Lifting rankings for an Australian e-commerce store",
     client: "Football equipment e-commerce store, Australia (Shopify)",
@@ -299,6 +304,7 @@ export const caseStudies = [
   },
   {
     slug: "nonprofit-skills-training-growth",
+    metaDescription: "A national skills-training non-profit grew Google clicks 69% in six months. See what changed, what the schema fixed and what the data can't prove.",
     label: "Case E",
     title: "Search growth for a national skills-training non-profit",
     client: "Vocational training non-profit, Pakistan (network of technical institutes)",
@@ -336,6 +342,7 @@ export const caseStudies = [
   },
   {
     slug: "uk-furniture-ai-search-visibility",
+    metaDescription: "A UK furniture store was blocking AI crawlers. See how clicks rose 40% and impressions in Google's AI features grew 67% over three months.",
     label: "Case F",
     title: "Rising in Google and AI search for a UK furniture brand",
     client: "Bespoke furniture brand, United Kingdom (WooCommerce)",
@@ -374,6 +381,7 @@ export const caseStudies = [
   },
   {
     slug: "car-dealer-domain-migration",
+    metaDescription: "A car dealership changed its domain after a rebrand. See how Google clicks grew 150% and average position moved from 13.8 to 8.6 on the new site.",
     label: "Case G",
     title: "Growing a car dealership's new domain after a rebrand",
     client: "Authorised car dealership, Karachi (WordPress, Elementor)",
@@ -416,6 +424,7 @@ export const caseStudies = [
   },
   {
     slug: "healthcare-ai-assistant-visibility",
+    metaDescription: "How a healthcare site nearly doubled visits from AI assistants, from 94 to 183 in 90 days, and how those visits were measured in GA4.",
     label: "Case H",
     title: "Doubling visits from AI assistants for a healthcare non-profit",
     client: "Healthcare non-profit, Pakistan (same client as Case A, AI search view)",
@@ -454,6 +463,7 @@ export const caseStudies = [
   },
   {
     slug: "print-shop-ai-overview-recovery",
+    metaDescription: "A New York print shop lost AI Overview visibility in July. See how its impressions in Google's AI features recovered by 84% over eight weeks.",
     label: "Case I",
     title: "Winning back AI Overview visibility for a New York print shop",
     client: "Commercial printing and signage company, New York City (WordPress)",

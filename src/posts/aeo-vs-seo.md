@@ -3,7 +3,7 @@ title: AEO vs SEO: What's the Difference and Do You Need Both?
 h1: AEO vs SEO: what actually changes, and what doesn't
 description: AEO vs SEO in plain English: what each one means, where they overlap, what is really different, and where to spend your time first. Simple examples inside.
 date: 2026-11-30
-updated: 2026-12-11
+updated: 2026-12-12T18:38:27+05:00
 order: 4
 kicker: AI search
 semantic: answer engine optimization, generative engine optimization, featured snippets, zero-click searches, AI Overviews, voice search, structured data, E-E-A-T, SERP, search intent
@@ -53,6 +53,16 @@ For SEO, I still use the normal Search Console Performance report: clicks, impre
 For AEO, Search Console now has a Generative AI features report. It shows impressions only, no clicks. In GA4, there's an AI Assistant channel that groups visits from assistants such as ChatGPT. For the healthcare client, those visits went from 94 to 183 over 90 days, which you can see in the [AI assistant case study](/case-studies/healthcare-ai-assistant-visibility/). Small numbers, but measurable for the first time.
 
 For a New York print shop, AI features impressions rose 84% over eight weeks after a sharp drop in July. The [print shop case study](/case-studies/print-shop-ai-overview-recovery/) shows both the drop and the climb back, because a chart that only shows the good part isn't much use to anyone.
+
+## How to tell which one a search needs
+
+Not every search is worth AEO work, and you can find out in about ten minutes. Take five questions your customers ask and search each one on Google, logged out.
+
+- If an AI Overview answers it fully and names its sources, that's an answer search. Put your own short, direct answer at the top of the page and accept that many people won't click.
+- If you see maps, product grids or a row of service pages, it's a buying search. Classic SEO still decides who wins there.
+- If you see both, build for the click first and keep one clear answer near the top for the summary.
+
+Do the same five searches again in a month. The layout of the results page changes more often than rankings do, and it's the layout that tells you where your effort should go.
 
 ## How I split the time
 
