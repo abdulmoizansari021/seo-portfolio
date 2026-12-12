@@ -4,7 +4,7 @@ import { cp, mkdir, readFile, rm, writeFile } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { COMPARE, profile, enquiry, verified, caseStudies, services, audiences, industries, processSteps, promises, faq, skills, tools, experience, education, courses, credentialWallet, landings } from "../src/data.mjs";
+import { COMPARE, profile, enquiry, verified, caseStudies, services, audiences, industries, processSteps, promises, faq, servicesFaq, skills, tools, experience, education, courses, credentialWallet, landings } from "../src/data.mjs";
 import { rootCss, assertContrast, fxVars } from "../src/theme.mjs";
 import { heroFx } from "./theme-fx.mjs";
 import { readFileSync } from "node:fs";
@@ -415,7 +415,7 @@ const servicesPage = page({
   description: "SEO services in Karachi: audits, technical SEO and migrations, content strategy, local SEO and Google Business Profile, AI search and monthly SEO.",
   pathname: "/services/",
   crumb: "Services",
-  jsonld: { "@context": "https://schema.org", "@graph": [personLd, ...services.map((s) => ({ "@type": "Service", name: s.name, description: s.outcome, provider: personRef, areaServed: [{ "@type": "City", name: "Karachi" }, { "@type": "Country", name: "Pakistan" }] }))] },
+  jsonld: { "@context": "https://schema.org", "@graph": [personLd, ...services.map((s) => ({ "@type": "Service", name: s.name, description: s.outcome, provider: personRef, areaServed: [{ "@type": "City", name: "Karachi" }, { "@type": "Country", name: "Pakistan" }] })), { "@type": "FAQPage", "@id": `${SITE}/services/#faq`, mainEntity: servicesFaq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }] },
   body: `
 ${band({ crumbs: "Services", eyebrow: "Services", title: "SEO services in Karachi that start from your data", lede: "Every engagement begins with your own Search Console and GA4, so we agree on the starting point before any work begins." })}
 <div class="wrap">
@@ -428,6 +428,10 @@ ${services.map((s) => `<section id="${s.id}" class="svc-detail rv"><div><h2>${es
 <section>${head("Process", "How we work together")}
 ${steps()}</section>
 </div>
+<section id="faq"><div class="wrap">
+${head("FAQ", "Questions about my SEO services")}
+<div class="faq">${servicesFaq.map((f) => `<details class="rv"><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join("")}</div>
+</div></section>
 ${contactBlock("Not sure which service you need?", "Enter your website for a free SEO audit. I will tell you what is holding it back and where I would start.")}`,
 });
 
@@ -589,7 +593,7 @@ function postPage(p) {
     ogType: "article",
     ogImage: p.image,
     ogAlt: p.imageAlt,
-    jsonld: { "@context": "https://schema.org", "@graph": [{ "@type": "BlogPosting", "@id": `${url}#article`, headline: p.h1, description: p.description,
+    jsonld: { "@context": "https://schema.org", "@graph": [{ "@type": "BlogPosting", "@id": `${url}#article`, headline: p.h1, description: p.description, ...(p.answer ? { abstract: p.answer } : {}),
       image: { "@type": "ImageObject", url: `${SITE}${p.image}`, width: 1200, height: 630 },
       author: { "@type": "Person", "@id": `${SITE}/#person`, name: profile.name, url: `${SITE}/about/`, jobTitle: profile.title },
       publisher: { "@id": `${SITE}/#person` }, datePublished: p.date, dateModified: p.updated, mainEntityOfPage: url,
@@ -607,6 +611,7 @@ ${caseFx}
 </section>
 <div class="wrap post-wrap">
 <figure class="post-cover"><img src="${esc(p.image)}"${postSrcset(p.image, "(min-width: 820px) 788px, calc(100vw - 32px)")} alt="${esc(p.imageAlt)}" width="1200" height="630" fetchpriority="high" decoding="async"></figure>
+${p.answer ? `<div class="short-answer"><b>Short answer</b><p>${esc(p.answer)}</p></div>` : ""}
 ${p.toc.length > 2 ? `<nav class="post-toc" aria-label="In this guide"><b>In this guide</b><ol>${p.toc.map((t) => `<li><a href="#${t.id}">${esc(t.text)}</a></li>`).join("")}</ol></nav>` : ""}
 <article class="post-content">${p.html}</article>
 <aside class="author-box">

@@ -2,8 +2,9 @@
 title: AI Search Optimization: 5 Steps to Show Up in AI Answers
 h1: AI search optimization: the 5-step checklist I use on client sites
 description: Want your site in ChatGPT and Google AI answers? Here are the 5 simple steps I use on client sites, from letting AI crawlers in to tracking results in GA4.
+answer: To optimize a website for AI search, work through five steps: let AI crawlers reach your pages, describe your business clearly in structured data, answer each question near the top of the page, link guides to your service pages, and track results in Search Console's Generative AI features report and GA4's AI Assistant channel.
 date: 2026-11-30
-updated: 2026-12-12T18:38:27+05:00
+updated: 2026-12-12T19:24:50+05:00
 order: 1
 kicker: AI search
 semantic: generative engine optimization, GEO, LLM SEO, AI Overviews, AI Mode, ChatGPT, Perplexity, Gemini, structured data, schema markup, robots.txt, AI crawlers, E-E-A-T, AI citations, Search Console, GA4
@@ -20,15 +21,15 @@ It applies whether you care about Google AI Overviews and AI Mode, or about assi
 
 ## 1. Check that AI crawlers can get in
 
-I always start with robots.txt, because I've seen too many sites block the crawlers and then wonder why they never get citations in AI answers.
+AI tools can only quote pages their crawlers are allowed to fetch, so I always start with robots.txt. I've seen too many sites block the crawlers and then wonder why they never get citations in AI answers.
 
 Open yourdomain.com/robots.txt and look for any rules mentioning GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot or Google-Extended. Some sites added these blocks in 2023 when everyone was worried about AI training, and nobody has looked at the file since. Allow or block them on purpose, whichever fits your business.
 
 Then check the firewall. A UK furniture store I audited had robots.txt opting out of GPTBot, ClaudeBot and Google-Extended, and on top of that its firewall was refusing any visitor that wasn't a normal browser. Robots.txt alone wouldn't have told me that. Over the last three months, that store's impressions in Google's AI features went up 67%. I've written up the [furniture store case study](/case-studies/uk-furniture-ai-search-visibility/) with what it can prove and what it can't.
 
-### Which crawler rule controls what
+### Which robots.txt rule controls which AI tool?
 
-These names get mixed up, and blocking the wrong one either does nothing or costs you visibility you wanted.
+Googlebot covers Google's AI answers, and OAI-SearchBot covers ChatGPT search. The other names get mixed up, and blocking the wrong one either does nothing or costs you visibility you wanted.
 
 - Googlebot is what feeds Google Search, including AI Overviews and AI Mode.
 - Google-Extended is a separate control for how Google's Gemini products use your content. Google says it has no effect on your inclusion or ranking in Search, so blocking it won't take you out of AI Overviews.
@@ -66,7 +67,7 @@ A New York print shop I worked on had 39 links from the blog to its service page
 
 ## 5. Measure it in your own data
 
-This is the part that changed in 2026. You no longer have to guess.
+You can now measure AI search visibility in two places: the Generative AI features report in Google Search Console and the AI Assistant channel in GA4. This is the part that changed in 2026. You no longer have to guess.
 
 In Google Search Console, go to Performance and open Generative AI features. It shows how often your site appeared in Google's AI features. It only shows impressions, no clicks, so I read it next to the normal Performance report.
 

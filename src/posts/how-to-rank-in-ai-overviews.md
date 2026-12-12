@@ -2,8 +2,9 @@
 title: How to Rank in AI Overviews: What Actually Works
 h1: How to rank in AI Overviews: what my Search Console data shows
 description: Want your page in Google's AI Overviews? See what gets pages picked, why clicks can drop even when rankings rise, and how to track it in Search Console.
+answer: To rank in Google AI Overviews, get the page indexed and ranking in normal search first, then answer one specific question clearly near the top, with the facts in a list or table. Google says no special markup or file is needed. Track it in Search Console under Generative AI features, which shows impressions but no clicks.
 date: 2026-11-30
-updated: 2026-12-12T18:38:27+05:00
+updated: 2026-12-12T19:24:50+05:00
 order: 5
 kicker: AI Overviews
 semantic: Google AI Overviews, AI Mode, SGE, featured snippet, zero-click searches, Generative AI features report, informational queries, AI citations, structured data, E-E-A-T
@@ -16,9 +17,9 @@ I can't promise anyone a spot in Google AI Overviews, and I'd be wary of anyone 
 
 What I can do is show you what I've seen in Search Console across client sites since Google added AI features data to it. Some of it is encouraging. Some of it is uncomfortable, especially if your traffic depends on blog posts.
 
-## How AI Overviews choose pages
+## How does Google choose pages for AI Overviews?
 
-Google's own guidance is fairly plain. AI Overviews, which started life as SGE, and the newer AI Mode use the same systems as regular search. A page has to be indexed and eligible to appear with a snippet before it can be used. There's no special markup or file that gets you in.
+Google chooses pages for AI Overviews, which started life as SGE, and the newer AI Mode with the same systems it uses for regular search. Its guidance says a page has to be indexed and eligible to appear with a snippet before it can be used. There's no special markup or file that gets you in.
 
 So the starting point for ranking in AI Overviews is ranking in normal search for the question, and ideally being the kind of page that would win a featured snippet. If your page isn't on Google's radar for that query, it's very unlikely to be cited.
 
@@ -61,7 +62,7 @@ A few habits that keep the data honest:
 
 ## Can you keep a page out of AI Overviews?
 
-Clients ask me this once they see clicks falling. Yes, you can, but the controls are blunt. Google says its AI features follow the same preview rules as normal snippets, so a nosnippet tag keeps the page's text out of them, max-snippet limits how much can be shown, and data-nosnippet hides one section of a page.
+Yes, you can keep a page's text out of AI Overviews, but the controls are blunt. Clients ask me this once they see clicks falling. Google says its AI features follow the same preview rules as normal snippets, so a nosnippet tag keeps the page's text out of them, max-snippet limits how much can be shown, and data-nosnippet hides one section of a page.
 
 The catch is that nosnippet also removes your description from the normal result, which usually makes fewer people click. I wouldn't use it across a site. If you have one piece of content you really don't want quoted, such as a pricing table or original research, data-nosnippet around that section is the safer choice.
 

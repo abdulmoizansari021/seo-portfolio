@@ -2,8 +2,9 @@
 title: SEO for Doctors: Simple Checklist to Get More Patients
 h1: SEO for doctors: the clinic checklist I actually use
 description: A simple SEO checklist for doctors and clinics: fix your Google profile, build doctor pages, add medical schema and get more patients booking from Google.
+answer: SEO for doctors comes down to six jobs: fix the Google Business Profile, give every doctor a page with their qualifications, add medical structured data, write one page per treatment in patients' own words, link blog posts to those pages, and protect rankings when the website is rebuilt. Start with the profile, because patients tap it before they call.
 date: 2026-11-30
-updated: 2026-12-12T18:38:27+05:00
+updated: 2026-12-12T19:24:50+05:00
 order: 2
 kicker: Healthcare SEO
 semantic: medical SEO, healthcare SEO, local SEO for doctors, Google Business Profile, Google Maps, patient reviews, YMYL, E-E-A-T, Physician schema, clinic website, NAP
@@ -39,7 +40,7 @@ None of this is clever. It just has to be right.
 
 ### Should the doctor and the clinic have separate profiles?
 
-This comes up in nearly every clinic I look at. Google's guidelines let a public-facing practitioner, like a doctor or dentist, have their own profile alongside the clinic's, as long as patients can contact them directly at that location during the stated hours.
+Yes, they can, and it usually helps. Google's guidelines let a public-facing practitioner, like a doctor or dentist, have their own profile alongside the clinic's, as long as patients can contact them directly at that location during the stated hours.
 
 If several doctors share one clinic, the clinic gets a profile under its own name and each doctor can have one under theirs. The doctor's profile should carry only the doctor's name, without the clinic's name added. Link it to that doctor's page on the website rather than the homepage, so a patient who taps it lands on the person they searched for.
 
@@ -81,7 +82,7 @@ Before writing anything new, I check what already exists. For the radiologist, I
 
 ## 5. Link your blog to your treatment pages
 
-This is the most common gap I find. A clinic publishes helpful articles about a condition, and none of them link to the page where you can actually book that treatment.
+Every post about a condition should link to the page where a patient can book that treatment. It's the most common gap I find: a clinic publishes helpful articles, and none of them lead anywhere.
 
 On the radiologist's site, I added 98 links across 16 posts, mostly from cost and information posts to the matching treatment pages. For the blood bank and lab network, the blog had 3 links to its test pages at the start. I added 84 links across 45 posts, each pointing to the specific test the post talks about. You can see the results in the [healthcare non-profit case study](/case-studies/healthcare-ngo-organic-growth/).
 

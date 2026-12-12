@@ -2,8 +2,9 @@
 title: Category Page SEO: Why Your Blog Can't Rank for Products
 h1: Category pages vs blog posts: why your blog can't rank for buying searches
 description: Your blog post won't rank when people search to buy. See why Google shows category pages instead, how to check in 2 minutes, and which page to build for sales.
+answer: For searches where people want to buy, build a category page instead of a blog post. Google mostly shows store category pages for terms like "perfume for men", so an article rarely ranks there. Use blog posts for questions, then link them to the category page. To check any keyword, search it and see which page type fills page one.
 date: 2026-11-30
-updated: 2026-12-12T18:38:27+05:00
+updated: 2026-12-12T19:24:50+05:00
 order: 6
 kicker: E-commerce SEO
 semantic: category page SEO, collection pages, product listing pages, search intent, commercial intent, transactional keywords, Shopify, WooCommerce, product schema, ItemList, keyword gap
@@ -18,9 +19,9 @@ It's a fair question. Blog posts are easy to publish and they feel like SEO. But
 
 This search intent mismatch is one of the most common things I find on e-commerce sites, and it's usually quick to diagnose once you know where to look.
 
-## Look at what Google already shows
+## How do you know which page type to build?
 
-Before deciding what to build, search the keyword yourself and look at the first page.
+Search the keyword yourself and build the page type that already fills the first page.
 
 If it's mostly store category pages (Shopify calls them collection pages, other platforms call them product listing pages), you need one. If it's mostly guides and articles, a blog post makes sense. If it's individual products, a product page can work.
 
@@ -40,7 +41,9 @@ While running a keyword gap in Semrush for the same store, I found a product cat
 
 That's the kind of gap I look for first on any store. Products you already sell, searched in volume, with no page built around them. It's often the cheapest win available, because the stock, the photos and the reviews already exist.
 
-## Why this matters more now
+## Why do category pages matter more now?
+
+Category pages matter more because AI Overviews now answer many of the informational searches that store blogs used to get visits from. I watched it happen on the football store.
 
 Most of that store's search traffic came from blog articles. After I fixed its structured data and linked the articles to products, average position went from 13.9 to 8.5 year on year and clicks rose 33%. You can see it in the [e-commerce case study](/case-studies/ecommerce-rankings-australia/).
 
@@ -60,7 +63,7 @@ A category page doesn't have to be fancy. It needs to be the best page on the we
 
 ## Which filter pages should Google index?
 
-Once you have good category pages, the filters on them create a new problem. Colour, size, price and sort order can turn one category into hundreds of URLs that show nearly the same products.
+Let Google index a filtered page only when people actually search for that version of the category. Once you have good category pages, the filters on them create a new problem. Colour, size, price and sort order can turn one category into hundreds of URLs that show nearly the same products.
 
 My rule is simple. If people search for the filtered version, like "black running shoes", it deserves its own proper category page with a clean URL, a heading and a line or two of copy. If nobody searches for it, like a price range plus a sort order, Google doesn't need to crawl it. Google's own guidance on filtered URLs says you can block them in robots.txt when you have no need for them in search results.
 

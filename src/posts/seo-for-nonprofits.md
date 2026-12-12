@@ -2,8 +2,9 @@
 title: SEO for Nonprofits: How to Get Found Without Paying for Ads
 h1: SEO for nonprofits: getting found without an ad budget
 description: Your charity does good work, but do people find it on Google? Here's how SEO for nonprofits works and the fixes I make first, from donations to schema.
+answer: SEO for nonprofits means helping donors, volunteers and the people you serve find you on Google without paying for ads. Start with organisation structured data, then strong program and donation pages, links from blog posts to those pages, and a Google Business Profile for each branch. Track donations as key events in GA4 so you can see what works.
 date: 2026-12-07
-updated: 2026-12-12T18:38:27+05:00
+updated: 2026-12-12T19:24:50+05:00
 order: 9
 kicker: Non-profit SEO
 semantic: Google Ad Grants, donation page, Google Business Profile, structured data, NGO schema, Google Search Console, GA4 key events, internal links, keyword research, backlinks, AI Overviews, volunteer page, program pages
@@ -18,13 +19,13 @@ I've done SEO for nonprofits on two large Pakistani organisations this year, a h
 
 ## Does SEO for nonprofits work differently?
 
-Honestly, the mechanics are the same as for any business. Google doesn't rank a page higher because the organisation behind it is a charity. What changes is the goal. You're trying to reach donors, volunteers, students or patients, and each of those people searches in a different way.
+Not really. The mechanics are the same as for any business. Google doesn't rank a page higher because the organisation behind it is a charity. What changes is the goal. You're trying to reach donors, volunteers, students or patients, and each of those people searches in a different way.
 
 A donor might search the cause plus your city. A volunteer searches "volunteer opportunities near me". A patient searches a symptom or a test name and has never heard of you. Good keyword research for a non-profit starts by writing down who you need to reach, then looking at what each group actually types. On the healthcare trust, the biggest search demand had nothing to do with charity at all. It was people looking up what their blood test results meant.
 
 ## Start by telling Google who you are
 
-This is the one I find almost every time, and it surprises people. On the training foundation's site, the SEO plugin was producing basic page markup, but there was no organisation in the structured data at all. No logo, no address, no phone numbers, nothing saying it was a registered non-profit. Google had to guess.
+Add organisation structured data first, because without it Google has to guess who runs the site. I find this gap almost every time, and it surprises people. On the training foundation's site, the SEO plugin was producing basic page markup, but there was no organisation in the structured data at all. No logo, no address, no phone numbers, nothing saying it was a registered non-profit. Google had to guess.
 
 Structured data is code that describes your organisation in a format search engines read directly. For a charity, NGO schema is the type that fits, and you can combine it with other types when the organisation runs schools or clinics. On that site I added the organisation identity with its founding date, registration details, contact points, social profiles and a donate action, then listed its 15 campuses and marked up its course pages. I wrote that up in the [skills-training non-profit case study](/case-studies/nonprofit-skills-training-growth/).
 
@@ -72,9 +73,9 @@ Check your user list in WordPress every few months. If you see a name you don't 
 
 ## How to track donations from Google
 
-This one is quick to fix and it's missing almost everywhere. Neither of the big non-profit properties I worked on had GA4 key events configured. That means nobody could say which pages led to a donation, a volunteer sign-up or a booking. All anyone could report was traffic.
+Set up key events in GA4 for your donation, volunteer and contact forms, and GA4 will show which searches and pages lead to them. It's quick to fix and it's missing almost everywhere. Neither of the big non-profit properties I worked on had GA4 key events configured. That means nobody could say which pages led to a donation, a volunteer sign-up or a booking. All anyone could report was traffic.
 
-Set up GA4 key events for the donation form, the volunteer form and any booking or contact form. Then connect Google Search Console so you can see which searches bring people to those pages. It takes an afternoon.
+Once the key events are recording, connect Google Search Console so you can see which searches bring people to those pages. It takes an afternoon.
 
 ## How AI search fits in
 

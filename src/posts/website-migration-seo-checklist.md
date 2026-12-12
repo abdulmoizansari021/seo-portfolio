@@ -2,8 +2,9 @@
 title: Website Migration SEO Checklist: Don't Lose Your Rankings
 h1: Website migration SEO checklist, from two real launches
 description: Moving to a new domain or redesigning your site? Use this simple checklist to keep your Google rankings: redirects, links, sitemap and what to check after.
+answer: To migrate a website without losing rankings, list every URL that brings in traffic, map each one to its closest new page with a single 301 redirect, and test those redirects on launch day. Then check for leftover noindex tags, update internal links, submit the new sitemap and watch Search Console for a few weeks.
 date: 2026-11-30
-updated: 2026-12-12T18:38:27+05:00
+updated: 2026-12-12T19:24:50+05:00
 order: 3
 kicker: Site migrations
 semantic: 301 redirects, redirect map, domain change, site relaunch, URL structure, canonical tags, XML sitemap, Change of Address tool, 404 errors, indexing, organic traffic
@@ -19,6 +20,8 @@ Neither was a disaster for organic traffic in the end. Both had problems nobody 
 Here's the checklist I use now, split into before, launch day and the weeks after.
 
 ## Before you launch
+
+Most migration damage is prevented before launch, with a list of the URLs that matter and a redirect for each one.
 
 ### Get the list of pages that bring in traffic
 
@@ -45,6 +48,8 @@ If you're changing domains, verify the new domain in Search Console before launc
 Old tag pages, author archives, empty categories, test pages left over from the theme. A migration is a good moment to drop them. On the surgical site, author and uncategorised archives were indexable after the rebuild, so I set them to noindex.
 
 ## On launch day
+
+Launch day is mostly checking: redirects, internal links, indexing settings, the sitemap and your Google Business Profile.
 
 ### Test the redirects yourself
 
@@ -77,6 +82,8 @@ Do it the other way round for the test site. Put it behind a password rather tha
 The new XML sitemap should list only new URLs that return a 200. Canonical tags should point to the new pages, not the old ones. Submit the new sitemap in Search Console. If you changed domains, also use the Change of Address tool in the old domain's Search Console settings, which tells Google the move is deliberate.
 
 ## The weeks after
+
+Give the move a few weeks before you judge it, and watch the pages on your original list first.
 
 ### Watch the right numbers
 

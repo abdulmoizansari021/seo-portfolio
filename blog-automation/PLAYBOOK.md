@@ -41,6 +41,7 @@ File: `src/posts/<slug>.md`. Slug = the primary keyword, short, hyphenated. Fron
 title: <SEO title, 50 to 60 characters, primary keyword near the start>
 h1: <visible headline, sentence case>
 description: <meta description, 140 to 160 characters, includes the keyword>
+answer: <the post's main question answered directly in 40 to 65 words, plain text, no links>
 date: <today YYYY-MM-DD>
 updated: <today, or the Karachi date and time like 2026-12-12T18:38:27+05:00>
 order: <highest existing order + 1>
@@ -85,8 +86,8 @@ SEO, so it ranks:
 
 AEO, so it gets used as the direct answer (featured snippets, People also ask, AI Overviews, voice):
 - The first sentence under each question-style heading answers that heading on its own. Explanation and stories come after it.
-- At least two H2 or H3 headings are phrased the way people ask, taken from People also ask or related searches.
-- The main question of the post gets a plain answer of about 40 to 60 words within the first two sections. Keep the opening story, but don't make the reader wait past it.
+- Including the FAQ, at least four headings are questions, and at least two of those are body headings where the topic allows, phrased the way people ask, taken from People also ask or related searches.
+- The `answer:` field holds the main question's direct answer in 40 to 65 words. The site shows it as a "Short answer" box above the post and in the schema, so the opening story can stay. `scripts/semantic-check.mjs` fails without it.
 - Steps go in a numbered list and options or checks in a bullet list, so they can be lifted cleanly.
 - The FAQ section, as described below.
 

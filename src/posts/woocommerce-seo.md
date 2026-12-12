@@ -2,8 +2,9 @@
 title: WooCommerce SEO: What to Fix First on Your Store
 h1: WooCommerce SEO: what I fix first on a store
 description: Store getting visits but no orders, or no visits at all? Here's the WooCommerce SEO order I work in, from checkout and crawling to products and schema.
+answer: For WooCommerce SEO, fix things in this order: place a test order to prove checkout works, make sure Google can crawl the store, improve product category pages, replace copied product descriptions, then check product schema. Category pages usually deserve the most effort, because most buying searches are for a type of product.
 date: 2026-12-03
-updated: 2026-12-12T18:38:27+05:00
+updated: 2026-12-12T19:24:50+05:00
 order: 8
 kicker: E-commerce SEO
 semantic: product category pages, product descriptions, product schema, Rank Math, Yoast, XML sitemap, permalinks, breadcrumbs, duplicate content, image alt text, page speed, customer reviews, Google Search Console, robots.txt
@@ -25,6 +26,8 @@ The same store had a second problem that only showed up on phones. An AMP plugin
 So my first ten minutes on any store are boring. I buy something cheap on a phone, I buy something on a laptop, and I check the confirmation email arrives. If either fails, everything else waits.
 
 ## Can Google crawl the store properly?
+
+Often it can't, and the usual causes are a robots.txt rule, a firewall, a broken sitemap or endless filter links. Here's how I check each one.
 
 ### Robots.txt and firewalls
 

@@ -384,3 +384,7 @@ html:not(.js) .audit-form { display: none; }
 main > section ~ section, main > .wrap ~ section { content-visibility: auto; contain-intrinsic-size: auto 900px; }
 /* Phones: the banner's endless decoration restyles the page on every frame, so it stays still there. */
 @media (max-width: 979px) { .banner-fx *, .hero-visual .ring, .hero-visual .dot, .fx * { animation: none !important; } .js .L-graph .draw { stroke-dashoffset: 0; } }
+/* Direct answer at the top of every post. */
+.short-answer { margin: 28px 0 0; padding: 18px 22px; border: 1px solid var(--line); border-left: 3px solid var(--brand); border-radius: var(--radius); background: var(--surface-2); }
+.short-answer b { display: block; margin-bottom: 6px; color: var(--ink); }
+.short-answer p { margin: 0; color: var(--text); font-size: 1.07rem; line-height: 1.7; }

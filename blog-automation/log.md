@@ -2,6 +2,14 @@
 
 Newest first.
 
+## 12 Dec 2026 (Saturday, night): AEO and GEO pass on all posts (Moiz's request)
+
+- Every post now has an `answer:` field, shown as a "Short answer" box above the post and as `abstract` in the schema. 10 posts, 52 to 60 words each. The semantic check now also requires it, plus four question headings and an FAQ.
+- 23 sections reworked so the first sentence answers the heading, across all 10 posts. No client numbers added or changed.
+- /services/ gained five questions with FAQPage schema, different from the home page FAQ.
+- Schema: the service pages and /blog/ now name the person instead of only pointing to an ID.
+- REFRESH.md now covers the whole website, with limits. SEO / AEO / GEO: passed.
+
 ## 12 Dec 2026 (Saturday, evening): technical check only
 
 - Live audit (scripts/audit-live.mjs): 26 pages and 100 links and images checked, no technical problems found. Nothing to fix.

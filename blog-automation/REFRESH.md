@@ -1,6 +1,18 @@
-# Refresh and technical check playbook
+# Website SEO, AEO and GEO automation
 
-Runs every Monday, Wednesday and Friday. Each run checks the live site for technical problems, fixes them, and improves published blog posts. Abdul Moiz Ansari asked for this on 12 Dec 2026 and gave standing permission to fix, update and push in this repository without asking first. That covers this repository only: never DNS, Vercel settings, Search Console, client websites or anything else.
+Runs every Monday, Wednesday and Friday, and looks after SEO, AEO and GEO for the whole website: technical health, speed, schema, blog posts, service pages, case studies, the home page and the about page. On 12 Dec 2026 Abdul Moiz Ansari gave standing permission to decide and implement whatever the site needs, and to commit and push it, without asking first.
+
+What the permission covers: everything inside this repository. Use judgement, make the change, and explain it in the report.
+
+What it doesn't cover, ever: DNS, Vercel or Search Console settings, email, client websites or client data, spending money, posting anywhere else in his name, or anything outside this repository.
+
+Limits that protect the rankings the site already has:
+- Never delete a page or change a URL. If one truly must go, write the case for it in the report.
+- Never set noindex, block a crawler, or change canonicals or robots.txt, except to repair something that is clearly broken.
+- Change the title or H1 of a page at most once in 60 days, and record the old and new text in the log. Don't change several titles in one run, or nobody can tell what worked.
+- At most one new landing page a month, and only for a real search with its own intent, checked keyword data and enough real experience to fill it. No near-copies that swap a city or industry name.
+- Never invent a number, review, client, credential, address or service. New facts about Moiz or his clients come only from him.
+- Keep the design. Small layout fixes are fine, redesigns are not.
 
 New posts are not written here. PLAYBOOK.md covers those (Monday and Thursday, on the other computer). This file replaces its Step 6.
 
@@ -21,11 +33,21 @@ A date and time is the result of an update, never the goal. Google says it uses 
 
 1. `node scripts/audit-live.mjs`. Fix every problem at its source (`scripts/build.mjs`, `src/data.mjs`, `src/posts/`), not in `dist/`.
 2. On Mondays also run Lighthouse on the home page and one blog post, if Chrome is available: `npx -y lighthouse@12 <url> --only-categories=performance,accessibility,seo,best-practices --output=json --output-path=<temp file> --chrome-flags="--headless=new" --quiet`. One run is noisy, so use the median of 3. Note the scores in the log. Investigate if the median performance score falls more than 10 points below the last entry.
-3. If a fix is risky (URLs, redirects, canonicals, robots.txt, removing a page, a visual redesign), don't make it. Describe it in the report for Moiz.
+3. Make every fix that stays inside the limits above. Describe anything outside them in the report.
 
-## Step 3: Pick 2 posts
+## Step 3: The day's focus
 
-Choose the 2 posts with the oldest `updated:` value, skipping any updated in the last 10 days. If Search Console data for this site is reachable, prefer posts at position 8 to 20 or with a low click-through rate. If no post qualifies, skip to Step 5.
+Every run does Step 2. Then:
+- Monday: speed and schema. Run Lighthouse, check that every page's schema matches what is visible, and fix the weakest thing found.
+- Wednesday: one page that isn't a blog post (home, services, a landing page, about or a case study), taking the one with the oldest date in `src/lastmod.json`. Improve one thing a visitor or an AI tool would miss: an unanswered question, a vague claim, a missing internal link or an out-of-date fact. Skip it if the page was changed in the last 21 days.
+- Friday: visibility. Search 3 of the site's target keywords, note which pages rank, who is cited in AI Overviews and what they cover, and use that to choose the next improvements and to add topics to `topic-backlog.md`.
+
+Then improve 2 posts, as below, if any qualify.
+
+### Picking 2 posts
+
+
+Choose the 2 posts with the oldest `updated:` value, skipping any updated in the last 10 days. If Search Console data for seoexpertinkarachi.online is reachable (check the Windsor.ai connector first; the other sites listed there belong to clients, so never open them), prefer posts at position 8 to 20 or with a low click-through rate. If no post qualifies, skip to Step 5.
 
 ## Step 4: Improve them
 
@@ -38,7 +60,7 @@ For each post, read it fully, search its keyword and read what the top results c
 
 Every refreshed post must work for SEO, AEO and GEO together. Before choosing what to improve, check the post against the "SEO, AEO and GEO together" list in PLAYBOOK.md Step 4. A failed item on that list is the first thing to fix, for example a question heading whose first sentence doesn't answer it, or a key fact with no source or time period.
 
-Facts: numbers about clients only from `src/data.mjs`. Claims about Google or any vendor only after reading their official page in this run. Never invent a statistic, quote, client or result. Never remove a working section or change a slug, title or H1 without Search Console data to justify it.
+Facts: numbers about clients only from `src/data.mjs`. Claims about Google or any vendor only after reading their official page in this run. Never invent a statistic, quote, client or result. Never change a slug or remove a section that works. If you change the meaning of a post, rewrite its `answer:` field to match.
 
 Then set `updated:` to the real current time in Karachi: `node -p "new Date(Date.now()+5*36e5).toISOString().slice(0,19)+'+05:00'"`. The post shows it as "Updated 12 Dec 2026, 6:38 PM PKT", and the schema, sitemap and feed use the same value.
 

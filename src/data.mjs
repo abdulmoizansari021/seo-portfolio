@@ -104,6 +104,15 @@ export const faq = [
   { q: "How much does it cost?", a: "It depends on the size of the site and the scope. Send me your website and goals and I will reply with a clear proposal." },
 ];
 
+// Shown on /services/ with FAQPage schema. Keep these different from the home page questions.
+export const servicesFaq = [
+  { q: "What does an SEO expert actually do?", a: "An SEO expert finds what stops a website from being found on Google and fixes it. In my work that means technical fixes, page and content improvements, internal links, structured data and Google Business Profile work, measured in your own Search Console and GA4." },
+  { q: "Which SEO service should I start with?", a: "Start with an SEO audit and roadmap unless you already know the problem. If you are about to redesign the site or change domains, start with the migration service before launch. If most of your customers are nearby, start with local SEO and your Google Business Profile." },
+  { q: "What is the difference between SEO, AEO and GEO?", a: "SEO helps your pages rank in search results. AEO, answer engine optimization, helps your content get used as the direct answer, for example in a featured snippet. GEO, generative engine optimization, helps AI tools such as ChatGPT, Gemini and Google AI Overviews understand and cite you. I work on all three together because they share the same foundations." },
+  { q: "Do you do the work yourself or only give advice?", a: "I do the work. I make the changes in your CMS, such as WordPress, Shopify or Wix, or work alongside your developer on a custom site. You get a report of what changed and what the numbers show, not only a list of recommendations." },
+  { q: "Do you offer SEO for small businesses in Karachi?", a: "Yes. For a small local business the priority is usually the Google Business Profile, a clear page for each service, matching contact details everywhere and a steady flow of genuine reviews. The scope is set by what your business needs, so a small site gets a small plan." },
+];
+
 // Figures that appear only in the CV and have not been independently verified.
 export const cvClaims = [
   { value: "4+ years", label: "SEO experience (2021 to present)" },

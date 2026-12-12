@@ -2,8 +2,9 @@
 title: SEO for Car Dealerships: How to Get More Buyers from Google
 h1: SEO for car dealerships: what you can win when classifieds own the model searches
 description: Classified sites win most car searches. Here's what a dealership can still win on Google: price pages, Maps listings, reviews and fixes that bring in buyers.
+answer: SEO for car dealerships works best on searches classifieds sites can't serve well: current variant prices, instalments, test drives, branch locations and your own brand name. Start with one strong page per model, a complete Google Business Profile and steady customer reviews. Broad model-name searches usually go to classifieds sites and manufacturers.
 date: 2026-11-30
-updated: 2026-12-12T18:38:27+05:00
+updated: 2026-12-12T19:24:50+05:00
 order: 7
 kicker: Automotive SEO
 semantic: Google Business Profile, map pack, classifieds sites, model pages, vehicle detail pages, inventory, test drive booking, financing page, NAP consistency, customer reviews, AutoDealer schema, internal links, Google Search Console
@@ -18,7 +19,7 @@ I've done SEO for car dealerships on four dealer accounts this year: audits, a d
 
 ## Why classifieds sites outrank dealers for model searches
 
-The big classifieds sites have thousands of pages for every model. Listings, reviews, spec sheets, price history, comparison tools. They've been collecting links for years. When someone searches a model name or its specs, Google sees a site that covers that car from every angle, next to a dealer site with one model page and a contact form.
+Classifieds sites outrank dealers because they have thousands of pages covering every model. Listings, reviews, spec sheets, price history, comparison tools. They've been collecting links for years. When someone searches a model name or its specs, Google sees a site that covers that car from every angle, next to a dealer site with one model page and a contact form.
 
 On one authorised dealer's site I checked who held the AI Overviews for national model price searches. It was the classifieds sites and the manufacturer, every single time. A better model page from one dealership wasn't going to change that.
 
@@ -72,7 +73,7 @@ On the migration dealer I deployed AutoDealer schema site-wide, covering both br
 
 ### Vehicle listing markup isn't the shortcut it was
 
-Dealers still get sold on car listing markup, so this is worth knowing. Google used to support a special vehicle listing result for cars in stock. In 2025 it announced it was dropping support for that and several other rarely used result types.
+Google no longer shows a special result for vehicle listing markup. It announced in June 2025 that it was dropping support for that and several other rarely used result types. Dealers still get sold on it, so it's worth knowing.
 
 If your inventory plugin still adds the markup, it won't hurt anything and you don't need to rush to remove it. Just don't pay someone to build it for Google. I'd spend that money on complete details on each listing: year, mileage, price, variant, real photos and a phone number that gets answered.
 

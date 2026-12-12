@@ -2,8 +2,9 @@
 title: Technical SEO Audit Checklist: What to Check First
 h1: Technical SEO audit checklist: the order I actually work in
 description: Not sure where a technical SEO audit should start? Here's my technical SEO audit checklist in the order I work, with the problems I find on real sites.
+answer: Run a technical SEO audit in this order: check the site for hacks, crawl it and review robots.txt, compare Google's indexed pages with the pages you want indexed, fix redirects and broken links, then repair template problems. Page speed comes last. The order matters because each step can change what the next one finds.
 date: 2026-12-10
-updated: 2026-12-12T18:38:27+05:00
+updated: 2026-12-12T19:24:50+05:00
 order: 10
 kicker: Technical SEO
 semantic: robots.txt, XML sitemap, Google Search Console, page indexing report, canonical tags, noindex, redirect chains, orphan pages, internal links, structured data, JavaScript rendering, Core Web Vitals, Screaming Frog, crawl budget
@@ -65,7 +66,7 @@ Crawl budget gets talked about a lot. For most small and mid-sized sites I audit
 
 ### The sitemap date almost nobody checks
 
-I found this one on my own website in December 2026. Every time I published anything, the build stamped all 26 URLs in my XML sitemap with that day's date, including case studies I hadn't touched since October.
+A sitemap's lastmod date should change only when the page itself changes. I got this wrong on my own website until December 2026. Every time I published anything, the build stamped all 26 URLs in my XML sitemap with that day's date, including case studies I hadn't touched since October.
 
 It sounds harmless. But Google says it uses the lastmod date only when it's consistently accurate, so a sitemap that claims everything changed today teaches Google to ignore the field. I went back through the site's history, worked out when each page's content had really changed, and now the date moves only when the words, images or links on that page do.
 

@@ -2,8 +2,9 @@
 title: AEO vs SEO: What's the Difference and Do You Need Both?
 h1: AEO vs SEO: what actually changes, and what doesn't
 description: AEO vs SEO in plain English: what each one means, where they overlap, what is really different, and where to spend your time first. Simple examples inside.
+answer: SEO gets your pages found and ranked in search. AEO, answer engine optimization, gets your content used as the direct answer in places like Google AI Overviews, featured snippets and ChatGPT. Most of the work is shared. You need both, but fix the SEO basics first, because a page that isn't indexed can't be used as an answer.
 date: 2026-11-30
-updated: 2026-12-12T18:38:27+05:00
+updated: 2026-12-12T19:24:50+05:00
 order: 4
 kicker: AI search
 semantic: answer engine optimization, generative engine optimization, featured snippets, zero-click searches, AI Overviews, voice search, structured data, E-E-A-T, SERP, search intent
@@ -18,7 +19,7 @@ The people building AI search still want someone who understands search. They ju
 
 So when clients ask me whether they need AEO instead of SEO, my answer is usually that they need the same SEO, done more carefully in a few specific places. Here's what I mean.
 
-## What AEO means
+## What is AEO?
 
 AEO stands for answer engine optimization. It's the work of getting your content used as the answer, whether that's in a Google AI Overview, AI Mode, featured snippets, ChatGPT, Perplexity or voice search.
 
@@ -36,7 +37,7 @@ If those basics are broken, no amount of "AEO" fixes it. On most sites I audit, 
 
 ## What's genuinely different
 
-There are a few places where answer engines are stricter than classic search, and those are where I spend extra time.
+AEO differs from SEO in three places: where the answer sits on the page, how clearly you're identified as a source, and what happens to the click. Those are where I spend extra time.
 
 The first is where the answer sits. A page can rank well with its key information halfway down. An AI answer pulls a passage, so if your answer only appears after three paragraphs of warm-up, it often gets skipped. I move the direct answer up under each heading.
 
@@ -44,9 +45,9 @@ The second is entity clarity. AI systems need to know who you are before they'll
 
 The third is the click. With classic SEO, ranking usually meant traffic. With AI answers, people often get what they need without visiting. These zero-click searches aren't new, featured snippets did the same thing, but AI answers do it for far more queries. I've seen a store's rankings improve while its clicks slid back, because AI Overviews were answering the informational questions its blog used to get visits from. I wrote about that pattern in [how to rank in AI Overviews](/blog/how-to-rank-in-ai-overviews/).
 
-## How you measure each one
+## How do you measure AEO and SEO?
 
-This is the part that has properly changed.
+You measure SEO with clicks, impressions and position. You measure AEO with impressions in AI features and visits from AI assistants, and that's the part that has properly changed.
 
 For SEO, I still use the normal Search Console Performance report: clicks, impressions, position.
 
