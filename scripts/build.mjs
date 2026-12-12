@@ -287,6 +287,8 @@ const socialLinks = () => [
   profile.whatsapp ? `<a href="https://wa.me/${esc(profile.whatsapp)}" rel="noopener" aria-label="WhatsApp">${icon('<path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z"/><path d="M9 9.5c.5 2 2.5 4 4.5 4.5l1.2-1.2 2 1-.5 1.7c-3.6.4-7.6-3.6-7.2-7.2l1.7-.5 1 2z"/>')}</a>` : "",
   ...profile.links.map((l) => `<a href="${esc(l.href)}" rel="me noopener" target="_blank" aria-label="${esc(l.label)} (opens in a new tab)">${/linkedin/i.test(l.label) ? '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.9 8.6H3.6V20h3.3zM5.25 3.5a1.9 1.9 0 1 0 0 3.8 1.9 1.9 0 0 0 0-3.8zM20.4 13.4c0-3.1-1.7-4.9-4.3-4.9-1.4 0-2.4.7-2.9 1.5V8.6H10V20h3.3v-5.7c0-1.5.5-2.6 1.9-2.6s1.9 1.1 1.9 2.7V20h3.3z"/></svg>' : icon('<path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/>')}</a>`),
 ].join("");
+// Named reference, so a page that is read on its own still says who the person is.
+const personRef = { "@type": "Person", "@id": `${SITE}/#person`, name: profile.name, jobTitle: profile.title, url: `${SITE}/about/` };
 const personLd = {
   "@type": "Person", "@id": `${SITE}/#person`, name: profile.name, ...(profile.photo ? { image: `${SITE}${profile.photo}` } : {}), jobTitle: profile.title, email: `mailto:${profile.email}`, url: `${SITE}/`,
   address: { "@type": "PostalAddress", addressLocality: "Karachi", addressCountry: "PK" },
@@ -413,7 +415,7 @@ const servicesPage = page({
   description: "SEO services in Karachi: audits, technical SEO and migrations, content strategy, local SEO and Google Business Profile, AI search and monthly SEO.",
   pathname: "/services/",
   crumb: "Services",
-  jsonld: { "@context": "https://schema.org", "@graph": [personLd, ...services.map((s) => ({ "@type": "Service", name: s.name, description: s.outcome, provider: { "@id": `${SITE}/#person` }, areaServed: [{ "@type": "City", name: "Karachi" }, { "@type": "Country", name: "Pakistan" }] }))] },
+  jsonld: { "@context": "https://schema.org", "@graph": [personLd, ...services.map((s) => ({ "@type": "Service", name: s.name, description: s.outcome, provider: personRef, areaServed: [{ "@type": "City", name: "Karachi" }, { "@type": "Country", name: "Pakistan" }] }))] },
   body: `
 ${band({ crumbs: "Services", eyebrow: "Services", title: "SEO services in Karachi that start from your data", lede: "Every engagement begins with your own Search Console and GA4, so we agree on the starting point before any work begins." })}
 <div class="wrap">
@@ -534,7 +536,7 @@ function landingPage(l) {
     crumb: l.crumb,
     jsonld: { "@context": "https://schema.org", "@graph": [
       { "@type": "Service", "@id": `${url}#service`, name: l.h1, serviceType: l.crumb, description: l.description, url,
-        provider: { "@id": `${SITE}/#person` }, areaServed: [{ "@type": "City", name: "Karachi" }, { "@type": "Country", name: "Pakistan" }] },
+        provider: personRef, areaServed: [{ "@type": "City", name: "Karachi" }, { "@type": "Country", name: "Pakistan" }] },
       { "@type": "FAQPage", mainEntity: l.faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) },
     ] },
     body: `
@@ -567,7 +569,7 @@ const blogIndex = page({
   description: "Practical SEO guides on AI search, local SEO, technical fixes and Search Console, written from real client work in Pakistan, Australia, the UK and the US.",
   pathname: "/blog/",
   crumb: "Blog",
-  jsonld: { "@context": "https://schema.org", "@type": "Blog", "@id": `${SITE}/blog/#blog`, name: `${profile.name} SEO Blog`, url: `${SITE}/blog/`, author: { "@id": `${SITE}/#person` }, publisher: { "@id": `${SITE}/#person` }, inLanguage: "en",
+  jsonld: { "@context": "https://schema.org", "@type": "Blog", "@id": `${SITE}/blog/#blog`, name: `${profile.name} SEO Blog`, url: `${SITE}/blog/`, author: personRef, publisher: { "@id": `${SITE}/#person` }, inLanguage: "en",
     blogPost: posts.map((p) => ({ "@type": "BlogPosting", headline: p.h1, url: `${SITE}/blog/${p.slug}/`, datePublished: p.date })) },
   body: `
 ${band({ crumbs: "Blog", eyebrow: "SEO blog", title: "Practical SEO, from real client work", lede: "Guides on AI search, local SEO, technical fixes and measurement. Every example comes from a real project, and every number links to its evidence." })}
@@ -591,7 +593,7 @@ function postPage(p) {
       image: { "@type": "ImageObject", url: `${SITE}${p.image}`, width: 1200, height: 630 },
       author: { "@type": "Person", "@id": `${SITE}/#person`, name: profile.name, url: `${SITE}/about/`, jobTitle: profile.title },
       publisher: { "@id": `${SITE}/#person` }, datePublished: p.date, dateModified: p.updated, mainEntityOfPage: url,
-      isPartOf: { "@id": `${SITE}/blog/#blog` }, ...(p.keyword ? { keywords: [p.keyword, ...(p.semantic ? p.semantic.split(",").map((k) => k.trim()) : [])].join(", ") } : {}), wordCount: p.words, inLanguage: "en" },
+      isPartOf: { "@type": "Blog", "@id": `${SITE}/blog/#blog`, name: `${profile.name} SEO Blog`, url: `${SITE}/blog/` }, ...(p.keyword ? { keywords: [p.keyword, ...(p.semantic ? p.semantic.split(",").map((k) => k.trim()) : [])].join(", ") } : {}), wordCount: p.words, inLanguage: "en" },
       ...(p.faq.length ? [{ "@type": "FAQPage", "@id": `${url}#faq`, mainEntity: p.faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }] : [])] },
     body: `
 <section class="hero-dark case-band post-hero">

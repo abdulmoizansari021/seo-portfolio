@@ -78,6 +78,27 @@ SEO:
 - 3 to 5 in-text internal links (hard maximum 5): related posts, matching case studies, and once to the homepage or a landing page (`/local-seo-karachi/`, `/seo-for-doctors-clinics/`, `/ecommerce-seo-pakistan/`, `/services/`).
 - Supported Markdown only: `##`, `###`, paragraphs, `-` and `1.` lists, `[text](url)`, `>` quotes.
 
+SEO, AEO and GEO together (required on every post and every refresh, Moiz's request 12 Dec 2026). A post must pass all three before it is published:
+
+SEO, so it ranks:
+- The rules above: one clear search intent, the keyword in the title, H1, first 100 words, one H2 and the description, semantic keywords, internal links.
+
+AEO, so it gets used as the direct answer (featured snippets, People also ask, AI Overviews, voice):
+- The first sentence under each question-style heading answers that heading on its own. Explanation and stories come after it.
+- At least two H2 or H3 headings are phrased the way people ask, taken from People also ask or related searches.
+- The main question of the post gets a plain answer of about 40 to 60 words within the first two sections. Keep the opening story, but don't make the reader wait past it.
+- Steps go in a numbered list and options or checks in a bullet list, so they can be lifted cleanly.
+- The FAQ section, as described below.
+
+GEO, so AI assistants (ChatGPT, Gemini, Perplexity, AI Mode) can understand and cite it:
+- Every key passage makes sense when read alone. Name the thing ("a Google Business Profile") instead of "it" or "this" in the sentence that carries the fact.
+- At least two specific, checkable facts that other pages don't have: a number from a case study with its time period, or something found in real work. Link the case study.
+- Say where a claim comes from in the sentence itself ("Google says...", "Search Console shows..."), after reading the official page.
+- Use the full, consistent name of each tool, company and schema type.
+- Include a limit or a "what this can't prove" where it applies.
+
+None of this may make the writing stiff. If a rule fights the voice rules, rewrite the sentence until it meets both. Never add llms.txt, hidden text or FAQ markup for questions that aren't visible as a shortcut.
+
 FAQ accordion (required on every post, Moiz's request 11 Dec 2026):
 - Add a `## Frequently asked questions` section just before the closing `## Where I'd start` heading. Each `###` inside it is one question, and the paragraph under it is the answer. The build turns it into the site's accordion and adds FAQPage schema automatically, so write no HTML or JSON-LD by hand.
 - 4 or 5 questions. Take them from Google's "People also ask" for the primary keyword first, then from related searches. Do not repeat a question the body already answers under its own heading.
@@ -97,7 +118,7 @@ Since 12 Dec 2026 a separate routine refreshes posts and runs the technical chec
 ## Step 7: Build, check, publish
 
 1. `npm run build`, `npm run check` and `node scripts/semantic-check.mjs <slug>`. All three must pass (no broken links, no private strings, at least 8 semantic keywords with 80% used in the body).
-2. Also check: no "—" character in `src/posts/`, the post has 4 or 5 FAQ accordion items with a matching FAQPage block, every JSON-LD block on the new post parses, the title is under 60 characters and the description under 161.
+2. Go through the SEO, AEO and GEO list in Step 4 line by line and fix anything that fails. Record "SEO / AEO / GEO: passed" in the log with one line on how each was met. Also check: no "—" character in `src/posts/`, the post has 4 or 5 FAQ accordion items with a matching FAQPage block, every JSON-LD block on the new post parses, the title is under 60 characters and the description under 161.
 3. Commit only the files you changed (`src/posts`, `src/lastmod.json` if the build updated it, `public/images/blog`, `blog-automation`, and `scripts` only if you had to fix something):
    `git -c user.name="Abdul Moiz Ansari" -c user.email="abdulmoizansari021@gmail.com" commit -m "<message>"` ending with the line `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`.
 4. `git pull --ff-only` again, then `GIT_TERMINAL_PROMPT=0 git push`.

@@ -36,6 +36,8 @@ For each post, read it fully, search its keyword and read what the top results c
 - Replace a vague passage with a clearer, more specific one.
 - Add a useful question to the FAQ (5 at most), or an internal link to a newer post if the post has fewer than 5.
 
+Every refreshed post must work for SEO, AEO and GEO together. Before choosing what to improve, check the post against the "SEO, AEO and GEO together" list in PLAYBOOK.md Step 4. A failed item on that list is the first thing to fix, for example a question heading whose first sentence doesn't answer it, or a key fact with no source or time period.
+
 Facts: numbers about clients only from `src/data.mjs`. Claims about Google or any vendor only after reading their official page in this run. Never invent a statistic, quote, client or result. Never remove a working section or change a slug, title or H1 without Search Console data to justify it.
 
 Then set `updated:` to the real current time in Karachi: `node -p "new Date(Date.now()+5*36e5).toISOString().slice(0,19)+'+05:00'"`. The post shows it as "Updated 12 Dec 2026, 6:38 PM PKT", and the schema, sitemap and feed use the same value.
