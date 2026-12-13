@@ -10,6 +10,9 @@ export const profile = {
   email: "moiz@seoexpertinkarachi.online",
   cv: "/cv/Abdul-Moiz-Ansari-SEO-CV.pdf",
   // Add a real profile URL here (for example LinkedIn) and it will appear in the contact section.
+  // Google Business Profile: its permanent Maps link (CID) and Knowledge Graph ID, used in the schema.
+  googleMaps: "https://www.google.com/maps?cid=15080228369346972426",
+  googleEntity: "https://www.google.com/search?kgmid=/g/11p2fmd91z",
   links: [{ label: "LinkedIn", href: "https://www.linkedin.com/in/abdul-moiz-ansari/" }],
   summary:
     "Senior SEO Specialist with 4+ years of experience, managing end-to-end SEO for 20+ websites across on-page, off-page, technical, local, AEO and GEO. I run audits, keyword and competitor research, content optimisation and reporting in Google Search Console, GA4 and Semrush, then ship the fixes myself.",

@@ -2,6 +2,11 @@
 
 Newest first.
 
+## 13 Dec 2026 (Sunday): Google Business Profile linked in the schema
+
+- ProfessionalService now points to the live Business Profile (hasMap and sameAs) and uses the plain name, with the longer form as alternateName.
+- Person has a disambiguating description. A Google search for the name on 13 Dec showed an AI Overview saying there is "no single, prominent public profile" for him as an SEO expert in Karachi, and listing other people with similar names. Friday runs should repeat that search and note any change.
+
 ## 13 Dec 2026 (Sunday): Search Console connected
 
 - `scripts/gsc.mjs` now reads this site's own Search Console data through a private service account, separate from the agency's accounts. The key stays outside this repository. A second verification tag on the home page belongs to it: don't remove it.

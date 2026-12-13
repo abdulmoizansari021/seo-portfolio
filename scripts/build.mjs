@@ -296,16 +296,19 @@ const personLd = {
   hasCredential: courses.filter((c) => c.credential).map((c) => ({ "@type": "EducationalOccupationalCredential", name: c.title, credentialCategory: "certification", url: c.link, recognizedBy: { "@type": "Organization", name: "Google" } })),
   knowsAbout: ["Search engine optimization", "Technical SEO", "Local SEO", "Structured data", "Answer engine optimization", "Generative engine optimization"],
   makesOffer: services.map((s) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name: s.name, description: s.outcome } })),
+  // Several people in Karachi share this name, including a software engineer, so say plainly who this is.
+  disambiguatingDescription: `${profile.title} in Karachi, Pakistan, at Digital Eggheads. Runs ${SITE.replace("https://", "")}.`,
   sameAs: profile.links.map((l) => l.href),
 };
 
 const serviceLd = {
-  "@type": "ProfessionalService", "@id": `${SITE}/#service`, name: `${profile.name}, SEO Expert in Karachi`, url: `${SITE}/`,
+  "@type": "ProfessionalService", "@id": `${SITE}/#service`, name: profile.name, alternateName: `${profile.name}, SEO Expert in Karachi`, url: `${SITE}/`,
   ...(profile.photo ? { image: `${SITE}${profile.photo}` } : {}), email: `mailto:${profile.email}`,
   ...(profile.whatsapp ? { telephone: `+${profile.whatsapp}` } : {}),
   address: { "@type": "PostalAddress", addressLocality: "Karachi", addressRegion: "Sindh", addressCountry: "PK" },
   areaServed: [{ "@type": "City", name: "Karachi" }, { "@type": "Country", name: "Pakistan" }],
   founder: { "@id": `${SITE}/#person` },
+  hasMap: profile.googleMaps, sameAs: [profile.googleMaps, profile.googleEntity],
 };
 
 const home = page({
