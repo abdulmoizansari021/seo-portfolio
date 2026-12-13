@@ -31,6 +31,7 @@ A date and time is the result of an update, never the goal. Google says it uses 
 
 ## Step 2: Technical check
 
+0. `node scripts/gsc.mjs` prints this site's Search Console numbers for the last 28 days against the 28 before. Use them to decide what to work on in every step below. If it says there is no key or no access, carry on without it and mention that once in the report. Never use the Windsor.ai connector for this site: it belongs to the agency account and holds client sites, and Moiz keeps the two separate. The log is public, so write what you decided and why there, not the full list of searches.
 1. `node scripts/audit-live.mjs`. Fix every problem at its source (`scripts/build.mjs`, `src/data.mjs`, `src/posts/`), not in `dist/`.
 2. On Mondays also run Lighthouse on the home page and one blog post, if Chrome is available: `npx -y lighthouse@12 <url> --only-categories=performance,accessibility,seo,best-practices --output=json --output-path=<temp file> --chrome-flags="--headless=new" --quiet`. One run is noisy, so use the median of 3. Note the scores in the log. Investigate if the median performance score falls more than 10 points below the last entry.
 3. Make every fix that stays inside the limits above. Describe anything outside them in the report.
@@ -47,7 +48,7 @@ Then improve 2 posts, as below, if any qualify.
 ### Picking 2 posts
 
 
-Choose the 2 posts with the oldest `updated:` value, skipping any updated in the last 10 days. If Search Console data for seoexpertinkarachi.online is reachable (check the Windsor.ai connector first; the other sites listed there belong to clients, so never open them), prefer posts at position 8 to 20 or with a low click-through rate. If no post qualifies, skip to Step 5.
+Choose the 2 posts with the oldest `updated:` value, skipping any updated in the last 10 days. If `node scripts/gsc.mjs` returns data, prefer posts at position 8 to 20 or with a low click-through rate. If no post qualifies, skip to Step 5.
 
 ## Step 4: Improve them
 
