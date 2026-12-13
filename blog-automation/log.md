@@ -2,6 +2,12 @@
 
 Newest first.
 
+## 13 Dec 2026 (Sunday): Search Console connected
+
+- `scripts/gsc.mjs` now reads this site's own Search Console data through a private service account, separate from the agency's accounts. The key stays outside this repository. A second verification tag on the home page belongs to it: don't remove it.
+- Starting point: 23 of 26 pages indexed. Google hasn't found /case-studies/interventional-radiology-visibility/, /case-studies/nonprofit-skills-training-growth/ and /blog/seo-for-car-dealerships/ yet. All three are live, indexable and linked from the site, so Moiz was asked to request indexing.
+- 13 Nov to 10 Dec 2026: 50 impressions, 0 clicks. Too little data to act on yet.
+
 ## 12 Dec 2026 (Saturday, night): AEO and GEO pass on all posts (Moiz's request)
 
 - Every post now has an `answer:` field, shown as a "Short answer" box above the post and as `abstract` in the schema. 10 posts, 52 to 60 words each. The semantic check now also requires it, plus four question headings and an FAQ.

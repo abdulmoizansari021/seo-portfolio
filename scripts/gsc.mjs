@@ -51,3 +51,18 @@ list("On page one but rarely clicked (CTR under 2%)", queries.filter((r) => r.po
 list("Top searches", queries.sort((x, y) => y.clicks - x.clicks || y.impressions - x.impressions).slice(0, 20).map((r) => `"${r.keys[0]}" on ${short(r.keys[1])}: ${line(r)}`));
 const maps = (await api(`sites/${encodeURIComponent(site)}/sitemaps`)).sitemap || [];
 list("Sitemaps", maps.map((m) => `${m.path}: last read ${m.lastDownloaded || "never"}, ${m.errors || 0} errors, ${m.warnings || 0} warnings`));
+
+// Index status of every sitemap page, from the URL Inspection API (limit 2,000 a day per property).
+const urls = [...(await (await fetch(`https://${HOST}/sitemap.xml`)).text()).matchAll(/<loc>(.*?)<\/loc>/g)].map((m) => m[1]);
+const status = [];
+const queue = [...urls];
+await Promise.all(Array.from({ length: 4 }, async () => {
+  while (queue.length) {
+    const url = queue.shift();
+    const r = await fetch("https://searchconsole.googleapis.com/v1/urlInspection/index:inspect", { method: "POST", headers: { Authorization: `Bearer ${token.access_token}`, "Content-Type": "application/json" }, body: JSON.stringify({ inspectionUrl: url, siteUrl: site }) });
+    const j = await r.json(), s = j.inspectionResult?.indexStatusResult;
+    status.push({ url, ok: s?.verdict === "PASS", state: s?.coverageState || j.error?.message || "unknown", crawled: s?.lastCrawlTime?.slice(0, 10) || "never", canonical: s?.googleCanonical });
+  }
+}));
+status.sort((x, y) => urls.indexOf(x.url) - urls.indexOf(y.url));
+list(`Index status: ${status.filter((s) => s.ok).length} of ${urls.length} pages are on Google`, status.map((s) => `${s.ok ? "OK " : "NO "} ${short(s.url)}: ${s.state}, last crawled ${s.crawled}${s.canonical && s.canonical !== s.url ? `, Google chose ${s.canonical}` : ""}`));
