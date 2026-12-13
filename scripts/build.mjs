@@ -115,7 +115,7 @@ function page({ title, description, pathname, body, jsonld, crumb, trail, ogType
 // GA4 is 180 KB of script, so it waits for the first tap, scroll or key press, or 4 seconds. Calls made before then queue in dataLayer.
 (function () { var on = 0, ev = ["pointerdown", "scroll", "keydown", "touchstart"]; function go() { if (on) return; on = 1; ev.forEach(function (e) { removeEventListener(e, go); }); var s = document.createElement("script"); s.async = true; s.src = "https://www.googletagmanager.com/gtag/js?id=${GA_ID}"; document.head.appendChild(s); } ev.forEach(function (e) { addEventListener(e, go, { passive: true }); }); addEventListener("load", function () { setTimeout(go, 4000); }); })();</script>
 <meta name="google-site-verification" content="eyZck6bram0ETZtG5IT-C3_rx0rNizEDyOIrYWUNysE">
-<title>${esc(title)}</title>
+${pathname === "/" ? `<meta name="google-site-verification" content="ST1KUcsK505C974xG0IL9YTU7vW5chPxugotft0qhy4">\n` : ""}<title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
 <link rel="canonical" href="${url}">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
