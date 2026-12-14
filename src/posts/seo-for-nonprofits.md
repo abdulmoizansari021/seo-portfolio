@@ -4,7 +4,7 @@ h1: SEO for nonprofits: getting found without an ad budget
 description: Your charity does good work, but do people find it on Google? Here's how SEO for nonprofits works and the fixes I make first, from donations to schema.
 answer: SEO for nonprofits means helping donors, volunteers and the people you serve find you on Google without paying for ads. Start with organisation structured data, then strong program and donation pages, links from blog posts to those pages, and a Google Business Profile for each branch. Track donations as key events in GA4 so you can see what works.
 date: 2026-12-07
-updated: 2026-12-12T19:24:50+05:00
+updated: 2026-12-14
 order: 9
 kicker: Non-profit SEO
 semantic: Google Ad Grants, donation page, Google Business Profile, structured data, NGO schema, Google Search Console, GA4 key events, internal links, keyword research, backlinks, AI Overviews, volunteer page, program pages
@@ -51,7 +51,7 @@ If you take one thing from this section, open your five most-read posts and ask 
 
 If people can walk into your office, clinic or campus, each location should have its own Google Business Profile with the right address, hours and phone number. It's free, and for a lot of local searches the map listing gets seen before your website does.
 
-The usual problems are duplicate listings created by staff years ago, a head office phone number on every branch and categories that don't match the service. I go through how I clean these up on my [local SEO services page](/local-seo-karachi/). Ask for reviews too. Someone who just finished a training course or donated blood is usually happy to write two lines.
+The usual problems are duplicate listings created by staff years ago, a head office phone number on every branch and categories that don't match the service. Duplicates also split your reviews between two profiles, which I ran into on a builder's listing and describe in my guide to [SEO for construction companies](/blog/seo-for-construction-companies/). I go through how I clean these up on my [local SEO services page](/local-seo-karachi/). Ask for reviews too. Someone who just finished a training course or donated blood is usually happy to write two lines.
 
 ## Google Ad Grants and SEO work together
 

@@ -2,6 +2,24 @@
 
 Newest first.
 
+## 14 Dec 2026 (Monday): seo for construction companies
+
+Published: https://seoexpertinkarachi.online/blog/seo-for-construction-companies/ (order 11, kicker Construction SEO)
+
+- Primary keyword: seo for construction companies, US 2,400, KD 6 (was 24 on 30 Nov), informational (Semrush Keyword Overview in Chrome, 14 Dec 2026; global 5.4K, CPC $12.16). Semrush MCP had no API units, so the website was used. Variations: construction seo 1.6K / KD 26, seo for construction company 1.3K / KD 23, local seo for construction companies 140 / KD 19. Pakistan example quoted in the post: construction companies in islamabad 1.6K / KD 10, best construction company in islamabad 260 / KD 11.
+- Topic choice: backlog #4. Last post was technical SEO, so construction is allowed.
+- Semantic keywords (14/14 in body): Google Business Profile, service areas, service pages, project pages, general contractor, local SEO, map pack, customer reviews, duplicate listing, GeneralContractor schema, keyword research, before and after photos, Google Search Console, quote requests.
+- Internal links (4): /local-seo-karachi/, /case-studies/surgical-practice-site-rebuild/, /blog/technical-seo-audit-checklist/, /case-studies/print-shop-ai-overview-recovery/.
+- Experience used: Cases C and I (public facts only) plus anonymised notes from a construction client where only the Google profile is managed: duplicate listing splitting reviews, overlapping services list with a misspelling, website returning server errors while the profile linked to it. The post says there is no website traffic data for that client. No client name, city or domain.
+- Official pages read: Google Business Profile help (guidelines, service areas, local ranking, reviews, performance) and schema.org GeneralContractor.
+- Competitor notes: AI Overview (profile, service and location pages, technical basics, cost), Reddit, a video and People also ask. Guides rank, with some agency pages: Percepture (about 4,000 words, sales-heavy), Market Veep, Phaser Marketing (thin), Ahrefs (about 940 words, generic). In their headings none cover duplicate listings, service-list errors, a dead website link or what to write on a project page, which is the angle here.
+- SEO / AEO / GEO: passed. SEO: keyword in title, H1, opening, one H2 and description. AEO: 57-word short answer, 4 question headings in the body plus 5 FAQs, numbered project-page list. GEO: checkable facts with dates (13 and 7 reviews, about 50 services, Semrush figures), Google named as source in the sentence, limits stated.
+- Featured image: new "build" steps visual in make.py (Profile, Services, Projects, Reviews, Quotes), checked visually.
+- Older post linked to the new one: seo-for-nonprofits (Google Business Profile section, now 5 links). No titles changed.
+- Refresh: none here. Step 6 moved to REFRESH.md, and every post was updated on 12 Dec 2026. Competitor keyword gap: not due (second Monday). Search Console: no key on this computer.
+
+Next order number: 12. Last industry covered: construction.
+
 ## 13 Dec 2026 (Sunday): Google Business Profile linked in the schema
 
 - ProfessionalService now points to the live Business Profile (hasMap and sameAs) and uses the plain name, with the longer form as alternateName.
