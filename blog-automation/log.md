@@ -2,6 +2,24 @@
 
 Newest first.
 
+## 17 Dec 2026 (Thursday): local seo checklist
+
+Published: https://seoexpertinkarachi.online/blog/local-seo-checklist/ (order 12, kicker Local SEO)
+
+- Primary keyword: local seo checklist, US 1,900, KD 37 (was 2,400 / KD 35 on 30 Nov), informational (Semrush Keyword Overview in Chrome, 17 Dec 2026; global 3.8K, CPC $8.12). Semrush MCP had no API units, so the website was used. Variations: local seo audit checklist 210 / KD 39, local seo checklist 2020 170 / KD 23, local seo checklist moz 140 / KD 59, local business seo checklist 110 / KD 40. Questions: none with volume.
+- Topic choice: backlog #5. Last post was construction, so a cross-industry local post is allowed.
+- Semantic keywords (15/15 in body): Google Business Profile, map pack, primary category, special hours, duplicate listings, customer reviews, NAP consistency, local citations, service pages, location pages, LocalBusiness schema, local keywords, local backlinks, Google Search Console, local SEO audit.
+- Internal links (4): /case-studies/surgical-practice-site-rebuild/, /case-studies/print-shop-ai-overview-recovery/, /blog/technical-seo-audit-checklist/, /local-seo-karachi/.
+- Experience used: Cases C and I plus anonymised private notes: a surgeon's profile showing 24-hour opening, all ten categories filled, job titles listed as services and one fee on every service; a school network where 137 campuses were checked on Google Maps, 109 matched to a profile and 4 were marked permanently closed while still in the school's directory; an old schema block pointing at missing image files. No client names or domains.
+- Official pages read: Google Business Profile help (local ranking, guidelines, reviews, performance, editing a profile) and Google Search Central's LocalBusiness page.
+- Competitor notes: AI Overview (profile, citations, reviews, on-page and technical, local links, tracking), People also ask, and a Reddit thread at number 3. Guides and checklist tools rank: localseochecklist.org (interactive list), Semrush (9 steps), Moz (by business type), Apollo Digital (50 steps, AI search section). Headings were compared, not full texts. They are organised by topic; the angle here is fixing wrong information first, with real profile mistakes and a multi-branch check.
+- SEO / AEO / GEO: passed. SEO: keyword in title, H1, opening, one H2 and description. AEO: 57-word short answer, 4 question headings in the body plus 5 FAQs, numbered 12-step list. GEO: dated facts of our own (137 campuses, 109 matched, 4 closed), Google named as source in the sentence, limits stated (distance, unknown cost of missing listings, no ranking promise for schema).
+- Featured image: new "local" steps visual in make.py (Profile, Reviews, Listings, Website, Tracking), checked visually.
+- Older post linked to the new one: seo-for-car-dealerships (Google Business Profile section, now 5 links). No titles changed.
+- Refresh: none here, REFRESH.md covers it. Competitor keyword gap: not due.
+
+Next order number: 13. Last industry covered: local SEO (cross-industry).
+
 ## 14 Dec 2026 (Monday): seo for construction companies
 
 Published: https://seoexpertinkarachi.online/blog/seo-for-construction-companies/ (order 11, kicker Construction SEO)

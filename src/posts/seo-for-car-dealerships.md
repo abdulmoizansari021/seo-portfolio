@@ -4,7 +4,7 @@ h1: SEO for car dealerships: what you can win when classifieds own the model sea
 description: Classified sites win most car searches. Here's what a dealership can still win on Google: price pages, Maps listings, reviews and fixes that bring in buyers.
 answer: SEO for car dealerships works best on searches classifieds sites can't serve well: current variant prices, instalments, test drives, branch locations and your own brand name. Start with one strong page per model, a complete Google Business Profile and steady customer reviews. Broad model-name searches usually go to classifieds sites and manufacturers.
 date: 2026-11-30
-updated: 2026-12-12T19:24:50+05:00
+updated: 2026-12-17
 order: 7
 kicker: Automotive SEO
 semantic: Google Business Profile, map pack, classifieds sites, model pages, vehicle detail pages, inventory, test drive booking, financing page, NAP consistency, customer reviews, AutoDealer schema, internal links, Google Search Console
@@ -61,7 +61,7 @@ The problems I find on dealer profiles are rarely complicated:
 
 That last one came with a twist. The dealership's own brand name was being won by a different website, an older site for the same brand in the area that belongs to someone else. You can't redirect a domain you don't own. The only way forward was making the dealer's own signals stronger: one confirmed address everywhere, a fuller profile, proper brand and service pages, and more reviews.
 
-NAP consistency means your name, address and phone number match on your website, your profile and every directory you're listed in. It's boring work, and it's how Google decides which listing is the real one. I go through the profile side in more detail on my [local SEO page](/local-seo-karachi/).
+NAP consistency means your name, address and phone number match on your website, your profile and every directory you're listed in. It's boring work, and it's how Google decides which listing is the real one. I go through the profile side in more detail on my [local SEO page](/local-seo-karachi/). If you'd rather check your own listing first, my [local SEO checklist](/blog/local-seo-checklist/) covers the name, categories, hours and buttons in order.
 
 For customer reviews, the best moment to ask is at delivery, when the buyer is happiest, and every review deserves a reply. If you run a service workshop, Google's guidelines allow some departments to have their own listing, and a separate service profile should link to the service page rather than the homepage.
 

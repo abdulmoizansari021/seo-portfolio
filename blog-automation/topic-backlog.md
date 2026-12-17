@@ -8,7 +8,6 @@ Volumes: Semrush Keyword Overview, US database unless marked PK, pulled 30 Nov 2
 
 | # | Working title | Primary keyword | Vol | KD | Experience to draw on | Links to |
 |---|---|---|---|---|---|---|
-| 5 | Local SEO checklist for any business | local seo checklist | 2,400 | 35 | Surgeon GBP audit (Case C), print shop LocalBusiness schema (Case I), Karachi local work | Cases C, I, /local-seo-karachi/ |
 | 6 | SEO for restaurants and bakeries: menus Google can actually read | seo for restaurants | 1,600 | 27 | Pizza chain on Next.js (menu possibly invisible to crawlers), bakery on a delivery platform with the menu behind an area pop-up, sweets brand ranking only for its name | /local-seo-karachi/ |
 | 7 | Shopify SEO checklist from a real store | shopify seo checklist | 1,000 | 28 | Australian football store (Case D): theme schema fixes, collection gaps; metal-organiser store with no collection layer | Case D, /blog/category-pages-vs-blog-posts/ |
 | 8 | SaaS SEO: when most of your traffic can never convert | saas seo | 2,900 | 43 | ERP software site where most clicks came from piracy searches; POS software commercial audit; AI accounting SaaS audit | /services/ |
