@@ -126,10 +126,10 @@ export const cvClaims = [
 
 // Verified headline numbers, each linked to a case study and a screenshot.
 export const verified = [
-  { value: "+107.8%", label: "Organic Search sessions", detail: "GA4, Case A, 9,181 to 19,074", source: "Year on year: 29 Jul to 26 Oct 2026 vs the same days in 2025", caseSlug: "healthcare-ngo-organic-growth" },
-  { value: "+69.2%", label: "Google Search clicks", detail: "GSC, Case E, 26.3k to 44.5k", source: "Last 6 months vs previous 6: 28 Apr to 26 Oct 2026 vs 28 Oct 2025 to 27 Apr 2026", caseSlug: "nonprofit-skills-training-growth" },
-  { value: "+27.0%", label: "Organic Search sessions", detail: "GA4, Case A, 15,014 to 19,074", source: "Last 3 months vs previous 3: 29 Jul to 26 Oct vs 30 Apr to 28 Jul 2026", caseSlug: "healthcare-ngo-organic-growth" },
-  { value: "+67.3%", label: "AI features impressions", detail: "GSC, Case F, 104k to 174k", source: "Last 3 months vs previous 3: 19 Aug to 16 Nov vs 21 May to 18 Aug 2026", caseSlug: "uk-furniture-ai-search-visibility" },
+  { value: "+107.8%", label: "Organic Search sessions", where: "GA4, Case A", before: "9,181", after: "19,074", source: "Year on year: 29 Jul to 26 Oct 2026 vs the same days in 2025", caseSlug: "healthcare-ngo-organic-growth" },
+  { value: "+69.2%", label: "Google Search clicks", where: "Search Console, Case E", before: "26.3k", after: "44.5k", source: "Last 6 months vs previous 6: 28 Apr to 26 Oct 2026 vs 28 Oct 2025 to 27 Apr 2026", caseSlug: "nonprofit-skills-training-growth" },
+  { value: "+27.0%", label: "Organic Search sessions", where: "GA4, Case A", before: "15,014", after: "19,074", source: "Last 3 months vs previous 3: 29 Jul to 26 Oct vs 30 Apr to 28 Jul 2026", caseSlug: "healthcare-ngo-organic-growth" },
+  { value: "+67.3%", label: "AI features impressions", where: "Search Console, Case F", before: "104k", after: "174k", source: "Last 3 months vs previous 3: 19 Aug to 16 Nov vs 21 May to 18 Aug 2026", caseSlug: "uk-furniture-ai-search-visibility" },
 ];
 
 const PERIOD = "29 Jul to 26 Oct 2026 compared with 29 Jul to 26 Oct 2025";

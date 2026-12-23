@@ -29,50 +29,11 @@ const css = [
   await readFile(path.join(root, "src/styles.css"), "utf8"),
   await readFile(path.join(root, "src/motion.css"), "utf8"),
   await readFile(path.join(root, "src/studio.css"), "utf8"),
-  `.hero-dark,.studio-hero{${Object.entries(fxVars).map(([k, v]) => `--${k}:${v}`).join(";")}}`,
+  `.hero-dark{${Object.entries(fxVars).map(([k, v]) => `--${k}:${v}`).join(";")}}`,
 ].map(minify).join("\n");
 const motionJs = await readFile(path.join(root, "src/motion.js"), "utf8");
-// Modern Emerald hero layers; the case pages use the calmer glow only.
-const homeFx = heroFx(false, ["glow", "bars", "graph"]);
+// The case pages and inner bands use the calm glow only.
 const caseFx = heroFx(true, ["glow"]);
-// Banner decoration: curved wireframe meshes, a node network and drifting particles (all aria-hidden).
-const meshSvg = (cls, rows, cols, amp) => {
-  const lines = [];
-  for (let i = 0; i <= rows; i++) {
-    let d = "";
-    for (let j = 0; j <= 40; j++) {
-      const x = (j / 40) * 600, y = 40 + i * (320 / rows) + Math.sin(j / 40 * Math.PI * 1.6 + i * 0.35) * amp * (1 - i / (rows * 1.6));
-      d += `${j ? "L" : "M"}${x.toFixed(1)} ${y.toFixed(1)}`;
-    }
-    lines.push(`<path d="${d}"/>`);
-  }
-  for (let j = 0; j <= cols; j++) {
-    let d = "";
-    for (let i = 0; i <= 20; i++) {
-      const t = i / 20, x = (j / cols) * 600 + Math.sin(t * Math.PI) * 30, y = 40 + t * 320 + Math.sin((j / cols) * Math.PI * 1.6 + t * 2) * amp * 0.6;
-      d += `${i ? "L" : "M"}${x.toFixed(1)} ${y.toFixed(1)}`;
-    }
-    lines.push(`<path d="${d}"/>`);
-  }
-  return `<svg class="mesh ${cls}" viewBox="0 0 600 400" preserveAspectRatio="none" aria-hidden="true">${lines.join("")}</svg>`;
-};
-const particles = Array.from({ length: 26 }, (_, i) => {
-  const x = (i * 37.3) % 100, y = (i * 61.7) % 100, s = 2 + (i % 3), dl = (i * 0.37) % 4;
-  return `<i style="left:${x.toFixed(1)}%;top:${y.toFixed(1)}%;width:${s}px;height:${s}px;animation-delay:-${dl.toFixed(2)}s"></i>`;
-}).join("");
-const bannerFx = `<div class="banner-fx" aria-hidden="true">
-<span class="glow g1"></span><span class="glow g2"></span><span class="glow g3"></span>
-${meshSvg("m-left", 16, 18, 46)}${meshSvg("m-right", 18, 20, 60)}
-${heroFx(false, ["net"]).replace('<div class="fx-scrim"></div>', "")}
-<div class="sparks">${particles}</div>
-</div>`;
-// Verified figures such as "+107.8%" count up; anything else renders as plain text.
-const counter = (value) => {
-  const m = /^(\+?)(\d+(?:\.\d+)?)(%?)$/.exec(value);
-  if (!m) return esc(value);
-  const dec = (m[2].split(".")[1] || "").length;
-  return `<span aria-hidden="true" data-count="${m[2]}" data-dec="${dec}" data-prefix="${m[1]}" data-suffix="${m[3]}">${esc(value)}</span><span class="sr">${esc(value)}</span>`;
-};
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const SIZES = JSON.parse(readFileSync(new URL("../src/evidence-sizes.json", import.meta.url), "utf8"));
 const img = (file, alt, { eager = false, sizes = "(min-width: 760px) 50vw, 100vw" } = {}) => {
@@ -278,7 +239,15 @@ ${caseFx}
 <p class="lede rise" style="--dl:.16s">${esc(lede)}</p>
 </div></div>
 </section>`;
-const resultCards = verified.map((v, i) => `<div class="stat rv" style="--i:${i}"><span class="badge badge-ok">Verified</span><span class="v">${counter(v.value)}</span><span class="l">${esc(v.label)}</span><span class="d">${esc(v.detail)}</span><a href="/case-studies/${v.caseSlug}/">See the evidence</a><span class="s">${esc(v.source)}</span></div>`).join("\n");
+// Before and after bars: each pair is drawn to its own scale, from the figures in the linked report.
+const amount = (s) => parseFloat(s.replace(/,/g, "")) * (/k$/i.test(s) ? 1e3 : /m$/i.test(s) ? 1e6 : 1);
+const resultRows = verified.map((v) => {
+  const [from, to] = [amount(v.before), amount(v.after)], max = Math.max(from, to);
+  const bar = (label, text, n) => `<div class="ba${label === "After" ? " now" : ""}"><span>${label}</span><span class="track"><i style="--v:${(n / max).toFixed(3)}" aria-hidden="true"></i>${esc(text)}</span></div>`;
+  return `<li class="result"><div class="what"><h3>${esc(v.label)}</h3><p>${esc(v.where)}</p><p>${esc(v.source)}</p></div>
+<div class="bars">${bar("Before", v.before, from)}${bar("After", v.after, to)}</div>
+<div class="change"><strong>${esc(v.value)}</strong><a href="/case-studies/${v.caseSlug}/" aria-label="See the evidence: ${esc(v.label)}, ${esc(v.value)}">See the evidence</a></div></li>`;
+}).join("\n");
 const steps = () => `<ol class="num-cards">${processSteps.map((p, i) => `<li class="rv" style="--i:${i}"><h3><span class="num">${String(i + 1).padStart(2, "0")}.</span>${esc(p.step)}</h3><p>${esc(p.text)}</p></li>`).join("")}</ol>`;
 const head = (kicker, title, intro = "", center = false) => `<div class="sec-head${center ? " center" : ""}"><span class="kicker-sm">${esc(kicker)}</span><h2 class="split">${esc(title)}</h2>${intro ? `<p class="section-intro">${esc(intro)}</p>` : ""}</div>`;
 const icon = (d) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
@@ -318,35 +287,21 @@ const home = page({
   jsonld: { "@context": "https://schema.org", "@graph": [{ "@type": "WebSite", "@id": `${SITE}/#website`, url: `${SITE}/`, name: profile.name, publisher: { "@id": `${SITE}/#person` } }, personLd, serviceLd,
     { "@type": "FAQPage", "@id": `${SITE}/#faq`, mainEntity: faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }] },
   body: `
-<section class="studio-hero${profile.cutout ? " has-cutout hero-banner" : ""}">
-${profile.cutout ? bannerFx : ""}
-<div class="outline-band" aria-hidden="true"><div class="row"><span>SEO SPECIALIST</span><span class="dim">ORGANIC GROWTH</span><span>SEO SPECIALIST</span><span class="dim">ORGANIC GROWTH</span></div></div>
-<div class="wrap hero-grid">
-<div class="hero-left">
-<span class="hello rise">Hello, I&rsquo;m</span>
-<h1 class="hero-name">${esc(profile.name)} <span class="hero-role">SEO Expert in Karachi</span></h1>
-<div class="cta rise" style="--dl:.2s"><a class="btn btn-hero btn-lg" href="#case-studies">View Case Studies <span class="arr" aria-hidden="true">&rarr;</span></a></div>
+<section class="home-hero"><div class="wrap">
+<div class="copy">
+<h1>${esc(profile.name)} <span>SEO Expert in Karachi</span></h1>
+<p>I help brands get more leads and sales from Google and AI search. Every result is tracked in your own Search Console and GA4.</p>
+<div class="cta"><a class="btn btn-hero" href="#case-studies">View case studies</a><a class="text-link" href="https://wa.me/${esc(profile.whatsapp)}" rel="noopener">Message me on WhatsApp</a></div>
 </div>
-<div class="hero-visual">
-${profile.cutout
-  ? `<img class="hero-cutout" src="${esc(profile.cutout)}" srcset="${esc(profile.cutoutSmall)} 420w, ${esc(profile.cutoutMedium)} 600w, ${esc(profile.cutout)} 800w" sizes="(min-width: 980px) 467px, 326px" alt="${esc(profile.name)}, ${esc(profile.title)}" width="800" height="908" fetchpriority="high">`
-  : profile.photo
-    ? `<img class="studio-portrait" src="${esc(profile.photo)}" alt="${esc(profile.name)}, ${esc(profile.title)}" width="346" height="346" fetchpriority="high" decoding="async">`
-    : `<div class="graph-card" aria-hidden="true"><div class="gc-head"><span>Organic clicks</span><span class="badge badge-demo">Illustration</span></div>${heroFx(true, ["graph"])}</div>`}
-</div>
-<div class="hero-right rise" style="--dl:.22s">
-<h2>About Me</h2>
-<p>I&rsquo;m a <strong>Senior SEO Specialist</strong> in Karachi helping brands get more <strong>leads and sales from Google and AI search</strong>. Every result is tracked in your own Search Console and GA4.</p>
-<h2>Find me on</h2>
-<div class="socials">${socialLinks()}</div>
-</div>
+<img src="${esc(profile.cutout)}" srcset="${esc(profile.cutoutSmall)} 420w, ${esc(profile.cutoutMedium)} 600w, ${esc(profile.cutout)} 800w" sizes="(min-width: 860px) 379px, 282px" alt="${esc(profile.name)}, ${esc(profile.title)}" width="800" height="908" fetchpriority="high">
 </div></section>
 
-<section id="results"><div class="wrap">
-${head("Proof", "Results from real client work", "Projects I delivered as Senior SEO Specialist at Digital Eggheads. Client names are withheld, and every figure links to the Search Console or GA4 report it comes from. Each card says which periods it compares: year on year, back-to-back months, or equal windows in Google's new AI features report.")}
-<div class="stats">
-${resultCards}
-</div>
+<section id="results" class="proof"><div class="wrap">
+<div class="proof-head"><h2>Results from real client work</h2>
+<p>Projects I delivered as Senior SEO Specialist at Digital Eggheads. Client names are withheld, and every figure links to the Search Console or GA4 report it comes from. Each pair of bars has its own scale.</p></div>
+<ul class="results">
+${resultRows}
+</ul>
 </div></section>
 
 <section id="services"><div class="wrap">

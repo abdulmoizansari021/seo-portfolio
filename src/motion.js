@@ -1,4 +1,4 @@
-// Portfolio interactions: parallax, card tilt, scroll reveal, verified-metric counters,
+// Portfolio interactions: parallax, card tilt, scroll reveal,
 // filter transitions and the evidence lightbox. Every effect is skipped under reduced motion.
 (() => {
   const root = document.documentElement;
@@ -30,24 +30,9 @@
     c.addEventListener("pointerleave", () => { c.style.setProperty("--rx", "0deg"); c.style.setProperty("--ry", "0deg"); });
   });
 
-  // Count up only the verified figures that carry data-count; the final value is already in the HTML.
-  const countUp = (el) => {
-    const end = parseFloat(el.dataset.count), dec = +(el.dataset.dec || 0), pre = el.dataset.prefix || "", suf = el.dataset.suffix || "";
-    const fmt = (n) => pre + n.toLocaleString("en-US", { minimumFractionDigits: dec, maximumFractionDigits: dec }) + suf;
-    if (!motion()) { el.textContent = fmt(end); return; }
-    const t0 = performance.now(), dur = 1300;
-    const step = (t) => {
-      const p = Math.min(1, (t - t0) / dur), eased = 1 - Math.pow(1 - p, 3);
-      el.textContent = fmt(end * eased);
-      if (p < 1) requestAnimationFrame(step);
-    };
-    requestAnimationFrame(step);
-  };
-
   const io = new IntersectionObserver((entries) => entries.forEach((e) => {
     if (!e.isIntersecting) return;
     e.target.classList.add("in");
-    e.target.querySelectorAll("[data-count]").forEach(countUp);
     io.unobserve(e.target);
   }), { rootMargin: "0px 0px -8% 0px" });
   document.querySelectorAll(".rv").forEach((el) => io.observe(el));

@@ -9,7 +9,7 @@ src/data.mjs            every claim, metric, source and date range on the site
 src/theme.mjs           Modern Emerald colour tokens (light and dark); the build fails below 4.5:1 contrast
 src/styles.css          layout and components (inlined into each page at build time)
 src/motion.css          dark surfaces, hero effects, reveals, hover depth, lightbox, reduced-motion rules
-src/motion.js           parallax, card tilt, scroll reveal, verified-metric counters, filters, lightbox
+src/motion.js           parallax, card tilt, scroll reveal, filters, lightbox
 src/themes.mjs          the 8 candidate palettes used only by the local theme gallery
 scripts/build.mjs       renders dist/ (home, 3 case study pages, 404, sitemap, robots)
 scripts/check.mjs       fails the build output on broken links, private strings or em dashes
