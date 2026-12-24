@@ -2,12 +2,12 @@
 title: How to Rank in AI Overviews: What Actually Works
 h1: How to rank in AI Overviews: what my Search Console data shows
 description: Want your page in Google's AI Overviews? See what gets pages picked, why clicks can drop even when rankings rise, and how to track it in Search Console.
-answer: To rank in Google AI Overviews, get the page indexed and ranking in normal search first, then answer one specific question clearly near the top, with the facts in a list or table. Google says no special markup or file is needed. Track it in Search Console under Generative AI features, which shows impressions but no clicks.
+answer: To rank in Google AI Overviews, get the page indexed and ranking in normal search first, then answer one specific question clearly near the top, with the facts in a list or table. Google says no special markup or file is needed. Track it in Search Console's Generative AI performance report, which now shows clicks and impressions.
 date: 2026-11-30
-updated: 2026-12-12T19:24:50+05:00
+updated: 2026-12-24T17:13:22+05:00
 order: 5
 kicker: AI Overviews
-semantic: Google AI Overviews, AI Mode, SGE, featured snippet, zero-click searches, Generative AI features report, informational queries, AI citations, structured data, E-E-A-T
+semantic: Google AI Overviews, AI Mode, SGE, featured snippet, zero-click searches, Generative AI performance report, informational queries, AI citations, structured data, E-E-A-T
 keyword: how to rank in ai overviews
 image: /images/blog/how-to-rank-in-ai-overviews.webp
 imageAlt: How to rank in AI Overviews: what Search Console data shows
@@ -51,7 +51,13 @@ That's the risk for any site whose traffic mostly comes from informational conte
 
 ## How to track AI Overview visibility
 
-In Search Console, open Performance and then Generative AI features. You'll see impressions in Google's AI features, broken down by page. There are no clicks in this report, so I always read it next to the normal Performance report for the same pages.
+Search Console tracks AI Overviews in its Generative AI performance report, which sits with the other Performance reports. It covers AI Overviews and AI Mode together, broken down by page, country, date and device.
+
+Until recently it only showed impressions. On 1 December 2026 Google added clicks and click-through rate, so you can finally see whether being cited brings anyone to your site. I still read it next to the normal Performance report for the same pages, because a page can gain AI impressions while its total clicks fall.
+
+Google is also adding groups of similar AI searches to the Insights report, with an impression share for the larger ones. That's the percentage of AI answers for those searches that linked to your site. It's rolling out gradually, so don't worry if yours isn't there yet.
+
+If you can't find the Generative AI performance report at all, Google says the usual reason is that the site hasn't had enough AI impressions.
 
 A few habits that keep the data honest:
 
@@ -59,12 +65,17 @@ A few habits that keep the data honest:
 - Don't start a comparison before 18 May 2026, when the report's data begins
 - Look at which pages drive the change. One page can carry the whole total.
 - Check whether clicks moved the same way. Often they don't.
+- Treat any AI click-through rate as an early number for now, since Google only started showing it in December 2026
 
 ## Can you keep a page out of AI Overviews?
 
-Yes, you can keep a page's text out of AI Overviews, but the controls are blunt. Clients ask me this once they see clicks falling. Google says its AI features follow the same preview rules as normal snippets, so a nosnippet tag keeps the page's text out of them, max-snippet limits how much can be shown, and data-nosnippet hides one section of a page.
+Yes, you can keep a page's text out of AI Overviews with a snippet tag, or take your whole site out with a setting in Search Console. Clients ask me this once they see clicks falling, and both options have a cost.
+
+For one page, Google says its AI features follow the same preview rules as normal snippets. A nosnippet tag keeps the page's text out of them, max-snippet limits how much can be shown, and data-nosnippet hides one section of a page.
 
 The catch is that nosnippet also removes your description from the normal result, which usually makes fewer people click. I wouldn't use it across a site. If you have one piece of content you really don't want quoted, such as a pricing table or original research, data-nosnippet around that section is the safer choice.
+
+For a whole site, Search Console has a Search generative AI control under Settings. It's been available to all websites since 31 August 2026. If you choose to exclude your site, your links and content stop appearing in AI Overviews, AI Mode and the AI features in Discover, usually within a few days. Google says this isn't used as a ranking signal for the rest of Search. You also lose every visit those AI answers were sending you, and the AI Overview can still appear, built from other people's pages. For most businesses I'd leave it on.
 
 Before you block anything, compare the page's clicks for two equal periods. Often the drop comes from one or two questions, and the rest of the page is still earning visits.
 
@@ -86,6 +97,6 @@ Google says the page has to be indexed and eligible to show a snippet. In my exp
 
 When an AI Overview answers the question on the results page, fewer people click through, even if your position gets better. I have seen this on informational blog content. Commercial pages tend to hold up better, which is why I push stores toward category and product pages.
 
-### How do I see AI Overview data in Search Console?
+### Does blocking Google-Extended remove my site from AI Overviews?
 
-Search Console counts AI Overview appearances in the Performance report. On the properties I work on there is also a separate report for Google's AI features. It shows impressions, not clicks, so pair it with your normal click data.
+No. Google says Google-Extended limits how your content is used to train and ground some of its other AI products, such as Gemini, and has no effect on whether your site is included in Search. To leave AI Overviews you need the Search generative AI control in Search Console, or snippet rules on the page.

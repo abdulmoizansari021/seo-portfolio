@@ -2,9 +2,9 @@
 title: AI Search Optimization: 5 Steps to Show Up in AI Answers
 h1: AI search optimization: the 5-step checklist I use on client sites
 description: Want your site in ChatGPT and Google AI answers? Here are the 5 simple steps I use on client sites, from letting AI crawlers in to tracking results in GA4.
-answer: To optimize a website for AI search, work through five steps: let AI crawlers reach your pages, describe your business clearly in structured data, answer each question near the top of the page, link guides to your service pages, and track results in Search Console's Generative AI features report and GA4's AI Assistant channel.
+answer: To optimize a website for AI search, work through five steps: let AI crawlers reach your pages, describe your business clearly in structured data, answer each question near the top of the page, link guides to your service pages, and track results in Search Console's Generative AI performance report and GA4's AI Assistant channel.
 date: 2026-11-30
-updated: 2026-12-12T19:24:50+05:00
+updated: 2026-12-24T17:13:22+05:00
 order: 1
 kicker: AI search
 semantic: generative engine optimization, GEO, LLM SEO, AI Overviews, AI Mode, ChatGPT, Perplexity, Gemini, structured data, schema markup, robots.txt, AI crawlers, E-E-A-T, AI citations, Search Console, GA4
@@ -33,6 +33,7 @@ Googlebot covers Google's AI answers, and OAI-SearchBot covers ChatGPT search. T
 
 - Googlebot is what feeds Google Search, including AI Overviews and AI Mode.
 - Google-Extended is a separate control for how Google's Gemini products use your content. Google says it has no effect on your inclusion or ranking in Search, so blocking it won't take you out of AI Overviews.
+- The Search generative AI control isn't in robots.txt at all. It's in Search Console under Settings, and it's what takes a whole site out of AI Overviews and AI Mode. If a site has no AI impressions, check that nobody has switched it to exclude.
 - OAI-SearchBot is the crawler OpenAI uses to show sites in ChatGPT search. GPTBot is the one it uses for training.
 
 So a business that wants to appear in ChatGPT but stay out of training can allow OAI-SearchBot and block GPTBot. Plenty of sites block both without knowing there was a choice.
@@ -65,13 +66,13 @@ This one gets ignored a lot. Many sites get their AI visibility from blog guides
 
 A New York print shop I worked on had 39 links from the blog to its service pages, and almost all of them went through redirects. I rebuilt that to 138 direct links, plus links between related guides. A few months later its AI Overview impressions were up 84% over eight weeks. I want to be careful with that one, though. The site had a big drop in July before this, and it still hasn't fully recovered. The [print shop case study](/case-studies/print-shop-ai-overview-recovery/) has the full picture, drop included.
 
-## 5. Measure it in your own data
+## 5. How do you measure AI search visibility?
 
-You can now measure AI search visibility in two places: the Generative AI features report in Google Search Console and the AI Assistant channel in GA4. This is the part that changed in 2026. You no longer have to guess.
+You can measure AI search visibility in two places: the Generative AI performance report in Google Search Console and the AI Assistant channel in GA4. This is the part that changed in 2026. You no longer have to guess.
 
-In Google Search Console, go to Performance and open Generative AI features. It shows how often your site appeared in Google's AI features. It only shows impressions, no clicks, so I read it next to the normal Performance report.
+In Google Search Console, open the Generative AI performance report. It shows how often your pages appeared in AI Overviews and AI Mode and, since 1 December 2026, how many clicks they got from there. Before that the report only had impressions. It doesn't include the Gemini app.
 
-In GA4, open Traffic acquisition and look for the AI Assistant channel. That's where visits from AI assistants get grouped.
+In GA4, open Traffic acquisition and look for the AI Assistant channel. That's where GA4 groups visits from assistants such as ChatGPT, Gemini and Copilot. Google says the channel leaves out AI Overviews and AI Mode, so the two reports don't overlap and you need both.
 
 When I compare, I use equal windows, like the last 8 weeks against the 8 weeks before, and I make sure the earlier window doesn't start before the report has data.
 
@@ -101,7 +102,7 @@ Only if you have a clear reason, such as content you don't want reused. Blocking
 
 ### Is llms.txt worth adding?
 
-It does no harm, but I wouldn't expect it to change your visibility. Google has not said it uses the file. Spend the time on crawl access, clear answers and internal links first.
+Not for Google. Google's guide to AI search says it ignores llms.txt files, and that having one neither helps nor harms your rankings. Spend the time on crawl access, clear answers and internal links first.
 
 ### How long does AI search optimization take to show results?
 

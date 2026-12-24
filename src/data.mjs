@@ -205,7 +205,7 @@ export const caseStudies = [
     market: "Pakistan",
     tags: ["Healthcare", "Schema", "Content strategy", "Internal linking", "On-page", "AEO and GEO"],
     summary:
-      "A credentialed specialist whose treatments are under-known in Pakistan. Medical schema, on-page fixes, a content roadmap and in-body linking took the average position from 13.4 to 7.6 and grew impressions by about 60%.",
+      "A credentialed specialist whose treatments are under-known in Pakistan. After medical schema, on-page fixes, a content roadmap and in-body linking, the site's average Google position was 7.6 for 29 July to 26 October 2026, against 13.4 in the same period of 2025, and impressions were up about 60%.",
     challenge:
       "Strong, on-topic content and real patient success stories, but no Physician, MedicalProcedure or review markup, hundreds of images without alt text, duplicate pages competing for the same queries, and new cost-focused posts with no links to the treatment pages.",
     role:
@@ -347,7 +347,7 @@ export const caseStudies = [
       "Most of the click growth arrived in late May and June 2026, before the documented schema work on 13 July, so the schema cannot explain that jump. The result shows the site's overall trajectory during the engagement, not the effect of one change.",
       "Over the last 3 months against the 3 before, clicks were flat (22k vs 22k): the growth has levelled off since July.",
       "CTR slipped from 4.0% to 3.7% and average position from 5 to 6 as impressions grew faster than clicks.",
-      "The AI features report only has data from 18 May 2026, so there is no fair earlier comparison. On equal 60-day windows, AI impressions were about level (94.3k to 98.8k). Google reports impressions only for this view, not clicks.",
+      "The AI features report only has data from 18 May 2026, so there is no fair earlier comparison. On equal 60-day windows, AI impressions were about level (94.3k to 98.8k). When this was measured, Google showed impressions only for this view; it added clicks on 1 December 2026.",
       "GSC totals above 1,000 are rounded in the Search Console interface. No GA4 access for this site, so no sessions or conversion claims.",
       "Client name withheld pending publication approval.",
     ],
@@ -386,7 +386,7 @@ export const caseStudies = [
       "The click total includes a spike from 30 Oct to 8 Nov: 1.66k clicks in those ten days, roughly 1k more than a normal ten days for this site, spread across sofa and living-room queries. Without it the three-month gain would be closer to 20%.",
       "Over six months the picture is weaker: clicks were 13k against 17.3k in the six months before, although average position improved from 14.8 to 13. The recent three months are a recovery after that decline.",
       "This portfolio does not document which recommendations the store implemented, so the gains cannot be tied to specific changes.",
-      "The AI features report starts on 18 May 2026. Both windows compared here fall fully inside it. Google reports impressions only for this view.",
+      "The AI features report starts on 18 May 2026. Both windows compared here fall fully inside it. When this was measured, Google showed impressions only for this view; it added clicks on 1 December 2026.",
       "Total impressions were roughly level (1.05m to 1.08m). GSC totals above 1,000 are rounded. No GA4 access for this store.",
       "Client name withheld pending publication approval.",
     ],
@@ -429,7 +429,7 @@ export const caseStudies = [
     limitations: [
       "Search Console data for the new domain starts on 6 Aug 2026, so there is no year-on-year view and no pre-migration baseline. The old domain's Search Console data was not available to me.",
       "Some of the early growth is the new domain picking up signals from the old one through the 301 redirects, which happens after any migration. The results show the combined outcome, not the effect of one fix.",
-      "CTR fell from 1.3% to 1%, as impressions grew faster than clicks. Google reports impressions only for AI features.",
+      "CTR fell from 1.3% to 1%, as impressions grew faster than clicks. When this was measured, Google showed impressions only for AI features; it added clicks on 1 December 2026.",
       "GSC totals above 1,000 are shown rounded. No GA4 access for this site, so no visit or lead figures are claimed.",
       "Client name withheld pending publication approval.",
     ],
@@ -469,7 +469,7 @@ export const caseStudies = [
       "The numbers are small: 183 AI assistant visits is 0.7% of all sessions in the period. The case shows a direction, not a major traffic source yet.",
       "GA4's AI Assistant channel only counts visits where the assistant passed a referrer. Many AI answers send no click at all, so real AI exposure is higher than GA4 shows.",
       "Daily AI features impressions peaked in mid-August and have eased since. The 13.9% gain comes mostly from the first half of the window.",
-      "No GA4 key events are configured on this property, so no conversion claim is made. Google reports impressions only for AI features.",
+      "No GA4 key events are configured on this property, so no conversion claim is made. When this was measured, Google showed impressions only for AI features; it added clicks on 1 December 2026.",
       "Client name withheld pending publication approval.",
     ],
   },
@@ -504,7 +504,7 @@ export const caseStudies = [
     limitations: [
       "This is a partial recovery. Daily AI features impressions are still below their May to July level, and the cause of the July drop has not been isolated.",
       "Most of the gain comes from one guide on poster sizes (about 300 to 8,300 AI impressions across the two eight-week windows). Several other guides grew too, but the total depends heavily on that one page.",
-      "Google reports impressions only for AI features, not clicks, so this shows visibility in AI answers, not visits. Total Google clicks were about level over the same windows (342 vs 315).",
+      "When this was measured, Google showed impressions only for AI features (it added clicks on 1 December 2026), so this shows visibility in AI answers, not visits. Total Google clicks were about level over the same windows (342 vs 315).",
       "The changes were made between late July and early September, and the rise starts in October. The timing fits, but the gain cannot be tied to one specific change.",
       "Client name withheld pending publication approval.",
     ],
@@ -576,6 +576,7 @@ export const courses = [
 export const landings = [
   {
     slug: "local-seo-karachi",
+    guides: ["local-seo-checklist", "seo-for-construction-companies", "seo-for-car-dealerships"],
     crumb: "Local SEO in Karachi",
     title: "Local SEO Services in Karachi | Google Maps and GBP",
     description: "Local SEO in Karachi: Google Business Profile optimisation, map pack visibility, area pages, citations and reviews for clinics, shops and service firms.",

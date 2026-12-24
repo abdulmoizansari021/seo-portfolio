@@ -518,7 +518,7 @@ ${head("Proof", "Related case studies", l.proofIntro, true)}
 ${head("FAQ", "Questions clients ask")}
 <div class="faq">${l.faq.map((f) => `<details class="rv"><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join("")}</div>
 </div></section>
-${guidesBlock(guidesFor(l.cases))}
+${guidesBlock(l.guides ? l.guides.map((s) => posts.find((p) => p.slug === s)).filter(Boolean) : guidesFor(l.cases))}
 ${contactBlock("Get a free audit of your website", "Enter your website and I will do a free SEO audit, then tell you what is holding it back and where I would start.")}`,
   });
 }

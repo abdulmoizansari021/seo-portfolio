@@ -2,6 +2,20 @@
 
 Newest first.
 
+## 24 Dec 2026 (Thursday, run by hand): Google's new AI report, two posts and one case study
+
+- Focus: Thursday has none, and there was no run on Wednesday 23 Dec, so Wednesday's focus (one page that isn't a blog post) was used.
+- Live audit: 28 pages and 106 links and images checked, no technical problems.
+- Out-of-date fact found: Google added clicks and CTR to the Generative AI performance report on 1 Dec 2026. Five case studies (E, F, G, H, I) said Google reports impressions only. Each now says that was true when the data was measured. No numbers changed.
+- Focus page: /case-studies/interventional-radiology-visibility/ (tied for the oldest date, and not indexed). The summary now gives the exact periods behind 13.4 and 7.6, so it can be quoted alone, and no longer words the gain as caused by the work alone. The same summary shows on the home page and on the clinic and local landing pages.
+- Indexing: 25 of 28 pages are on Google. Still unknown to Google: /case-studies/interventional-radiology-visibility/, /case-studies/nonprofit-skills-training-growth/ and /blog/seo-for-car-dealerships/. No technical cause found. The home page already links to both case studies. The car dealership guide had few links, so /local-seo-karachi/ now lists it (landing pages can name their guides in `src/data.mjs`), in place of the technical audit checklist. Moiz needs to request indexing for all three.
+- Refreshed /blog/how-to-rank-in-ai-overviews/: corrected the short answer and the tracking section (clicks, CTR, impression share, why the report can be missing), added the site-wide Search generative AI control to "Can you keep a page out of AI Overviews?", and replaced an outdated FAQ that repeated the body with one on Google-Extended. SEO / AEO / GEO: passed.
+- Refreshed /blog/ai-search-optimization-checklist/: corrected the measuring step and turned its heading into a question, added the Search generative AI control to the list of crawler rules, noted that GA4's AI Assistant channel leaves out AI Overviews and AI Mode, and corrected the llms.txt answer (Google says it ignores the file). SEO / AEO / GEO: passed.
+- Why these two: eight posts shared the oldest date, search numbers are too small to choose by, and the first had the most wrong statements.
+- Next run, first: /blog/seo-for-doctors-checklist/ (its FAQ schema answer is wrong: Google stopped showing FAQ rich results on 7 May 2026; also check the Business Profile questions and answers advice) and /blog/aeo-vs-seo/ (still says the AI report has no clicks).
+- Sources read: Google's AI optimization guide, generative AI controls page, Search updates log and 1 Dec 2026 Search Console post; Search Console help (Generative AI performance report, Search generative AI control); GA4 default channel groups; OpenAI crawler page.
+- No titles or H1s changed. Lighthouse not run (Mondays). Client-name check skipped because private-terms.txt is not on this computer.
+
 ## 17 Dec 2026 (Thursday): local seo checklist
 
 Published: https://seoexpertinkarachi.online/blog/local-seo-checklist/ (order 12, kicker Local SEO)
