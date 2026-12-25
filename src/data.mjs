@@ -600,7 +600,7 @@ export const landings = [
     ],
     includesTitle: "What local SEO with me includes",
     includes: [
-      "Google Business Profile audit: primary and secondary categories, services, hours, description, photos and Q&A",
+      "Google Business Profile audit: primary and secondary categories, services, hours, description, photos and website links",
       "Name, address and phone number made consistent across your website, profile and listings",
       "Area and service pages for the parts of Karachi you serve, without thin copy-paste pages",
       "LocalBusiness schema that matches your profile",

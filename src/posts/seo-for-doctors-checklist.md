@@ -4,7 +4,7 @@ h1: SEO for doctors: the clinic checklist I actually use
 description: A simple SEO checklist for doctors and clinics: fix your Google profile, build doctor pages, add medical schema and get more patients booking from Google.
 answer: SEO for doctors comes down to six jobs: fix the Google Business Profile, give every doctor a page with their qualifications, add medical structured data, write one page per treatment in patients' own words, link blog posts to those pages, and protect rankings when the website is rebuilt. Start with the profile, because patients tap it before they call.
 date: 2026-11-30
-updated: 2026-12-12T19:24:50+05:00
+updated: 2026-12-25T23:47:18+05:00
 order: 2
 kicker: Healthcare SEO
 semantic: medical SEO, healthcare SEO, local SEO for doctors, Google Business Profile, Google Maps, patient reviews, YMYL, E-E-A-T, Physician schema, clinic website, NAP
@@ -33,10 +33,18 @@ After that, I go through:
 - The business name. It should be the real name. Stuffing keywords like "best surgeon Islamabad" into it can get the profile suspended.
 - Services. List the actual procedures, in the words patients use.
 - Hours and phone number. Make sure they're right today, and that your name, address and phone (NAP) match exactly across the profile, the website and directories.
-- Patient reviews. Ask for them consistently and reply to them, including the negative ones, without sharing any patient details.
-- Questions and answers. Answer the questions people ask before booking: fees, timings, whether they need a referral.
+- Patient reviews. Ask for them consistently and reply to them. There's more on this below, because clinics often get it wrong.
+- Pre-booking questions. Fees, timings, whether they need a referral. Older checklists tell you to answer these in the profile's Q&A section. Google discontinued its Business Profile Q&A API on 3 November 2025, so I wouldn't plan around that section. Put the answers on your website, and keep the services and hours on the profile complete.
 
 None of this is clever. It just has to be right.
+
+### How should a clinic ask patients for reviews?
+
+Ask every patient the same way, share the review link or QR code Google gives you, and never offer anything in return. Google's review policy bans discounts, free services or payment for a review. It also bans asking only the happy patients, which is the one I'd watch, because "just ask the ones who seemed pleased" sounds harmless at a front desk.
+
+Pick one moment, such as a message after the visit, and send it to everyone.
+
+Replies need more care in a clinic than in a shop. Google says never to share a reviewer's private information. I'd go further and not confirm that the person was a patient at all, even if they say so themselves. Thank them, say you'd like to help, and give a phone number. Google also says more reviews and positive ratings can help local ranking, but it doesn't say by how much, so don't expect a set number of reviews to move you up.
 
 ### Should the doctor and the clinic have separate profiles?
 
@@ -44,7 +52,7 @@ Yes, they can, and it usually helps. Google's guidelines let a public-facing pra
 
 If several doctors share one clinic, the clinic gets a profile under its own name and each doctor can have one under theirs. The doctor's profile should carry only the doctor's name, without the clinic's name added. Link it to that doctor's page on the website rather than the homepage, so a patient who taps it lands on the person they searched for.
 
-What you want to avoid is two profiles for the same doctor at the same address. Reviews get split between them and neither one looks complete.
+What you want to avoid is two profiles for the same doctor at the same address. Reviews get split between them and neither one looks complete. The same goes for a doctor with two specialties: Google says a practitioner shouldn't have several profiles to cover each one.
 
 ## 2. Give every doctor a real page
 
@@ -63,9 +71,9 @@ For a clinic, this usually means:
 - Physician schema for each doctor, with their specialty
 - MedicalClinic or MedicalOrganization for the practice, with each location
 - MedicalProcedure on treatment pages
-- FAQ markup, but only where the questions are visible on the page
+- FAQ markup, if you use it, only where the questions are visible on the page (Google no longer shows a special result for it)
 
-For the radiologist's site, I deployed Physician and MedicalClinic schema across the site, MedicalProcedure and FAQ markup on each treatment page, and author and reviewer details on articles. Then I checked it in the validator and again on the live pages. Over the year-on-year window, the site's average position in Search Console went from 13.4 to 7.6. That came from a whole programme of work, schema being one piece of it. The [radiologist case study](/case-studies/interventional-radiology-visibility/) breaks it down.
+For the radiologist's site, I deployed Physician and MedicalClinic schema across the site, MedicalProcedure and FAQ markup on each treatment page, and author and reviewer details on articles. Then I checked it in the validator and again on the live pages. The radiologist's average position in Search Console was 7.6 for 29 July to 26 October 2026, against 13.4 in the same period of 2025. That came from a whole programme of work, schema being one piece of it. The [radiologist case study](/case-studies/interventional-radiology-visibility/) breaks it down.
 
 ## 4. Write about treatments the way patients search
 
@@ -92,7 +100,7 @@ I only link existing words in the text. I don't rewrite the doctor's content to 
 
 Clinics redesign their websites more often than you'd think, and a rebuild is the fastest way to lose rankings you spent years earning.
 
-When the surgical practice relaunched, 17 pages that still ranked on Google started returning errors, and the main service page redirected to a blog post. I checked every ranking URL against the new site and set up 23 redirects. Year on year, the site's clicks still grew 83%, although the months right around the launch were weaker, which the [surgical practice case study](/case-studies/surgical-practice-site-rebuild/) is honest about.
+When the surgical practice relaunched, 17 pages that still ranked on Google started returning errors, and the main service page redirected to a blog post. I checked every ranking URL against the new site and set up 23 redirects. The site's Google clicks for 29 July to 26 October 2026 were still 83% higher than in the same period of 2025, although the months right around the launch were weaker, which the [surgical practice case study](/case-studies/surgical-practice-site-rebuild/) is honest about.
 
 If you're planning a new website, get the list of pages that currently bring in traffic before anything goes live. My [website migration SEO checklist](/blog/website-migration-seo-checklist/) covers the rest. It takes an afternoon and saves months.
 
@@ -112,7 +120,7 @@ Google treats health topics as Your Money or Your Life content, where wrong info
 
 ### Should doctors use FAQ schema?
 
-Google shows FAQ rich results only for a small group of well-known government and health websites, so most clinics won't get the expanded result. Answering common patient questions on the page is still worth doing because it helps patients and makes the answers easy to quote.
+Not to get a bigger search result. Google stopped showing FAQ rich results on 7 May 2026, and that includes health websites. If your site already has valid FAQ schema, I'd leave it alone. Put the effort into answering common patient questions on the page, because that still helps the person deciding whether to book.
 
 ## Where I'd start if I were you
 

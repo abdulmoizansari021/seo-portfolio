@@ -2,6 +2,23 @@
 
 Newest first.
 
+## 25 Dec 2026 (Friday): search visibility, two posts and one service-page fix
+
+- Live audit: 28 pages and 106 links and images checked, no technical problems.
+- Indexing: 25 of 28 pages are on Google, same as yesterday. Still unknown to Google: /case-studies/interventional-radiology-visibility/, /case-studies/nonprofit-skills-training-growth/ and /blog/seo-for-car-dealerships/. No technical cause found. Links to all three already exist, so no more were added. Moiz needs to request indexing.
+- Visibility, one Google search each in the built-in browser, so a snapshot only. This site was not seen in the results read for any of the three:
+  - "seo expert in karachi" (gl=pk): a map pack of three individual SEO profiles, an AI Overview built from those same three profiles, then agency pages and "top SEO experts" lists. The Google Business Profile matters as much as the home page for this search.
+  - "seo for doctors" (gl=us): guides rank. The AI Overview covers the profile, consistent details, asking every patient for reviews, doctor pages and matching schema. Our post had only one line on reviews.
+  - "aeo vs seo" (gl=us): guides from Optimizely, Siteimprove, Semrush and HubSpot. People also ask includes "Is AEO a part of SEO?", which our post did not answer directly.
+- Refreshed /blog/seo-for-doctors-checklist/: corrected the FAQ schema answer (Google stopped showing FAQ rich results on 7 May 2026), replaced the advice to use the profile's Q&A section, added "How should a clinic ask patients for reviews?", added Google's rule on one profile per practitioner, and gave exact dates for the two case study results. SEO / AEO / GEO: passed (direct first sentences, a second question heading in the body, dated case facts, Google named as source, limits stated).
+- Refreshed /blog/aeo-vs-seo/: corrected the measuring section and FAQ (the AI report has had clicks and CTR since 1 Dec 2026), noted that GA4's AI Assistant channel leaves out AI Overviews and AI Mode, added Google's position that structured data and special formatting aren't required, added the FAQ "Is AEO part of SEO?" and a link to /services/, and dated both case results. SEO / AEO / GEO: passed (direct first sentences, five FAQs, dated case facts, Google named as source, limits stated).
+- /local-seo-karachi/: the audit list offered "Q&A" checks. Changed to website links, which the work already covers.
+- Q&A source note: Google's API sunset page says the Business Profile Q&A API was discontinued on 3 Nov 2025. No official page read says the public Q&A section is gone, so the post only states the API fact.
+- Backlog: two topics added from People also ask, both marked Data Required.
+- Why these two posts: both were named in the last entry, share the oldest date, and held wrong statements. Search numbers are still too small to choose by.
+- Sources read: Google Search updates log, AI optimization guide, helpful content guide and 1 Dec 2026 Search Console post; Search Console help (Generative AI performance report); GA4 default channel groups; Business Profile help (guidelines, local ranking, reviews), Maps review policy and Business Profile API sunset dates.
+- No titles or H1s changed. Lighthouse not run (Mondays). Client-name check skipped because private-terms.txt is not on this computer.
+
 ## 24 Dec 2026 (Thursday, run by hand): Google's new AI report, two posts and one case study
 
 - Focus: Thursday has none, and there was no run on Wednesday 23 Dec, so Wednesday's focus (one page that isn't a blog post) was used.
